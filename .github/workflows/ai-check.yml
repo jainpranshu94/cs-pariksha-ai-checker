@@ -9,6 +9,10 @@ on:
         description: "Only list what would be submitted; change nothing"
         type: boolean
         default: false
+      attempt_ids:
+        description: "Optional: check only these attempt ids (comma-separated), even for a test that is switched off or already checked by an examiner"
+        type: string
+        default: ""
 
 concurrency:
   group: ai-check
@@ -27,6 +31,7 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       MODEL: ${{ vars.MODEL }}
       EFFORT: ${{ vars.EFFORT }}
+      ONLY_ATTEMPTS: ${{ inputs.attempt_ids }}
     steps:
       - uses: actions/checkout@v5
 

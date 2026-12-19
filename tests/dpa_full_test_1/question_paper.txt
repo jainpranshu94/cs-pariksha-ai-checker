@@ -1,0 +1,69 @@
+DRAFTING, PLEADINGS & APPEARANCES - FULL TEST 1
+Time: 3 hours. Maximum marks: 100. 20 parts of 5 marks each. Part I (70 marks): Q1 to Q4/Q4A. Part II (30 marks): Q5 and Q6/Q6A. Attempt all parts of either Q4 or Q4A, and of either Q6 or Q6A.
+
+PART I
+
+1. XYZ Infra Developers Ltd., a large infrastructure development company, was selected for a compliance audit under Section 177 of the Companies Act. The audit was undertaken by BrightCheck & Co., a firm of Company Secretaries, to evaluate the company's adherence to statutory requirements in the fiscal year 2024-25. During the audit, the following situations arose:
+1. Certain board meeting records were incomplete - resolutions were discussed but not properly recorded.
+2. A third-party legal consultant's opinion on a disputed land acquisition was provided by the management. The auditor noted no supporting evidence of independent verification.
+3. The management imposed a restriction on auditing some internal emails citing confidentiality, which may have impacted the full evaluation.
+4. Financial statements appeared compliant, but one major joint venture agreement was unsigned and only a draft was available.
+5. Despite the above, the company had otherwise provided full cooperation and submitted all available statutory registers and ROC filings. Based on the above facts, frame your opinion as an auditor following CSAS-3.
+
+Q1. How should the auditor apply the principle of completeness and materiality when forming an opinion on the incomplete board meeting records and unsigned joint venture agreement?
+
+Q2. What precautions must the auditor take under CSAS-3 while relying on the legal consultant's report provided by the management regarding the land acquisition dispute?
+
+Q3. Discuss how the imposed restriction on internal email access affects the audit. What steps should the auditor take under CSAS-3 to address this limitation?
+
+Q4. Based on the observations and evidence available, should the auditor issue an unmodified opinion or a modified opinion? Justify your response with reference to CSAS-3.
+
+Q5. What statements must be mandatorily included under the "Auditor's Responsibility" section of the audit report as per CSAS-3? How should the report address the limitation regarding internal emails?
+
+2.
+(a) Sunita enters into an agreement with Rahul to sell her house. Rahul, though bound to pay within 30 days, fails to pay and does not show any intention or preparation to pay within the time. He later files a suit for specific performance. Question: Will the court allow specific performance in Rahul's favour? Why or why not?
+(b) You are an officer in the Ministry of Corporate Affairs. During an inspection of the registered office of M/s Bright Future Technologies Pvt. Ltd. on 21.02.2023, you observe that the company has failed to maintain the statutory registers as required under the Companies (Management and Administration) Rules, 2014. Specifically:
+1. The company has not maintained the Register of Members under Rule 3.
+2. The Minutes Book of Board Meetings has not been updated since 2021, violating Rule 25.
+3. The company has not filed annual returns for the past two financial years, breaching Rule 11. These actions constitute offences punishable under the Companies Act, 2013 and relevant rules. As the inspecting officer, draft a Show Cause Notice
+(c) Ms. Neha, a contract manager in a large company, is responsible for ensuring that contracts are renewed, extended, or closed on time. To manage this effectively, she must ensure proper storage of contracts, set up reminder systems, classify contracts based on importance, and inform stakeholders in advance to secure necessary approvals. Explain the key rules Ms. Neha should follow for effective tracking of contracts related to renewal, extension, and closure.
+
+3.
+(a) Mr. Arvind is being appointed as the Manager of a business concern for a period of 3 years. He will be paid a monthly salary of ₹50,000, 5% of annual net profits, and will be provided a rent-free furnished house. He must maintain proper books of accounts, undertake business tours when directed, and can be terminated with 3 months' notice or salary in lieu. Draft a Managerial Employment Agreement incorporating the above terms based on the specimen format.
+(b) Mr. Armaan, a legal advisor, is asked to prepare a legal opinion and is advised to follow professional standards like exercising skill, avoiding misleading statements, and respecting ethical duties, especially when dealing with non-clients. He is also informed of auditing principles such as materiality, objectivity, completeness, timeliness, and the contradictory process. Briefly explain the key standards for preparing a legal opinion and the principles an auditor must follow while forming an opinion.
+(c) Mr. Arjun, a property owner in Delhi, is in urgent need of funds and is considering mortgaging his immovable property. He wants to understand the different types of mortgages before making a decision. His requirements are specific: he wishes to retain possession of the property during the mortgage period, he is open to transferring ownership temporarily as long as it will be returned upon repayment, and he is also considering creating a mortgage by simply handing over title deeds without a formal deed, provided this can be done in a notified town. As a student of law, explain the features of Conditional Mortgage, Usufructuary Mortgage, English Mortgage, Mortgage by Deposit of Title Deeds (Equitable Mortgage), and Anomalous Mortgage, and advise Mr. Arjun on which type of mortgage would be suitable for each of his needs.
+
+Attempt all parts of either Q. No. 4 or Q. No. 4A
+
+4.
+(a) Mr. Arjun read that an Indenture is a deed between two or more parties and that Cyrographum was used in olden times to prevent forgery by cutting documents in a jagged line. Briefly explain what Indenture and Cyrographum mean.
+(b) ABC Ltd. had undertaken certain Corporate Social Responsibility (CSR) projects during the financial year 2023-24 which were not initially approved as multi-year projects. However, due to an increase in their scope, their duration now extends beyond one year. The Board intends to reclassify them as ongoing projects and transfer the unspent CSR amount to the "Unspent CSR Account" in accordance with Section 135 of the Companies Act, 2013. As a student of law, draft a Board Resolution approving such ongoing CSR projects and authorizing the transfer of the unspent CSR amount to the designated account, based on the applicable provisions of the Companies Act, 2013 and CSR Rules.
+(c) Mr. Arjun, the Compliance Officer of Delta Securities Ltd., received a summary settlement notice from SEBI under Regulation 16 of the SEBI (Settlement Proceedings) Regulations for delayed disclosures and failure to file certain reports in the prescribed format. The notice specified a settlement amount and required certain non-monetary undertakings to be complied with. Mr. Arjun believes that the settlement amount has been wrongly calculated and is uncertain whether accepting the notice gives him a right to avoid future enforcement action. In this context, explain the summary settlement procedure under Regulation 16.
+
+OR (Alternate Question to Q. No. 4)
+
+4A.
+(i) Aarti, an importer, is dealing with a new exporter in Brazil. She prefers using an LC for her first purchase. Why is an LC beneficial to Aarti as an importer in dealing with a foreign seller?
+(ii) Draft notice of Ejectment under section 106 of the Transfer of Property Act, 1882. Assume facts, if required.
+(iii) Ritu always writes long and complex sentences in her reports, often repeating the same idea in different words. Which specific "Do's" of good writing should Ritu follow to improve her communication?
+
+PART II
+
+5. M/s Aryan Textiles Pvt. Ltd., a garment manufacturing company, entered into an oral agreement with Mr. Prakash, a wholesale distributor, for the supply of finished cotton garments worth ₹15 lakhs. The garments were to be delivered in three installments over two months, and payment was agreed to be made 30 days after the final installment. M/s Aryan Textiles delivered all the goods as per schedule. However, no formal invoice was raised and no written contract was executed due to the longstanding business relationship between the parties. After 45 days of the last delivery, when no payment was received, Mr. Rajesh, the Managing Director of Aryan Textiles, sent a legal notice to Mr. Prakash demanding payment. In his reply, Mr. Prakash denied that any such agreement existed and claimed that he had never received the goods. He also alleged that Aryan Textiles was attempting to falsely implicate him due to a failed prior business deal. Subsequently, Aryan Textiles filed a civil suit before the Commercial Court for recovery of money. However, in the plaint, they merely stated: "The defendant is liable to pay ₹15 lakhs to the plaintiff for goods delivered to him. Despite repeated demands and legal notice, the defendant has refused to pay, causing loss to the plaintiff." No details of the transaction, date of delivery, mode of transport, nature of goods, or evidence of correspondence or delivery receipts were mentioned. In response, Mr. Prakash filed a written statement stating only: "The defendant denies all allegations. The plaintiff never delivered any goods to the defendant. The suit is false and frivolous and must be dismissed." He also added a counter-claim for ₹5 lakhs, alleging that Aryan Textiles had defamed him by spreading false information among local traders, leading to reputational loss. However, the counter-claim did not mention any date, event, or specific defamatory statement, nor did it provide any supporting documents or witnesses. During the first hearing, the court questioned the maintainability of both the plaint and the counter-claim. The judge remarked that the pleadings lacked material particulars, failed to disclose the cause of action clearly, and appeared to consist of mere conclusions of law rather than facts. The court also noted that the counter-claim seemed to be an independent civil claim disguised within the written statement and raised doubts about its admissibility.
+(a) Why is it important for each party to clearly state their case in advance, and how do pleadings help avoid unnecessary evidence and litigation?
+(b) How do these rules ensure fairness and precision in the litigation process?
+(c) Why is it considered a defect to plead legal conclusions without material facts? Illustrate with examples.
+
+Attempt all parts of either Q. No. 6 or Q. No. 6A
+
+6.
+(a) Mr. Ramesh is accused of a petty offence and is summoned to court. Describe the entire process that the court will follow in his case as per the procedure of a criminal trial in a summons case under CrPC.
+(b) Riya, a law intern, is assisting her senior in drafting a plaint. While preparing the pleadings, she comes across the terms "Facta Probanda" and "Facta Probantia" and is confused about their correct usage. Help Riya distinguish between Facta Probanda and Facta Probantia with the help of suitable examples. Also explain why Facta Probantia should not be included in pleadings.
+(c) Anita files a civil suit for medical negligence but fails to produce expert medical opinion despite having access to such evidence. Explain the Rule of Adverse Inference and discuss whether the court can draw an inference against Anita in this case.
+
+OR (Alternate Question to Q. No. 6)
+
+6A.
+(i) Sakshi, a practicing Company Secretary, is approached by a telecom service provider to represent them in a licensing-related matter before the Telecom Regulatory Authority of India (TRAI). Explain whether she is authorized to appear before the TRAI, and discuss the key areas where appearances before TRAI are generally required as per the TRAI Act, 1997.
+(ii) Rajeev files an appeal before the Securities Appellate Tribunal (SAT) against an order passed by SEBI. During the hearing, he notices that the Bench comprises only Technical Members. He raises an objection stating that the Bench is not properly constituted. With reference to Section 15L of the SEBI Act, 1992, examine the validity of Rajeev's objection. Explain the composition and jurisdiction of the SAT and whether Rajeev's contention holds merit.
+(iii) Ms. Kavita, an investor and social activist, is studying the various forms of class action suits that can be brought against companies in different jurisdictions. She is particularly interested in understanding how such suits protect groups of individuals affected by corporate misconduct. She comes across four broad types of class actions: Product Liability/Personal Injury, Consumer Class Actions, Employment Class Actions, and Securities Class Actions. With reference to the global context, explain the four major types of class action suits. Illustrate each category with appropriate examples and discuss the kind of harm or legal violations each type typically addresses.

@@ -11,8 +11,8 @@ from supa import ROOT
 
 MODEL = os.environ.get("MODEL") or "claude-sonnet-5-5"
 EFFORT = os.environ.get("EFFORT") or "medium"
-MAX_TOKENS = 16000
-MAX_PAGES = 40
+MAX_TOKENS = 32000
+MAX_PAGES = 70
 
 INSTRUCTIONS = """You are a senior examiner for the ICSI CS Professional examination. You are checking one student's handwritten answer sheet for "{test}" ({max} marks). Mark like a careful human examiner: fair, consistent with the marking scheme, a little strict, and brief in comments.
 
@@ -23,14 +23,14 @@ INSTRUCTIONS = """You are a senior examiner for the ICSI CS Professional examina
 
 # How to check
 - Read every page. Find where each answer starts ("Q1", "Ans 1", "1." and so on). Answers can be out of order or run onto later pages.
-- For each question, decide which scheme points the student earned, in any wording, and add them up in steps of {step}. Apply every rule in the scheme.
+- For each question id in the scheme, decide which scheme points the student earned, in any wording, and add them up in steps of {step}. Apply every rule in the scheme.
 - Do not transcribe the student's writing. Ignore spelling and handwriting.
 - Where a passage is hard to read, credit a point only if the readable words show it.
 - If these pages are not answers to this question paper (blank pages, another test, an unrelated document), say so as shown under Output.
 
 # Red-pen marks to plan (code draws them)
 For each page, a list of actions:
-- ["mark", "<question>", <marks>, <band>]: the question's marks, once per attempted question, on the page and band where that answer starts.
+- ["mark", "<question id>", <marks>, <band>]: that question's marks, once per attempted question id, on the page and band where that answer starts. Use the ids exactly as in the scheme.
 - ["tick", <first band>, <last band>]: a large tick over a block of about 4 to 8 lines that earned credit. One tick per such block, none on writing that earned nothing; usually 1 to 3 per answer.
 - ["note", <band>, "<comment>"]: a one-line comment of at most 8 words, at the band where that answer ends. Use the scheme's comment for the most important missing or weak point. At most 2 notes per answer, none on a full-marks answer.
 - ["analysis", <band>, "Analysis: In this case:", ["<point>", "<point>", "<point>"]]: for a case question where the student did not apply the law to the facts, write this instead of a note, at the band where that answer ends: at most 3 points of about 15 words each, applying the provisions to the facts and naming the parties.
@@ -66,7 +66,7 @@ def load_test(folder):
 def system_prompt(scheme, paper):
     qlist = ", ".join(f'"{q["q"]}"' for q in scheme["questions"])
     head = INSTRUCTIONS.format(test=scheme["test"], max=scheme["max"], step=scheme["step"], qlist=qlist)
-    marking = {k: scheme[k] for k in ("test", "max", "step", "rules", "questions")}
+    marking = {k: scheme[k] for k in ("test", "max", "step", "choices", "rules", "questions") if k in scheme}
     return (head + "\n# Question paper\n" + paper.strip() +
             "\n\n# Marking scheme\n" + json.dumps(marking, ensure_ascii=False, indent=1))
 
@@ -108,6 +108,11 @@ def parse(text):
     return json.loads(body[start:end + 1])
 
 
+def norm_id(s):
+    """'Q4A(ii)', '4A.ii', '4aii' -> '4aii'; '1.3' -> '13'; 'Q10' -> '10'."""
+    return re.sub(r"[^0-9a-z]", "", str(s).lower()).lstrip("q")
+
+
 def _short(s, n):
     s = " ".join(str(s).split())
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0].rstrip(",;:") + "..."
@@ -121,7 +126,11 @@ def validate(rec, scheme, meta):
     warn = []
     step = float(scheme.get("step", 0.5))
     qmax = {str(q["q"]): float(q["max"]) for q in scheme["questions"]}
-    got = {str(k).strip().lstrip("Qq"): v for k, v in (rec.get("q") or {}).items()}
+    canon = {norm_id(k): k for k in qmax}
+    assert len(canon) == len(qmax), "question ids collide after normalising"
+    got = {}
+    for k, v in (rec.get("q") or {}).items():
+        got[canon.get(norm_id(k), str(k))] = v
     q = {}
     for qid, mx in qmax.items():
         v = got.get(qid)
@@ -158,7 +167,7 @@ def validate(rec, scheme, meta):
             try:
                 k = a[0]
                 if k == "mark":
-                    qid = str(a[1]).strip().lstrip("Qq")
+                    qid = canon.get(norm_id(a[1]), str(a[1]))
                     if qid not in q or qid in marked:
                         continue
                     marked.add(qid)
@@ -175,11 +184,33 @@ def validate(rec, scheme, meta):
             except (IndexError, TypeError, ValueError):
                 warn.append(f"page {n}: skipped malformed action {a!r}"[:160])
         pages.append({"p": n, "a": acts})
+    # either/or questions (Q4 or Q4A): the better-scoring alternative counts
+    not_counted = {}                      # question id -> label of the alternative that counts
+    for ch in scheme.get("choices", []):
+        opts, labels = ch["options"], ch.get("labels") or [o[0] for o in ch["options"]]
+        sums = [sum(q[i][0] for i in opt) for opt in opts]
+        best = max(range(len(opts)), key=lambda j: (sums[j], -j))
+        for j, opt in enumerate(opts):
+            if j == best:
+                continue
+            for i in opt:
+                not_counted[i] = labels[best]
+                if q[i][0] > 0:
+                    q[i][2] = _short(f"Not counted ({labels[best]} counts). " + q[i][2], 240)
+            if sums[j] > 0:
+                warn.append(f"{labels[j]} ({sums[j]:g}) not counted: {labels[best]} ({sums[best]:g}) counts")
+    for pg in pages:
+        for a in pg["a"]:
+            if a[0] == "mark" and a[1] in not_counted:
+                a[:] = ["note", a[3], f"Not counted: {not_counted[a[1]]} counts"]
     for qid, v in q.items():
-        if v[0] > 0 and qid not in marked:
+        if v[0] > 0 and qid not in marked and qid not in not_counted:
             warn.append(f"Q{qid}: {v[0]:g} marks counted but not drawn (no start band given)")
 
     remark = rec.get("remark") or []
     remark = [_short(r, 80) for r in (remark if isinstance(remark, list) else [remark]) if str(r).strip()][:2]
-    total = sum(v[0] for v in q.values())
-    return {"total": total, "max": scheme["max"], "remark": remark or ["Checked"], "q": q, "pages": pages}, warn
+    total = sum(v[0] for k, v in q.items() if k not in not_counted)
+    out = {"total": total, "max": scheme["max"], "remark": remark or ["Checked"], "q": q, "pages": pages}
+    if not_counted:
+        out["not_counted"] = [i for i in not_counted if q[i][0] > 0]
+    return out, warn

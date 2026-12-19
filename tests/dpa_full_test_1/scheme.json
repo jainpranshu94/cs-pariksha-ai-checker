@@ -1,0 +1,987 @@
+{
+ "test": "Drafting, Pleadings & Appearances - Full Test 1",
+ "max": 100,
+ "step": 0.5,
+ "status": "draft 2026-12-19, awaiting approval",
+ "choices": [
+  {
+   "name": "Q4 or Q4A",
+   "labels": [
+    "Q4",
+    "Q4A"
+   ],
+   "options": [
+    [
+     "4a",
+     "4b",
+     "4c"
+    ],
+    [
+     "4Ai",
+     "4Aii",
+     "4Aiii"
+    ]
+   ]
+  },
+  {
+   "name": "Q6 or Q6A",
+   "labels": [
+    "Q6",
+    "Q6A"
+   ],
+   "options": [
+    [
+     "6a",
+     "6b",
+     "6c"
+    ],
+    [
+     "6Ai",
+     "6Aii",
+     "6Aiii"
+    ]
+   ]
+  }
+ ],
+ "rules": [
+  "100 marks: 20 parts of 5 marks each. Part I (70): Q1 case study with five sub-questions (1.1-1.5), Q2(a)-(c), Q3(a)-(c), and all parts of either Q4 or Q4A. Part II (30): Q5(a)-(c), and all parts of either Q6 or Q6A.",
+  "Question 1's five sub-questions are printed 'Q1' to 'Q5' inside Question 1. Students may label them 1(a)-(e), 1(i)-(v), 1.1-1.5 or Q1-Q5; they come before the answer to 2(a). Identify them by content and order and record them as 1.1-1.5, never as questions 2-5.",
+  "Mark every part the student wrote, including both Q4 and Q4A (or Q6 and Q6A) if both were attempted; the code counts the better alternative.",
+  "Marks in steps of 0.5. A point earns its marks for the substance in any wording; a section number is needed only where the point says so.",
+  "Bare points earn half: a point stated in one bare line, with no explanation or link to the facts, earns half its marks.",
+  "A case answer set out as provision, facts and conclusion that reaches the right conclusion earns at least 2 of 5, even if the provision is missing or wrong.",
+  "Full marks are rare: award 4.5 or 5 only when every point is present, explained and applied, with sections cited. Typical good answers score 3.5-4.",
+  "A correct conclusion with no reasons earns at most 1.",
+  "Drafting answers (2b notice, 3a agreement, 4b resolution, 4Aii notice): marked element by element; sensible extra clauses earn nothing and lose nothing. The agreement (3a) without clause headings gets the comment 'Give each clause a heading' (no deduction).",
+  "Answers citing the new criminal laws (BNSS 2023, BSA 2023) in place of the CrPC or the Evidence Act earn the same marks.",
+  "Unattempted parts score 0 and get no marks drawn.",
+  "When a point is missing or weak, use its comment text as the one-line comment beside that answer.",
+  "Where a case answer does not apply the law to the facts, write a worked analysis instead of the one-line comment: heading 'Analysis: In this case:' and at most three points of about 15 words each, applying the provisions to the facts of the question."
+ ],
+ "questions": [
+  {
+   "q": "1.1",
+   "max": 5,
+   "topic": "Case study Q1 (CSAS-3): completeness and materiality - incomplete board minutes, unsigned JV agreement",
+   "points": [
+    [
+     "1.1.1",
+     1,
+     "Materiality: an omission is material if it could influence the decisions of stakeholders/users",
+     "Explain materiality: could it sway decisions?"
+    ],
+    [
+     "1.1.2",
+     1,
+     "Completeness: all relevant audit evidence considered before forming the opinion",
+     "Explain the principle of completeness"
+    ],
+    [
+     "1.1.3",
+     1.5,
+     "Applies both: unrecorded resolutions and the unsigned draft JV agreement are key records, so the lapses are material",
+     "Apply to the minutes and the unsigned JV"
+    ],
+    [
+     "1.1.4",
+     1.5,
+     "Concludes: treat as material, report them; records cannot be called complete -> modified opinion or disclosure",
+     "Conclude: material, so report and modify"
+    ]
+   ],
+   "notes": "CSAS-3 should be named; principle without the standard earns 0.5 less once."
+  },
+  {
+   "q": "1.2",
+   "max": 5,
+   "topic": "Case study Q2 (CSAS-3 Step 3): relying on a third-party legal opinion supplied by management",
+   "points": [
+    [
+     "1.2.1",
+     2,
+     "The four CSAS-3 requirements (0.5 each): disclose the reliance; record why it was necessary; consider its findings; do supplemental verification where needed",
+     "Give CSAS-3's four steps for third-party reports"
+    ],
+    [
+     "1.2.2",
+     1.5,
+     "Applies: report came through management, so possible bias; assess credibility, cross-check e.g. land records",
+     "Apply: it came via management, so verify it"
+    ],
+    [
+     "1.2.3",
+     1.5,
+     "Concludes: supporting evidence, not conclusive proof; verify and disclose the reliance in the report",
+     "Conclude: supporting evidence only; disclose reliance"
+    ]
+   ]
+  },
+  {
+   "q": "1.3",
+   "max": 5,
+   "topic": "Case study Q3 (CSAS-3 Steps 4-5): management's restriction on access to internal emails",
+   "points": [
+    [
+     "1.3.1",
+     1.5,
+     "CSAS-3 steps (0.5 each): ask management to remove the limitation; if refused, alternative procedures; if evidence still insufficient, modified opinion or disclaimer depending on materiality",
+     "Give the steps: remove, alternatives, then modify"
+    ],
+    [
+     "1.3.2",
+     1.5,
+     "Effect: a scope limitation; emails may hold compliance communication; hurts completeness and reliability",
+     "Explain how it limits the audit's scope"
+    ],
+    [
+     "1.3.3",
+     2,
+     "Concludes for this case: request removal -> alternative verification -> disclose the limitation and modify or disclaim",
+     "Conclude with the steps for this restriction"
+    ]
+   ]
+  },
+  {
+   "q": "1.4",
+   "max": 5,
+   "topic": "Case study Q4: unmodified or modified opinion under CSAS-3",
+   "points": [
+    [
+     "1.4.1",
+     1.5,
+     "Unmodified when records are free from material misstatement and compliant; modified for non-compliance, incomplete records or insufficient evidence",
+     "Contrast unmodified and modified opinions"
+    ],
+    [
+     "1.4.2",
+     2,
+     "Lists the lapses (0.5 each): incomplete minutes; unsigned JV; email restriction; unverified third-party report (registers and ROC filings in order)",
+     "List the lapses that make it material"
+    ],
+    [
+     "1.4.3",
+     1.5,
+     "Concludes: issue a MODIFIED opinion, with reasons",
+     "Conclude: modified opinion, with reasons"
+    ]
+   ],
+   "notes": "An answer concluding 'unmodified' earns nothing for 1.4.3."
+  },
+  {
+   "q": "1.5",
+   "max": 5,
+   "topic": "Case study Q5: 'Auditor's Responsibility' section under CSAS-3 and the email limitation",
+   "points": [
+    [
+     "1.5.1",
+     2,
+     "Mandatory statements (0.5 each): responsibility is to express an opinion; audit done per applicable standards; standards require compliance and planning for reasonable assurance; inherent limitations mean some non-compliance may go undetected",
+     "List the four mandatory statements"
+    ],
+    [
+     "1.5.2",
+     1.5,
+     "Report must disclose that management restricted access to internal emails, as a limitation on evidence",
+     "Disclose the email restriction in the report"
+    ],
+    [
+     "1.5.3",
+     1.5,
+     "Concludes: states responsibility plus disclosure; transparency and protection for the auditor",
+     "Conclude: disclosure ensures transparency"
+    ]
+   ]
+  },
+  {
+   "q": "2a",
+   "max": 5,
+   "topic": "Specific performance refused: Rahul not ready and willing, s.16(c) Specific Relief Act 1963",
+   "points": [
+    [
+     "2a.1",
+     1.5,
+     "Cites s.16(c) Specific Relief Act 1963 (principle without section: 0.5)",
+     "Cite s.16(c), Specific Relief Act, 1963"
+    ],
+    [
+     "2a.2",
+     1,
+     "Rule: plaintiff must prove performance or continuous readiness and willingness; deposit in court not essential unless directed",
+     "State the readiness and willingness rule"
+    ],
+    [
+     "2a.3",
+     1.5,
+     "Applies: Rahul did not pay within 30 days and showed no intention or preparation to pay",
+     "Apply to Rahul's failure to pay"
+    ],
+    [
+     "2a.4",
+     1,
+     "Concludes: court will not grant specific performance to Rahul",
+     "Conclude: specific performance refused"
+    ]
+   ]
+  },
+  {
+   "q": "2b",
+   "max": 5,
+   "topic": "Draft: Show Cause Notice by MCA inspecting officer to M/s Bright Future Technologies Pvt. Ltd.",
+   "points": [
+    [
+     "2b.1",
+     1,
+     "Heading: Government of India, Ministry of Corporate Affairs, contact details, notice No. and date",
+     "Add the MCA letterhead, number and date"
+    ],
+    [
+     "2b.2",
+     0.5,
+     "Addressed to M/s Bright Future Technologies Pvt. Ltd. at its registered office",
+     "Address it to the company"
+    ],
+    [
+     "2b.3",
+     0.5,
+     "Subject: violation of the Companies (Management and Administration) Rules 2014 / Companies Act 2013",
+     "Add a subject line"
+    ],
+    [
+     "2b.4",
+     1.5,
+     "Inspection on 21.02.2023 and the three violations (0.5 each): Register of Members (Rule 3); Minutes Book not updated (Rule 25); annual returns not filed (Rule 11)",
+     "List all three violations with their rules"
+    ],
+    [
+     "2b.5",
+     1,
+     "States the offences are punishable; calls on the company to show cause within a stated period (e.g. 30 days) why action should not be taken against it and officers in default",
+     "Ask them to show cause within a time"
+    ],
+    [
+     "2b.6",
+     0.5,
+     "No further notice will be given; signed, name, Inspecting Officer, MCA",
+     "Sign off as Inspecting Officer, MCA"
+    ]
+   ]
+  },
+  {
+   "q": "2c",
+   "max": 5,
+   "topic": "Rules for tracking contracts for renewal, extension and closure (Ms. Neha)",
+   "points": [
+    [
+     "2c.1",
+     1.25,
+     "Storage: safe custody, a copy kept handy, digital contract management for many contracts",
+     "Explain safe storage of contracts"
+    ],
+    [
+     "2c.2",
+     1.25,
+     "Reminder system: alerts well before renewal, extension or closure dates",
+     "Explain reminder systems"
+    ],
+    [
+     "2c.3",
+     1.25,
+     "Classification by importance, risk and value; high-stake contracts watched closely",
+     "Explain classifying contracts by importance"
+    ],
+    [
+     "2c.4",
+     1.25,
+     "Inform stakeholders in advance: internal approvals (Board, MD/CEO, CS) and the other party",
+     "Explain informing stakeholders in advance"
+    ]
+   ],
+   "notes": "Each rule stated as a bare heading earns half."
+  },
+  {
+   "q": "3a",
+   "max": 5,
+   "topic": "Draft: Managerial Employment Agreement for Mr. Arvind (3 years; Rs 50,000 pm + 5% of net profits + rent-free furnished house)",
+   "points": [
+    [
+     "3a.1",
+     0.5,
+     "Title, date; Employer (company through its MD) and Mr. Arvind as Employee, 'hereinafter called'",
+     "Describe the Employer and Employee parties"
+    ],
+    [
+     "3a.2",
+     0.5,
+     "Recitals: employer's business, wish to appoint a Manager, employee agrees",
+     "Add recitals"
+    ],
+    [
+     "3a.3",
+     0.5,
+     "Appointment as Manager; duties including proper books of account and business tours when directed",
+     "Add duties: books of account, tours"
+    ],
+    [
+     "3a.4",
+     0.5,
+     "Term of three years from a commencement date",
+     "Add the three-year term"
+    ],
+    [
+     "3a.5",
+     1,
+     "Remuneration: Rs 50,000 a month; 5% of annual net profits; rent-free furnished house (tour expenses optional)",
+     "Add salary, 5% of profits and the house"
+    ],
+    [
+     "3a.6",
+     0.5,
+     "Loyalty / full time to employer's business, and confidentiality",
+     "Add loyalty and confidentiality clauses"
+    ],
+    [
+     "3a.7",
+     0.5,
+     "Leave entitlement",
+     "Add a leave clause"
+    ],
+    [
+     "3a.8",
+     0.5,
+     "Termination by three months' notice or salary in lieu; summary termination for misconduct",
+     "Add 3 months' notice or salary in lieu"
+    ],
+    [
+     "3a.9",
+     0.5,
+     "Disputes/arbitration and governing law; IN WITNESS WHEREOF, signatures of both, two witnesses",
+     "Add disputes, signatures and witnesses"
+    ]
+   ],
+   "notes": "Agreement without clause headings gets the note 'Give each clause a heading' (no deduction)."
+  },
+  {
+   "q": "3b",
+   "max": 5,
+   "topic": "Standards for legal opinions; principles an auditor follows in forming an opinion (Mr. Armaan)",
+   "points": [
+    [
+     "3b.1",
+     1.25,
+     "Duty of skill and care (competence; specialised matters only within expertise) and customary practice (opinion not a guarantee; know the law, research, investigate facts, flag uncertainty)",
+     "Explain skill and care, customary practice"
+    ],
+    [
+     "3b.2",
+     1.25,
+     "Not fraudulent or misleading even if technically correct; duty extends to non-clients; respect client confidentiality, decline if ethics conflict",
+     "Explain no misleading opinions; non-client ethics"
+    ],
+    [
+     "3b.3",
+     2.5,
+     "Auditor's principles (0.5 each): materiality, objectivity, completeness, timeliness, contradictory process",
+     "Explain all five auditing principles"
+    ]
+   ]
+  },
+  {
+   "q": "3c",
+   "max": 5,
+   "topic": "Types of mortgage (s.58 TPA) and advice to Mr. Arjun for his three needs",
+   "points": [
+    [
+     "3c.1",
+     0.5,
+     "Defines mortgage: transfer of an interest in specific immovable property to secure a loan",
+     "Define a mortgage"
+    ],
+    [
+     "3c.2",
+     2.5,
+     "Features (0.5 each): conditional 58(c) ostensible sale; usufructuary 58(d) possession, rents and profits; English 58(e) personal covenant, absolute transfer, re-transfer; deposit of title deeds 58(f) notified towns; anomalous 58(g)",
+     "Explain each mortgage type's features"
+    ],
+    [
+     "3c.3",
+     2,
+     "Advice: keep possession -> simple mortgage / not usufructuary (0.75); temporary transfer returned on repayment -> English or conditional (0.75); title deeds in Delhi, a notified town -> equitable mortgage (0.5)",
+     "Advise Mr. Arjun on each of his needs"
+    ]
+   ],
+   "notes": "Sections of the Transfer of Property Act are expected for full credit in 3c.2; types without sections lose 0.5 once."
+  },
+  {
+   "q": "4a",
+   "max": 5,
+   "topic": "Indenture and Cyrographum (model answer gives no text; points from the ICSI study material)",
+   "points": [
+    [
+     "4a.1",
+     1.5,
+     "Indenture: a deed between two or more parties binding each other (unlike a deed poll, by one party)",
+     "Define an indenture: deed of two or more parties"
+    ],
+    [
+     "4a.2",
+     1,
+     "Name comes from the old practice of cutting the copies along an indented (wavy) line; cutting is no longer needed",
+     "Explain why it is called an indenture"
+    ],
+    [
+     "4a.3",
+     1.5,
+     "Cyrographum: the deed written twice on one parchment with the word 'Cyrographum' between, cut through that word",
+     "Explain how a cyrographum was made"
+    ],
+    [
+     "4a.4",
+     1,
+     "Each party kept one part; matching the jagged edges proved genuineness and prevented forgery",
+     "Explain how it prevented forgery"
+    ]
+   ]
+  },
+  {
+   "q": "4b",
+   "max": 5,
+   "topic": "Draft: Board resolution approving ongoing CSR projects and transfer to the Unspent CSR Account (s.135(6))",
+   "points": [
+    [
+     "4b.1",
+     0.5,
+     "Heading stating the purpose of the resolution",
+     "Give the resolution a heading"
+    ],
+    [
+     "4b.2",
+     1,
+     "RESOLVED THAT pursuant to s.135 Companies Act 2013 read with the CSR Policy Rules 2014",
+     "Cite s.135 and the CSR Rules"
+    ],
+    [
+     "4b.3",
+     1,
+     "Approves reclassifying the projects as ongoing projects (beyond one year, up to three years), with project details",
+     "Approve the projects as ongoing (up to 3 years)"
+    ],
+    [
+     "4b.4",
+     1,
+     "RESOLVED FURTHER: transfer the unspent amount to the Unspent CSR Account within 30 days of the end of the financial year, s.135(6)",
+     "Transfer to Unspent CSR Account within 30 days"
+    ],
+    [
+     "4b.5",
+     1,
+     "Amount to be spent on those projects within three financial years",
+     "Add utilisation within three financial years"
+    ],
+    [
+     "4b.6",
+     0.5,
+     "Authorises a director/CS to sign, file and do all acts to give effect",
+     "Authorise an officer to give effect to it"
+    ]
+   ]
+  },
+  {
+   "q": "4c",
+   "max": 5,
+   "topic": "SEBI summary settlement procedure, Regulation 16, SEBI (Settlement Proceedings) Regulations 2018 (Mr. Arjun, Delta Securities)",
+   "points": [
+    [
+     "4c.1",
+     1,
+     "Cites Reg 16 of the SEBI (Settlement Proceedings) Regulations 2018; SEBI may issue a summary settlement notice before proceedings",
+     "Cite Regulation 16, Settlement Regulations 2018"
+    ],
+    [
+     "4c.2",
+     1,
+     "Notice asks the noticee to file a settlement application, pay the settlement amount and/or give undertakings; applies to delayed disclosures, wrong format etc.",
+     "State what the notice requires and when issued"
+    ],
+    [
+     "4c.3",
+     1,
+     "Within 30 calendar days: application with fee, remit the amount, comply; SEBI may extend by up to 15 days",
+     "Give the 30-day timeline and extension"
+    ],
+    [
+     "4c.4",
+     1,
+     "Rectification of the amount may be sought with the application; SEBI's decision is final; remit within 30 days of it",
+     "Explain seeking rectification of the amount"
+    ],
+    [
+     "4c.5",
+     1,
+     "Notice gives no right to avoid enforcement action; finality only by a settlement order (Reg 23)",
+     "State the notice gives no immunity"
+    ]
+   ]
+  },
+  {
+   "q": "4Ai",
+   "max": 5,
+   "topic": "Advantages of a Letter of Credit to Aarti, an importer dealing with a new Brazilian exporter",
+   "points": [
+    [
+     "4Ai.1",
+     1,
+     "Enables safe trade with an unknown foreign seller",
+     "Explain trading safely with an unknown seller"
+    ],
+    [
+     "4Ai.2",
+     1,
+     "Exporter is paid only against documents proving shipment",
+     "Explain payment only against shipping documents"
+    ],
+    [
+     "4Ai.3",
+     1,
+     "Issuing bank undertakes payment; credit risk shifts to the bank",
+     "Explain the bank's undertaking"
+    ],
+    [
+     "4Ai.4",
+     1,
+     "Better bargaining power: price or credit terms",
+     "Add the bargaining advantage"
+    ],
+    [
+     "4Ai.5",
+     1,
+     "Standard international practice; regulatory comfort",
+     "Add LC as standard trade practice"
+    ]
+   ],
+   "notes": "Another sound advantage can replace one point. Advantages to the exporter earn nothing."
+  },
+  {
+   "q": "4Aii",
+   "max": 5,
+   "topic": "Draft: Notice of ejectment under s.106 Transfer of Property Act 1882 (facts may be assumed)",
+   "points": [
+    [
+     "4Aii.1",
+     0.5,
+     "From (landlord) and To (tenant) with names and addresses",
+     "Give sender and addressee details"
+    ],
+    [
+     "4Aii.2",
+     0.5,
+     "Subject: notice of ejectment under s.106 TPA 1882",
+     "Add the subject with s.106 TPA"
+    ],
+    [
+     "4Aii.3",
+     1,
+     "Tenancy particulars: premises, monthly tenancy, rent (and any default)",
+     "State the tenancy: premises, rent, monthly"
+    ],
+    [
+     "4Aii.4",
+     1,
+     "Terminates the tenancy with 15 days' notice (6 months if agricultural/manufacturing) as per s.106",
+     "Terminate with notice as s.106 requires"
+    ],
+    [
+     "4Aii.5",
+     1,
+     "Calls on the tenant to vacate and hand over peaceful possession by a date, failing which legal proceedings for ejectment, arrears, mesne profits, costs",
+     "Demand possession by a date; warn of suit"
+    ],
+    [
+     "4Aii.6",
+     0.5,
+     "Claims arrears and damages for use and occupation",
+     "Claim arrears and damages"
+    ],
+    [
+     "4Aii.7",
+     0.5,
+     "Place, date, signature (landlord / through counsel)",
+     "Add place, date and signature"
+    ]
+   ]
+  },
+  {
+   "q": "4Aiii",
+   "max": 5,
+   "topic": "Do's of good writing for Ritu (long sentences, repetition)",
+   "points": [
+    [
+     "4Aiii.1",
+     0.5,
+     "Reduce a group of words to a single word",
+     "Add: one word for a group of words"
+    ],
+    [
+     "4Aiii.2",
+     0.5,
+     "Use a simple verb for a group of words ('decide', not 'take a decision')",
+     "Add: simple verbs"
+    ],
+    [
+     "4Aiii.3",
+     0.5,
+     "Avoid round-about constructions",
+     "Add: avoid round-about constructions"
+    ],
+    [
+     "4Aiii.4",
+     0.5,
+     "Avoid unnecessary repetition",
+     "Add: avoid repetition"
+    ],
+    [
+     "4Aiii.5",
+     0.5,
+     "Write shorter sentences",
+     "Add: shorter sentences"
+    ],
+    [
+     "4Aiii.6",
+     0.5,
+     "Express ideas in fewer words",
+     "Add: fewer words"
+    ],
+    [
+     "4Aiii.7",
+     0.5,
+     "Prefer the active voice",
+     "Add: active voice"
+    ],
+    [
+     "4Aiii.8",
+     0.5,
+     "Choose the right word",
+     "Add: the right word"
+    ],
+    [
+     "4Aiii.9",
+     1,
+     "Links the do's to Ritu's long sentences and repetition",
+     "Link the do's to Ritu's habits"
+    ]
+   ],
+   "notes": "Another genuine 'do' from the study material can replace one of 4Aiii.1-8."
+  },
+  {
+   "q": "5a",
+   "max": 5,
+   "topic": "Why each party must state its case in advance; how pleadings avoid needless evidence (Aryan Textiles v. Prakash)",
+   "points": [
+    [
+     "5a.1",
+     1,
+     "Pleadings = plaint and written statement, Order VI Rule 1 CPC",
+     "Define pleadings: Order VI Rule 1 CPC"
+    ],
+    [
+     "5a.2",
+     1.5,
+     "Objects: define issues of fact and law; fair notice to the other side; permanent record; remove irrelevant or admitted matters",
+     "Give the objects of pleadings"
+    ],
+    [
+     "5a.3",
+     1.5,
+     "Applies: plaint has no dates, delivery, invoices; written statement is a bare denial",
+     "Apply to the vague plaint and written statement"
+    ],
+    [
+     "5a.4",
+     1,
+     "Concludes: clear pleadings narrow the dispute, avoid surprise, save time and cost",
+     "Conclude: narrows issues, avoids surprise"
+    ]
+   ]
+  },
+  {
+   "q": "5b",
+   "max": 5,
+   "topic": "How the rules of pleading ensure fairness and precision",
+   "points": [
+    [
+     "5b.1",
+     1.5,
+     "Order VI Rule 2 CPC: only material facts, not law or evidence, stated concisely; counter-claim/set-off under Order VIII",
+     "Cite Order VI Rule 2: material facts, concisely"
+    ],
+    [
+     "5b.2",
+     1.5,
+     "Functions: help the court define the dispute; notice of the opponent's case; no surprise at trial",
+     "Explain notice to parties and no surprise"
+    ],
+    [
+     "5b.3",
+     1,
+     "Applies: with particulars the defendant could admit or deny; vague pleadings invite irrelevant evidence and delay",
+     "Apply to this suit's missing particulars"
+    ],
+    [
+     "5b.4",
+     1,
+     "Concludes: fairness through full knowledge, precision by confining the dispute; no relief beyond pleadings",
+     "Conclude on fairness and precision"
+    ]
+   ]
+  },
+  {
+   "q": "5c",
+   "max": 5,
+   "topic": "Why pleading legal conclusions without material facts is a defect, with examples",
+   "points": [
+    [
+     "5c.1",
+     1.5,
+     "Rule: plead facts, not law or conclusions (Order VI Rule 2); no relief on grounds not pleaded",
+     "State the rule: facts, not conclusions"
+    ],
+    [
+     "5c.2",
+     1.5,
+     "Example: 'liable to pay Rs 15 lakhs' is a conclusion; plaint should give dates, delivery, acceptance, invoices",
+     "Illustrate with the plaint's missing facts"
+    ],
+    [
+     "5c.3",
+     1,
+     "Example: 'defamed me' with no when, where, words or who heard them",
+     "Illustrate with the bare defamation claim"
+    ],
+    [
+     "5c.4",
+     1,
+     "Concludes: discloses no cause of action; liable to be struck off or dismissed",
+     "Conclude: such pleadings may be struck off"
+    ]
+   ]
+  },
+  {
+   "q": "6a",
+   "max": 5,
+   "topic": "Trial of a summons case (Mr. Ramesh, petty offence)",
+   "points": [
+    [
+     "6a.1",
+     1,
+     "Cites ss.251-259 CrPC 1973 (or the BNSS 2023 equivalent)",
+     "Cite ss.251-259 CrPC on summons cases"
+    ],
+    [
+     "6a.2",
+     0.5,
+     "Particulars of the offence stated orally; no formal charge",
+     "State that no formal charge is framed"
+    ],
+    [
+     "6a.3",
+     1,
+     "Plea of guilty recorded and may convict; in petty cases guilty plea by letter with the fine",
+     "Explain the guilty plea, incl. by letter"
+    ],
+    [
+     "6a.4",
+     1,
+     "If not guilty: prosecution evidence, defence evidence, statement of the accused",
+     "Explain the evidence stage"
+    ],
+    [
+     "6a.5",
+     0.5,
+     "Judgment of conviction or acquittal; appeal",
+     "Add the judgment stage"
+    ],
+    [
+     "6a.6",
+     1,
+     "Applies the steps to Mr. Ramesh and concludes",
+     "Apply the steps to Mr. Ramesh"
+    ]
+   ]
+  },
+  {
+   "q": "6b",
+   "max": 5,
+   "topic": "Facta probanda vs facta probantia (Riya drafting a plaint)",
+   "points": [
+    [
+     "6b.1",
+     1.5,
+     "Facta probanda: material facts forming the cause of action or defence, must be pleaded; with an example",
+     "Define facta probanda with an example"
+    ],
+    [
+     "6b.2",
+     1.5,
+     "Facta probantia: evidentiary facts that prove the material facts; with an example",
+     "Define facta probantia with an example"
+    ],
+    [
+     "6b.3",
+     1.5,
+     "Why not pleaded: pleadings state material facts, not evidence (Order VI Rule 2); lengthen and confuse; proved at trial",
+     "Explain why evidence stays out of pleadings"
+    ],
+    [
+     "6b.4",
+     0.5,
+     "Advises Riya on what her plaint should contain",
+     "Advise Riya for her plaint"
+    ]
+   ],
+   "notes": "Case citation (AIR 1993 SC 956) is a plus, not required."
+  },
+  {
+   "q": "6c",
+   "max": 5,
+   "topic": "Rule of adverse inference: Anita's medical negligence suit without expert opinion",
+   "points": [
+    [
+     "6c.1",
+     1.5,
+     "Cites s.114 illustration (g) Indian Evidence Act 1872 (or the BSA 2023 equivalent)",
+     "Cite s.114(g), Evidence Act"
+    ],
+    [
+     "6c.2",
+     1,
+     "Rule: if a party withholds the best evidence in its power without reason, the court may presume it would be unfavourable",
+     "Explain when the inference arises"
+    ],
+    [
+     "6c.3",
+     0.5,
+     "Case law, e.g. Shefali Bhargava v. Indraprastha Apollo, or that medical negligence needs expert opinion",
+     "Add case law on expert evidence"
+    ],
+    [
+     "6c.4",
+     1,
+     "Applies: Anita had access to expert opinion and did not produce it; a technical issue the court cannot decide alone",
+     "Apply to Anita's withheld expert opinion"
+    ],
+    [
+     "6c.5",
+     1,
+     "Concludes: the court may draw an adverse inference; her case is weakened",
+     "Conclude: inference may be drawn against Anita"
+    ]
+   ]
+  },
+  {
+   "q": "6Ai",
+   "max": 5,
+   "topic": "Can a practising CS appear for a telecom provider; areas of appearance under the TRAI Act 1997 (Sakshi)",
+   "points": [
+    [
+     "6Ai.1",
+     1.5,
+     "Cites s.17 TRAI Act 1997: a CS may appear before the Appellate Tribunal (TDSAT)",
+     "Cite s.17 TRAI Act: CS before TDSAT"
+    ],
+    [
+     "6Ai.2",
+     0.5,
+     "CS as defined in the CS Act 1980 holding a certificate of practice under s.6(1)",
+     "Add the certificate of practice requirement"
+    ],
+    [
+     "6Ai.3",
+     1,
+     "Applies: Sakshi, a practising CS, can represent the provider in the licensing matter",
+     "Apply to Sakshi and conclude"
+    ],
+    [
+     "6Ai.4",
+     2,
+     "Areas (0.5 each): tariffs; consumer matters (quality of service, billing, UCC); licensing; disputes between providers or with consumers",
+     "List: tariffs, consumers, licences, disputes"
+    ]
+   ]
+  },
+  {
+   "q": "6Aii",
+   "max": 5,
+   "topic": "Constitution of a SAT bench, s.15L SEBI Act 1992 (Rajeev's objection)",
+   "points": [
+    [
+     "6Aii.1",
+     1,
+     "SAT consists of a Presiding Officer and Judicial and Technical Members as notified (s.15L)",
+     "Give SAT's composition under s.15L"
+    ],
+    [
+     "6Aii.2",
+     1.5,
+     "Benches of two or more members constituted by the Presiding Officer; every bench must include at least one Judicial and one Technical Member",
+     "State a bench needs a Judicial Member"
+    ],
+    [
+     "6Aii.3",
+     0.5,
+     "Jurisdiction: appeals against SEBI orders; benches ordinarily sit at Mumbai",
+     "Add SAT's jurisdiction and seat"
+    ],
+    [
+     "6Aii.4",
+     1,
+     "Applies: a bench of only Technical Members is not properly constituted",
+     "Apply to the all-technical bench"
+    ],
+    [
+     "6Aii.5",
+     1,
+     "Concludes: Rajeev's objection is valid; a properly constituted bench must hear the appeal",
+     "Conclude: the objection is valid"
+    ]
+   ]
+  },
+  {
+   "q": "6Aiii",
+   "max": 5,
+   "topic": "Four types of class action suits, with examples and the harm addressed (Ms. Kavita)",
+   "points": [
+    [
+     "6Aiii.1",
+     1.25,
+     "Product liability / personal injury: defective products or drugs; bodily harm",
+     "Explain product liability class actions"
+    ],
+    [
+     "6Aiii.2",
+     1.25,
+     "Consumer: unfair practices, misleading ads, illegal fees; financial loss",
+     "Explain consumer class actions"
+    ],
+    [
+     "6Aiii.3",
+     1.25,
+     "Employment: unpaid wages, discrimination, unsafe conditions",
+     "Explain employment class actions"
+    ],
+    [
+     "6Aiii.4",
+     1.25,
+     "Securities: false statements, non-disclosure, insider trading; investor losses",
+     "Explain securities class actions"
+    ]
+   ],
+   "notes": "Each type needs its nature, an example and the harm; a bare name earns half."
+  }
+ ],
+ "style": {
+  "profile": "examiner style of samples 1, 3, 4",
+  "total": "typed red box 'Marks: X / 100' top right of page 1, plus typed 'X/100' and a one-line overall remark in free space near the top (never over the student's writing)",
+  "marks": "freehand red digit at the start of each answer in the left margin; halves written as '3' then a small '1', a vertical stroke and '2'; typed marks are also acceptable",
+  "ticks": "large sweeping freehand ticks, one per block of about 4-8 lines of creditworthy writing",
+  "comments": "typed red one-liners, or a short 'Analysis: In this case:' block, set on blank ruled lines under the answer"
+ }
+}

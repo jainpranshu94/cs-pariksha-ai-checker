@@ -2,6 +2,7 @@
 so the quick "is there any work?" check can run before any package is installed."""
 import json
 import os
+import re
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -9,6 +10,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUCKET = "checked-answers"          # existing public bucket that holds checked answer sheets
 FOLDER = "ai-checked"               # AI-checked copies go in their own folder inside it
+UUID = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}")
 MAX_TRIES = int(os.environ.get("MAX_TRIES", "2"))
 # Attempts submitted on or after this moment are AI-checked even if an examiner checks them first.
 # Older attempts are AI-checked only if no examiner has checked them.
@@ -68,20 +70,28 @@ class Supa:
         return f"{self.url}/storage/v1/object/public/{BUCKET}/{urllib.parse.quote(path)}"
 
     # ---- work lists
-    def eligible_attempts(self, tests):
-        """Completed, valid attempts of the configured tests that still need an AI check."""
-        ids = ",".join(tests)
+    def eligible_attempts(self, tests, only=None):
+        """Completed, valid attempts that still need an AI check: those of enabled tests, or,
+        when ONLY_ATTEMPTS lists attempt ids, just those (any configured test, even one switched
+        off or already checked by an examiner; used to compare AI and examiner marks)."""
+        if only is None:
+            only = os.environ.get("ONLY_ATTEMPTS", "").replace(" ", "").split(",")
+        only = [x for x in only if UUID.fullmatch(x or "")]
+        ids = ",".join(tests if only else [t for t, v in tests.items() if v.get("enabled", True)])
+        if not ids:
+            return []
         rows = self.select("test_attempts",
                            "select=id,mock_test_id,answer_sheet_url,submitted_at,checked_answer_url,is_invalid"
                            f"&mock_test_id=in.({ids})&status=eq.completed&ai_checked_answer_url=is.null"
-                           "&answer_sheet_url=not.is.null&order=submitted_at.asc")
+                           "&answer_sheet_url=not.is.null&order=submitted_at.asc"
+                           + (f"&id=in.({','.join(only)})" if only else ""))
         checks = {c["attempt_id"]: c for c in self.select(
             "ai_checks", f"select=attempt_id,status,tries&mock_test_id=in.({ids})")}
         out = []
         for r in rows:
             if r.get("is_invalid"):
                 continue
-            if r.get("checked_answer_url") and (r.get("submitted_at") or "") < SINCE:
+            if not only and r.get("checked_answer_url") and (r.get("submitted_at") or "") < SINCE:
                 continue                       # older attempt an examiner has already checked
             c = checks.get(r["id"])
             if c and not (c["status"] == "error" and c["tries"] < MAX_TRIES):
