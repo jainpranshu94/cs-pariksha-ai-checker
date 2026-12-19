@@ -121,11 +121,26 @@ def find_rules(bgr):
     source = "ruled lines"
     gaps = [d for d in np.diff(peaks) if h / 60 < d < h / 12] if len(peaks) > 3 else []
     if len(gaps) >= 4:
-        s = float(np.median(gaps))
-        idx = np.round((np.array(peaks) - peaks[0]) / s)
-        ok = np.abs(np.array(peaks) - (peaks[0] + idx * s)) < s * 0.25
-        A = np.vstack([np.ones(ok.sum()), idx[ok]]).T
-        a0, s = np.linalg.lstsq(A, np.array(peaks)[ok], rcond=None)[0]
+        s0 = float(np.median(gaps))
+        P = np.array(peaks)
+
+        def grid(anchor):
+            idx = np.round((P - anchor) / s0)
+            return idx, np.abs(P - (anchor + idx * s0)) < s0 * 0.25
+
+        def fit(idx, ok):
+            if len(set(idx[ok].tolist())) < 2:   # a fit needs lines at two or more grid positions
+                return None
+            A = np.vstack([np.ones(ok.sum()), idx[ok]]).T
+            fa0, fs = np.linalg.lstsq(A, P[ok], rcond=None)[0]
+            ok_fit = np.isfinite(fa0) and np.isfinite(fs) and s0 * 0.8 < fs < s0 * 1.25
+            return (float(fa0), float(fs)) if ok_fit else None
+
+        res = fit(*grid(P[0]))
+        if res is None:                          # first line is a stray one: anchor on the line most others agree with
+            best = max(P, key=lambda a: grid(a)[1].sum())
+            res = fit(*grid(best)) or (float(best), s0)
+        a0, s = res
         k0 = int(np.floor(-a0 / s)) + 1
         rules = [int(a0 + k * s) for k in range(k0, int((h - a0) / s) + 1)]
         top, bot = int(peaks[0]), int(peaks[-1])
@@ -160,7 +175,14 @@ def prepare(pdf_path, workdir):
     for i, (img, size) in enumerate(load_pages(pdf_path), 1):
         ang = skew_angle(img)
         flat, M = deskew(img, ang)
-        rules, margin, right, source = find_rules(flat)
+        try:
+            rules, margin, right, source = find_rules(flat)
+            if len(rules) < 2:
+                raise ValueError("no bands found")
+        except Exception:               # odd page (photo, landscape, blank): fall back to even bands
+            fh, fw = flat.shape[:2]
+            rules = [int(fh * 0.06 + i * fh / 32) for i in range(int(fh * 0.94 / (fh / 32)))]
+            margin, right, source = int(fw * 0.12), int(fw * 0.9), "even bands (fallback)"
         cv2.imwrite(os.path.join(workdir, f"page_{i}.png"), img)
         s = VIEW_W / flat.shape[1]
         view = Image.fromarray(cv2.cvtColor(cv2.resize(flat, (VIEW_W, int(flat.shape[0] * s)),
