@@ -2,7 +2,7 @@
  "test": "Drafting, Pleadings & Appearances - Full Test 1",
  "max": 100,
  "step": 0.5,
- "status": "draft 2026-12-19, awaiting approval",
+ "status": "draft 2026-12-19 (middle-ground calibration), awaiting approval",
  "choices": [
   {
    "name": "Q4 or Q4A",
@@ -47,11 +47,14 @@
   "100 marks: 20 parts of 5 marks each. Part I (70): Q1 case study with five sub-questions (1.1-1.5), Q2(a)-(c), Q3(a)-(c), and all parts of either Q4 or Q4A. Part II (30): Q5(a)-(c), and all parts of either Q6 or Q6A.",
   "Question 1's five sub-questions are printed 'Q1' to 'Q5' inside Question 1. Students may label them 1(a)-(e), 1(i)-(v), 1.1-1.5 or Q1-Q5; they come before the answer to 2(a). Identify them by content and order and record them as 1.1-1.5, never as questions 2-5.",
   "Mark every part the student wrote, including both Q4 and Q4A (or Q6 and Q6A) if both were attempted; the code counts the better alternative.",
-  "Marks in steps of 0.5. A point earns its marks for the substance in any wording; a section number is needed only where the point says so.",
-  "Bare points earn half: a point stated in one bare line, with no explanation or link to the facts, earns half its marks.",
-  "A case answer set out as provision, facts and conclusion that reaches the right conclusion earns at least 2 of 5, even if the provision is missing or wrong.",
-  "Full marks are rare: award 4.5 or 5 only when every point is present, explained and applied, with sections cited. Typical good answers score 3.5-4.",
-  "A correct conclusion with no reasons earns at most 1.",
+  "Marks in steps of 0.5. A point earns its marks for the substance in any wording.",
+  "Standard: calibrated between strict model-answer marking and this test's examiners. Mark fairly and give credit readily for relevant, correct content.",
+  "Brief points earn most of their marks: a correct point stated in one line without explanation earns three-quarters of its marks. A point given only as a heading earns half.",
+  "Sections: where a point asks for a section and the answer states the principle correctly without it (or with a wrong number), deduct only 0.5 from that point.",
+  "Application: an answer that states the law correctly but does not apply it to the facts loses at most 1 mark in all for the missing application and conclusion.",
+  "Floors: an attempted answer that is relevant and makes at least two correct points earns at least 2.5 of 5. A case answer reasoned to the right conclusion earns at least 3.",
+  "Full marks are rare: 4.5 or 5 only when every point is present, explained and applied. Adequate answers typically score 3; good answers 3.5-4.",
+  "A correct conclusion with no reasons earns at most 1.5.",
   "Drafting answers (2b notice, 3a agreement, 4b resolution, 4Aii notice): marked element by element; sensible extra clauses earn nothing and lose nothing. The agreement (3a) without clause headings gets the comment 'Give each clause a heading' (no deduction).",
   "Answers citing the new criminal laws (BNSS 2023, BSA 2023) in place of the CrPC or the Evidence Act earn the same marks.",
   "Unattempted parts score 0 and get no marks drawn.",
@@ -200,7 +203,7 @@
     [
      "2a.1",
      1.5,
-     "Cites s.16(c) Specific Relief Act 1963 (principle without section: 0.5)",
+     "Cites s.16(c) Specific Relief Act 1963 (principle without the section: 1)",
      "Cite s.16(c), Specific Relief Act, 1963"
     ],
     [
@@ -296,7 +299,7 @@
      "Explain informing stakeholders in advance"
     ]
    ],
-   "notes": "Each rule stated as a bare heading earns half."
+   "notes": "A rule given only as a heading earns half; with a line of explanation, three-quarters."
   },
   {
    "q": "3a",
@@ -983,5 +986,6 @@
   "marks": "freehand red digit at the start of each answer in the left margin; halves written as '3' then a small '1', a vertical stroke and '2'; typed marks are also acceptable",
   "ticks": "large sweeping freehand ticks, one per block of about 4-8 lines of creditworthy writing",
   "comments": "typed red one-liners, or a short 'Analysis: In this case:' block, set on blank ruled lines under the answer"
- }
+ },
+ "examiner_tone": "fair and reasonably generous, in line with the calibration rules"
 }

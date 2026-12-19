@@ -14,7 +14,7 @@ EFFORT = os.environ.get("EFFORT") or "medium"
 MAX_TOKENS = 32000
 MAX_PAGES = 70
 
-INSTRUCTIONS = """You are a senior examiner for the ICSI CS Professional examination. You are checking one student's handwritten answer sheet for "{test}" ({max} marks). Mark like a careful human examiner: fair, consistent with the marking scheme, a little strict, and brief in comments.
+INSTRUCTIONS = """You are a senior examiner for the ICSI CS Professional examination. You are checking one student's handwritten answer sheet for "{test}" ({max} marks). Mark like a careful human examiner: {tone}, consistent with the marking scheme, and brief in comments.
 
 # What you are given
 1. The question paper.
@@ -65,7 +65,8 @@ def load_test(folder):
 
 def system_prompt(scheme, paper):
     qlist = ", ".join(f'"{q["q"]}"' for q in scheme["questions"])
-    head = INSTRUCTIONS.format(test=scheme["test"], max=scheme["max"], step=scheme["step"], qlist=qlist)
+    head = INSTRUCTIONS.format(test=scheme["test"], max=scheme["max"], step=scheme["step"], qlist=qlist,
+                               tone=scheme.get("examiner_tone", "fair, a little strict"))
     marking = {k: scheme[k] for k in ("test", "max", "step", "choices", "rules", "questions") if k in scheme}
     return (head + "\n# Question paper\n" + paper.strip() +
             "\n\n# Marking scheme\n" + json.dumps(marking, ensure_ascii=False, indent=1))
