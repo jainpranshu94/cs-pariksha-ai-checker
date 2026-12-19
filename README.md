@@ -4,8 +4,11 @@ This job checks students' handwritten answer sheets with Claude and puts a red-p
 
 | Test | id | Status |
 |---|---|---|
-| DPA Unit Test 1 | `a72b6f86-1eb9-4c8d-8355-5b2a5e94d561` | on |
-| DPA Full Test 1 | `6f90f5ae-8b6b-4e94-a277-b4ccde1507d8` | off until its marking scheme is approved |
+| DPA Unit Test 1 (CS Professional M1) | `a72b6f86-1eb9-4c8d-8355-5b2a5e94d561` | on |
+| DPA Full Test 1 (3 series) | `6f90f5ae-…`, `f22055d2-…`, `eec33cb8-…` | off until its scheme is approved (middle-ground calibration) |
+| DPA Full Test 2 (3 series) | `d0b33ce5-…`, `4dc7340b-…`, `18e6c141-…` | off until its scheme is approved |
+
+The same paper often appears under several test series (each with its own mock test id); all ids of one paper point to the same `tests/<folder>`.
 
 ## What it does every hour
 1. **Finds work.** A quick check, before anything is installed, looks for `test_attempts` of the tests in `tests/tests.json` that meet all of these:

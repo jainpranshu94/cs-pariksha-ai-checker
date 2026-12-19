@@ -1,0 +1,852 @@
+{
+ "test": "Drafting, Pleadings & Appearances - Full Test 2",
+ "max": 100,
+ "step": 0.5,
+ "status": "draft 2026-12-19 (middle-ground calibration, as Full Test 1), awaiting approval",
+ "examiner_tone": "fair and reasonably generous, in line with the calibration rules",
+ "choices": [
+  {
+   "name": "Q6 or Q6A",
+   "labels": [
+    "Q6",
+    "Q6A"
+   ],
+   "options": [
+    [
+     "6a",
+     "6b",
+     "6c"
+    ],
+    [
+     "6Ai",
+     "6Aii",
+     "6Aiii"
+    ]
+   ]
+  }
+ ],
+ "rules": [
+  "100 marks: 20 parts of 5 marks each. Part I (70): Q1 with two case studies - case (A) Suhana questions (a)-(c) and case (B) Bharat Auto Parts questions 1-2 - then Q2(a)-(c), Q3(a)-(c), Q4(a)-(c). Part II (30): Q5(a)-(c), and all parts of either Q6 or Q6A.",
+  "Question 1 ids: case (A) (a), (b), (c) are 1Aa, 1Ab, 1Ac; case (B) questions 1 and 2 are 1B1 and 1B2. Students may label them 1(A)(a), 1A(a), 1(a), 1(B)(1), 1B Q1 and so on, or just Q1/Q2 under case (B); they come before 2(a). Identify them by content and order and never record them as questions 1 or 2.",
+  "Mark every part the student wrote, including both Q6 and Q6A if both were attempted; the code counts the better alternative.",
+  "Marks in steps of 0.5. A point earns its marks for the substance in any wording.",
+  "Standard: calibrated between strict model-answer marking and this test's examiners. Mark fairly and give credit readily for relevant, correct content.",
+  "Brief points earn most of their marks: a correct point stated in one line without explanation earns three-quarters of its marks. A point given only as a heading earns half.",
+  "Sections: where a point asks for a section and the answer states the principle correctly without it (or with a wrong number), deduct only 0.5 from that point.",
+  "Application: an answer that states the law correctly but does not apply it to the facts loses at most 1 mark in all for the missing application and conclusion.",
+  "Floors: an attempted answer that is relevant and makes at least two correct points earns at least 2.5 of 5. A case answer reasoned to the right conclusion earns at least 3.",
+  "Full marks are rare: 4.5 or 5 only when every point is present, explained and applied. Adequate answers typically score 3; good answers 3.5-4.",
+  "A correct conclusion with no reasons earns at most 1.5.",
+  "Drafting answers (3a special power of attorney, 6b special leave petition): marked element by element; sensible extra clauses earn nothing and lose nothing. The power of attorney (3a) without clause headings gets the comment 'Give each clause a heading' (no deduction).",
+  "Criminal procedure: the question paper cites the CrPC. CrPC sections, or the BNSS 2023 equivalents (438 revision = CrPC 397; 439 further inquiry = 398; 442 High Court's powers = 401; 528 inherent powers = 482; 262 discharge = 239), earn the same marks. The model answer gives some BNSS numbers one off (439-441); a wrong BNSS number costs at most 0.5 under the sections rule. Likewise IPC/BNS and Companies Act 1956/2013 equivalents are accepted.",
+  "Unattempted parts score 0 and get no marks drawn.",
+  "When a point is missing or weak, use its comment text as the one-line comment beside that answer.",
+  "Where a case answer does not apply the law to the facts, write a worked analysis instead of the one-line comment: heading 'Analysis: In this case:' and at most three points of about 15 words each, applying the provisions to the facts of the question."
+ ],
+ "questions": [
+  {
+   "q": "1Aa",
+   "max": 5,
+   "topic": "Case (A) Suhana v. State: was the Rs 20 lakh penalty deduction justified? s.74 Indian Contract Act 1872",
+   "points": [
+    [
+     "1Aa.1",
+     1.5,
+     "Cites s.74 ICA 1872: reasonable compensation not exceeding the stipulated sum; the sum is a ceiling, not an automatic entitlement (principle without the section: 1)",
+     "Cite s.74, Indian Contract Act, 1872"
+    ],
+    [
+     "1Aa.2",
+     1,
+     "Case law, e.g. ONGC v. Saw Pipes (or Fateh Chand / Kailash Nath): courts award only reasonable compensation reflecting loss",
+     "Add ONGC v. Saw Pipes: compensation must be reasonable"
+    ],
+    [
+     "1Aa.3",
+     1.5,
+     "Applies: 3.5-month delay caused largely by the strike, late clearances and the State-appointed supplier; building sound and in use; no loss proved",
+     "Apply: delays largely the State's, no loss proved"
+    ],
+    [
+     "1Aa.4",
+     1,
+     "Concludes: State not justified in deducting the full Rs 20 lakh; a fixed sum does not bind absolutely; court may award less (here Rs 10 lakh)",
+     "Conclude: not justified; court may reduce"
+    ]
+   ]
+  },
+  {
+   "q": "1Ab",
+   "max": 5,
+   "topic": "Case (A): payment for landscaping under quantum meruit, s.70 Indian Contract Act",
+   "points": [
+    [
+     "1Ab.1",
+     1,
+     "Cites s.70 ICA (non-gratuitous act); quantum meruit = reasonable payment for work done without a formal contract",
+     "Cite s.70, Indian Contract Act"
+    ],
+    [
+     "1Ab.2",
+     1.5,
+     "The three conditions (0.5 each): act lawfully done; not intended to be gratuitous; the other party enjoyed the benefit",
+     "State all three s.70 conditions"
+    ],
+    [
+     "1Ab.3",
+     1.5,
+     "Applies each condition: lawful work on the Chief Engineer's instruction, done expecting payment, State using the landscaped campus without objection",
+     "Apply each condition to the landscaping"
+    ],
+    [
+     "1Ab.4",
+     1,
+     "Concludes: Suhana is entitled to reasonable compensation (Rs 20 lakh awarded) despite no written order",
+     "Conclude: Suhana entitled to compensation"
+    ]
+   ]
+  },
+  {
+   "q": "1Ac",
+   "max": 5,
+   "topic": "Case (A): temporary vs mandatory injunction; was Suhana entitled? (Specific Relief Act 1963)",
+   "points": [
+    [
+     "1Ac.1",
+     1.5,
+     "Distinguishes: temporary injunction (s.36/37 SRA, Order XXXIX CPC) preserves status quo till disposal, preventive; mandatory injunction (s.39) compels a positive act",
+     "Distinguish temporary and mandatory injunctions"
+    ],
+    [
+     "1Ac.2",
+     1.5,
+     "Conditions for grant (0.5 each): prima facie case; balance of convenience; irreparable injury",
+     "Give the three conditions for an injunction"
+    ],
+    [
+     "1Ac.3",
+     1,
+     "Applies: project complete, inspection passed, grounds for encashing the guarantee vague",
+     "Apply the conditions to the bank guarantee"
+    ],
+    [
+     "1Ac.4",
+     1,
+     "Concludes: entitled to a temporary injunction against encashing the Rs 50 lakh guarantee and a mandatory direction to decide the landscaping bill",
+     "Conclude on both injunctions"
+    ]
+   ],
+   "notes": "Noting that courts rarely restrain encashment of a bank guarantee except for fraud or irretrievable injustice is a plus, not required."
+  },
+  {
+   "q": "1B1",
+   "max": 5,
+   "topic": "Case (B) Bharat Auto Parts: documents required under an LC; were they correctly submitted?",
+   "points": [
+    [
+     "1B1.1",
+     1.5,
+     "Main documents: bill of lading/transport document, commercial invoice, insurance certificate, certificate of origin (others: packing list, inspection certificate)",
+     "List the main LC documents"
+    ],
+    [
+     "1B1.2",
+     1,
+     "Doctrine of strict compliance: banks pay only against documents that strictly comply with the LC terms (UCP 600)",
+     "Explain strict compliance of documents"
+    ],
+    [
+     "1B1.3",
+     1.5,
+     "Identifies both discrepancies (0.75 each): insurance 100% instead of 110%; bill of lading without port of loading",
+     "Name both discrepancies in the documents"
+    ],
+    [
+     "1B1.4",
+     1,
+     "Concludes: documents not correctly submitted; China National Bank rightly refused; the importer's urgency does not override the terms",
+     "Conclude: refusal was justified"
+    ]
+   ]
+  },
+  {
+   "q": "1B2",
+   "max": 5,
+   "topic": "Case (B): what is a transferable LC; why did SinoTech use one?",
+   "points": [
+    [
+     "1B2.1",
+     1.5,
+     "Definition: beneficiary may transfer the LC wholly or partly to second beneficiaries; must be expressly marked 'transferable' (UCP 600 Art. 38)",
+     "Define a transferable LC"
+    ],
+    [
+     "1B2.2",
+     1,
+     "Used by intermediaries/traders to pay suppliers; transferable once; partial transfer if partial shipments allowed",
+     "Explain who uses it and why"
+    ],
+    [
+     "1B2.3",
+     1.5,
+     "Applies: SinoTech transferred part to its local supplier TechSupply Ltd. for partial shipment",
+     "Apply to SinoTech and TechSupply"
+    ],
+    [
+     "1B2.4",
+     1,
+     "Concludes: to source goods from its supplier through the LC while keeping secure payment",
+     "Conclude why SinoTech used it"
+    ]
+   ]
+  },
+  {
+   "q": "2a",
+   "max": 5,
+   "topic": "Has Priya made a misrepresentation under s.18 Indian Contract Act? (marshy land)",
+   "points": [
+    [
+     "2a.1",
+     1.5,
+     "Cites s.18 ICA: positive assertion of something untrue, by one who believes it true, not warranted by his information (principle without the section: 1)",
+     "Cite s.18(1), Indian Contract Act"
+    ],
+    [
+     "2a.2",
+     1,
+     "Misrepresentation is innocent: no intent to deceive needed; distinguishes fraud (s.17)",
+     "Distinguish misrepresentation from fraud"
+    ],
+    [
+     "2a.3",
+     1.5,
+     "Applies: Priya's assertion that the land suits construction, believed true without technical basis; Rohan relied on it",
+     "Apply to Priya's statement and Rohan's reliance"
+    ],
+    [
+     "2a.4",
+     1,
+     "Concludes: yes, misrepresentation; the contract is voidable at Rohan's option (s.19)",
+     "Conclude: voidable at Rohan's option (s.19)"
+    ]
+   ]
+  },
+  {
+   "q": "2b",
+   "max": 5,
+   "topic": "Objectives of the eCourts Mission Mode Project and its contribution to access to justice",
+   "points": [
+    [
+     "2b.1",
+     2,
+     "Objectives (0.5 each): efficient, time-bound citizen-centric services; decision support systems in courts; automation of processes for transparency and accessibility; enhanced judicial productivity",
+     "State the four objectives"
+    ],
+    [
+     "2b.2",
+     0.5,
+     "Implemented in District Courts, monitored by the Department of Justice (e-Committee of the Supreme Court), in phases",
+     "Add who implements and monitors it"
+    ],
+    [
+     "2b.3",
+     2.5,
+     "Access to justice (0.5 each, up to five): online case status, cause lists, orders; e-filing and e-payment; virtual hearings; less delay and cost; transparency and reach to remote litigants",
+     "Explain how it improves access to justice"
+    ]
+   ]
+  },
+  {
+   "q": "2c",
+   "max": 5,
+   "topic": "Types of legal opinions Mr. Mehra may give: nature and purpose",
+   "points": [
+    [
+     "2c.1",
+     1.25,
+     "Advice on transactions: due diligence on commercial transactions, legality and enforceability; not a substitute for the client's own diligence",
+     "Explain advice on transactions"
+    ],
+    [
+     "2c.2",
+     1.25,
+     "Advice on law: how the law applies to the client's situation, from statutes and case law",
+     "Explain advice on law"
+    ],
+    [
+     "2c.3",
+     1.25,
+     "Opinion on facts: from facts and documents, the prospects of succeeding in a claim or defence",
+     "Explain opinions on facts"
+    ],
+    [
+     "2c.4",
+     1.25,
+     "Advice on evidence: strength and sufficiency of evidence, trial preparation, damages",
+     "Explain advice on evidence"
+    ]
+   ],
+   "notes": "A type given only as a heading earns half; with a line of explanation, three-quarters."
+  },
+  {
+   "q": "3a",
+   "max": 5,
+   "topic": "Draft: Special Power of Attorney by Mr. Ramesh (Bengaluru) to his brother Mr. Suresh (Hyderabad) to sell property in Hyderabad",
+   "points": [
+    [
+     "3a.1",
+     0.5,
+     "Title and opening: 'By this Power of Attorney, I, Mr. Ramesh ... appoint my brother Mr. Suresh ... my true and lawful attorney'",
+     "Add the title and appointment of the attorney"
+    ],
+    [
+     "3a.2",
+     0.5,
+     "Purpose/recital: property at Hyderabad, principal unable to be present; property in the schedule",
+     "Add the purpose and property reference"
+    ],
+    [
+     "3a.3",
+     1,
+     "Power to negotiate, sign the agreement to sell and sale deed, present for registration and admit execution",
+     "Add powers to sell and register the deed"
+    ],
+    [
+     "3a.4",
+     0.5,
+     "Power to receive the sale consideration and give receipts",
+     "Add power to receive consideration"
+    ],
+    [
+     "3a.5",
+     0.5,
+     "Power to deliver possession to the purchaser",
+     "Add power to hand over possession"
+    ],
+    [
+     "3a.6",
+     0.5,
+     "Power to complete mutation with municipal/revenue authorities",
+     "Add power to complete mutation"
+    ],
+    [
+     "3a.7",
+     0.5,
+     "General clause for all incidental lawful acts",
+     "Add a clause for incidental acts"
+    ],
+    [
+     "3a.8",
+     0.5,
+     "Ratification: principal agrees to ratify and confirm the attorney's acts",
+     "Add the ratification clause"
+    ],
+    [
+     "3a.9",
+     0.5,
+     "Schedule of property; IN WITNESS WHEREOF, date, executant's signature, two witnesses (attestation/notary optional)",
+     "Add schedule, signature and witnesses"
+    ]
+   ],
+   "notes": "A power of attorney without clause headings gets the note 'Give each clause a heading' (no deduction)."
+  },
+  {
+   "q": "3b",
+   "max": 5,
+   "topic": "Types of e-contracts Mr. Rajesh may use and how each functions",
+   "points": [
+    [
+     "3b.1",
+     0.5,
+     "E-contracts valid under the IT Act 2000 (s.10A) with the Contract Act essentials",
+     "Add the legal basis under the IT Act"
+    ],
+    [
+     "3b.2",
+     1.25,
+     "Click-wrap: user clicks 'I agree' before access or download; consent recorded online",
+     "Explain click-wrap agreements"
+    ],
+    [
+     "3b.3",
+     1.25,
+     "Shrink-wrap: terms packed with software/products, accepted on opening or installing",
+     "Explain shrink-wrap agreements"
+    ],
+    [
+     "3b.4",
+     1.25,
+     "EDI: computer-to-computer exchange of business documents in a standard format, e.g. with suppliers",
+     "Explain EDI contracts"
+    ],
+    [
+     "3b.5",
+     0.75,
+     "Browse-wrap / online shopping agreements, and fitting the types to Rajesh's website and supply chain",
+     "Apply the types to Rajesh's business"
+    ]
+   ]
+  },
+  {
+   "q": "3c",
+   "max": 5,
+   "topic": "Admissibility of an unstamped agreement, s.35 Indian Stamp Act 1899, and the exceptions",
+   "points": [
+    [
+     "3c.1",
+     1.5,
+     "Cites s.35: an instrument chargeable with duty and not duly stamped is not admissible in evidence or acted upon (principle without the section: 1)",
+     "Cite s.35, Indian Stamp Act, 1899"
+    ],
+    [
+     "3c.2",
+     1.5,
+     "Proviso: admissible on payment of the deficient duty plus penalty (Rs 5 or ten times the deficiency, whichever is higher)",
+     "Add admission on paying duty and penalty"
+    ],
+    [
+     "3c.3",
+     1,
+     "Other exceptions (0.25 each): receipt against its giver on Re 1 penalty; contract by correspondence with one letter stamped; criminal proceedings; Government instruments / Collector's certificate (s.32)",
+     "List the other exceptions"
+    ],
+    [
+     "3c.4",
+     1,
+     "Applies and concludes: the agreement can be admitted if Mr. A pays the deficient duty and penalty; Mr. B's objection is not an absolute bar",
+     "Conclude: admissible on paying duty and penalty"
+    ]
+   ],
+   "notes": "Noting that an objection must be raised when the document is tendered (s.36) is a plus."
+  },
+  {
+   "q": "4a",
+   "max": 5,
+   "topic": "Classification of workmen under standing orders; why Ravi is a 'probationer'",
+   "points": [
+    [
+     "4a.1",
+     1,
+     "Industrial Employment (Standing Orders) Act 1946 / Model Standing Orders (now the Industrial Relations Code 2020) require classification",
+     "Cite the Standing Orders Act / IR Code"
+    ],
+    [
+     "4a.2",
+     1.5,
+     "Categories (0.25 each): permanent, probationer, badli/substitute, temporary, casual, apprentice, fixed-term",
+     "List the categories of workmen"
+    ],
+    [
+     "4a.3",
+     1,
+     "Probationer: provisionally employed in a permanent vacancy, not yet completed probation; confirmed if satisfactory (explains Ravi's status)",
+     "Explain what a probationer is, for Ravi"
+    ],
+    [
+     "4a.4",
+     1.5,
+     "Importance (0.5 each): clarity of status; rights and benefits (leave, gratuity, retrenchment); fewer disputes / job security",
+     "Explain why classification matters"
+    ]
+   ]
+  },
+  {
+   "q": "4b",
+   "max": 5,
+   "topic": "Is Sheetal's revocation of her offer effective? (ss.4-5 Indian Contract Act)",
+   "points": [
+    [
+     "4b.1",
+     1.5,
+     "s.4: revocation is complete as against the person to whom it is made when it comes to his knowledge (as against the maker, when put in transmission)",
+     "Cite s.4 on communication of revocation"
+    ],
+    [
+     "4b.2",
+     1,
+     "s.5: a proposal may be revoked before acceptance is complete as against the proposer (when acceptance is put in transmission)",
+     "Cite s.5 on when an offer can be revoked"
+    ],
+    [
+     "4b.3",
+     1.5,
+     "Applies: Priya posted her acceptance before the revocation came to her knowledge, so acceptance was complete against Sheetal",
+     "Apply the timing to Sheetal and Priya"
+    ],
+    [
+     "4b.4",
+     1,
+     "Concludes: revocation not effective; a binding contract exists",
+     "Conclude: revocation ineffective, contract formed"
+    ]
+   ]
+  },
+  {
+   "q": "4c",
+   "max": 5,
+   "topic": "Components of Suhana's legal opinion and why each is included",
+   "points": [
+    [
+     "4c.1",
+     1,
+     "Introductory matters: date, addressee/client, purpose (Suhana's date, client, purpose)",
+     "Explain the introductory matters"
+    ],
+    [
+     "4c.2",
+     1,
+     "References: documents reviewed and factual assumptions relied on",
+     "Explain the references: documents and assumptions"
+    ],
+    [
+     "4c.3",
+     1,
+     "Legal conclusions and qualifications: limited to Indian law",
+     "Explain conclusions and qualifications"
+    ],
+    [
+     "4c.4",
+     1,
+     "Peculiar matters: reliance on other counsel (the UK firm)",
+     "Explain reliance on the UK firm"
+    ],
+    [
+     "4c.5",
+     1,
+     "Signature, and why the elements matter: clarity, scope, limits liability, authentication",
+     "Explain why each element matters"
+    ]
+   ],
+   "notes": "A component named without saying why it matters earns three-quarters."
+  },
+  {
+   "q": "5a",
+   "max": 5,
+   "topic": "Scope and object of revisional jurisdiction (s.397 CrPC / s.438 BNSS); interference at charge framing (Ramesh v. State of Zandipur)",
+   "points": [
+    [
+     "5a.1",
+     1.5,
+     "s.397 CrPC (s.438 BNSS): High Court/Sessions Judge may call for records to check correctness, legality or propriety of a finding, sentence or order and regularity of proceedings",
+     "Cite s.397 CrPC on calling for records"
+    ],
+    [
+     "5a.2",
+     1,
+     "Object: supervisory and corrective, to prevent miscarriage of justice; not a second appeal; no re-appreciation of evidence",
+     "Explain the object of revision"
+    ],
+    [
+     "5a.3",
+     1.5,
+     "Charge framing / rejection of discharge is not purely interlocutory (Madhu Limaye, Amar Nath), so revisable, but interference only for patent illegality or no prima facie case",
+     "Explain limits on interference at charge stage"
+    ],
+    [
+     "5a.4",
+     1,
+     "Applies to Ramesh and concludes",
+     "Apply to Ramesh's charge order and conclude"
+    ]
+   ]
+  },
+  {
+   "q": "5b",
+   "max": 5,
+   "topic": "Are rejection of discharge and denial of bail interlocutory orders? Test and case law (s.397(2) CrPC / s.438(2) BNSS)",
+   "points": [
+    [
+     "5b.1",
+     1,
+     "s.397(2): no revision against interlocutory orders",
+     "Cite s.397(2) on interlocutory orders"
+    ],
+    [
+     "5b.2",
+     1.5,
+     "Test: interlocutory if it does not decide or affect substantive rights; an order that would end the case if decided the other way is not purely interlocutory (Amar Nath v. State of Haryana; Madhu Limaye; V.C. Shukla)",
+     "Give the test for an interlocutory order"
+    ],
+    [
+     "5b.3",
+     1,
+     "Rejection of discharge: not purely interlocutory, so revisable",
+     "Apply the test to the discharge order"
+    ],
+    [
+     "5b.4",
+     1,
+     "Denial of bail: model answer treats it as affecting liberty, so not interlocutory; the view that bail orders are interlocutory with a fresh bail application to the higher court as the remedy also earns full credit if reasoned",
+     "Apply the test to the bail order"
+    ],
+    [
+     "5b.5",
+     0.5,
+     "Concludes on both orders",
+     "Conclude on both orders"
+    ]
+   ]
+  },
+  {
+   "q": "5c",
+   "max": 5,
+   "topic": "Bar on second revision (s.397(3) CrPC / s.438(3) BNSS); exceptions and alternative remedies",
+   "points": [
+    [
+     "5c.1",
+     1.5,
+     "s.397(3): once a person applies to either the High Court or the Sessions Judge, no further application by the same person is entertained by the other",
+     "Cite s.397(3) on the bar on a second revision"
+    ],
+    [
+     "5c.2",
+     1,
+     "Object: prevent multiplicity, finality; applies to the same person",
+     "Explain the object of the bar"
+    ],
+    [
+     "5c.3",
+     1.5,
+     "Remedies (0.5 each): inherent powers s.482 CrPC (s.528 BNSS) in exceptional cases (e.g. Krishnan v. Krishnaveni); Art. 226/227; the bar does not stop the State or another person",
+     "Give the alternative remedies"
+    ],
+    [
+     "5c.4",
+     1,
+     "Applies to Ramesh: High Court rightly declined a second revision but may act under s.482 / Art. 227 to prevent miscarriage of justice",
+     "Apply to Ramesh and conclude"
+    ]
+   ]
+  },
+  {
+   "q": "6a",
+   "max": 5,
+   "topic": "Revisional jurisdiction of the High Court under the BNSS 2023 (Ms. Ira)",
+   "points": [
+    [
+     "6a.1",
+     1,
+     "BNSS ss.438-442 carry forward CrPC ss.397-401 (s.442 = High Court's powers of revision, CrPC s.401)",
+     "Name the BNSS revision provisions"
+    ],
+    [
+     "6a.2",
+     1,
+     "s.438: call for records; correctness, legality, propriety; no revision of interlocutory orders; no second revision",
+     "Explain calling for records and its bars"
+    ],
+    [
+     "6a.3",
+     0.5,
+     "s.439: power to order further inquiry into a dismissed complaint or discharged accused",
+     "Add the power to order further inquiry"
+    ],
+    [
+     "6a.4",
+     1.5,
+     "s.442 limits (0.5 each): cannot convert acquittal into conviction; no order to the accused's prejudice without hearing; no revision where an appeal lay (may treat as appeal)",
+     "State the limits on the High Court's revision"
+    ],
+    [
+     "6a.5",
+     1,
+     "Nature: supervisory and corrective, not re-appreciation of evidence; conclusion for Ms. Ira",
+     "Explain the nature of revision and conclude"
+    ]
+   ]
+  },
+  {
+   "q": "6b",
+   "max": 5,
+   "topic": "Draft: Special Leave Petition (Civil) under Art. 136 for Mr. X against the Rajasthan High Court order dated 5 June 2025 in WP 142/2025 (land acquired for a private company)",
+   "points": [
+    [
+     "6b.1",
+     1,
+     "Heading: In the Supreme Court of India, Civil Appellate Jurisdiction, SLP (C) No. __ of 2025 under Art. 136, arising from the order dated 05.06.2025 in WP 142/2025",
+     "Add the Supreme Court heading and SLP number"
+    ],
+    [
+     "6b.2",
+     0.5,
+     "Parties: Mr. X, petitioner v. State of Rajasthan & Ors., respondents (position of parties)",
+     "Add the parties and their positions"
+    ],
+    [
+     "6b.3",
+     0.5,
+     "Addressed to the Chief Justice of India and companion justices; 'most respectfully showeth'",
+     "Address it to the Chief Justice of India"
+    ],
+    [
+     "6b.4",
+     1,
+     "Questions of law: acquisition for a private company under the guise of public purpose; fraud on power; violation of the LARR Act 2013 / Art. 300A",
+     "Frame the questions of law"
+    ],
+    [
+     "6b.5",
+     0.5,
+     "Declarations under Rule 3(2) (no other SLP filed) and Rule 5 (annexures are true copies)",
+     "Add the Rule 3(2) and Rule 5 declarations"
+    ],
+    [
+     "6b.6",
+     1,
+     "Grounds: not a public purpose; mala fide / colourable exercise; 2013 Act safeguards (SIA, consent) ignored; Arts 14, 21, 300A",
+     "Add grounds of challenge"
+    ],
+    [
+     "6b.7",
+     0.5,
+     "Prayers: grant special leave; interim stay / no coercive action; advocate's signature, place, date (affidavit)",
+     "Add main and interim prayers"
+    ]
+   ]
+  },
+  {
+   "q": "6c",
+   "max": 5,
+   "topic": "Set-off and counter-claim (Order VIII Rules 6 and 6A CPC); conditions for a legal set-off (Rina v. Arjun)",
+   "points": [
+    [
+     "6c.1",
+     1,
+     "Set-off, Order VIII Rule 6: in a money suit the defendant may adjust an ascertained sum owed by the plaintiff",
+     "Explain set-off under Order VIII Rule 6"
+    ],
+    [
+     "6c.2",
+     2,
+     "Conditions (0.5 each, up to four): suit for money; ascertained sum; legally recoverable (not time-barred); recoverable by all defendants from all plaintiffs in the same character; within pecuniary jurisdiction",
+     "Give the conditions for a legal set-off"
+    ],
+    [
+     "6c.3",
+     1,
+     "Counter-claim, Order VIII Rule 6A: an independent cross-claim treated as a plaint, decided in the same suit; need not be ascertained",
+     "Contrast the counter-claim (Rule 6A)"
+    ],
+    [
+     "6c.4",
+     1,
+     "Applies: Arjun's ascertained Rs 2 lakh can be set off (Rina's claim reduced to Rs 3 lakh) or raised as a counter-claim",
+     "Apply to Arjun's Rs 2 lakh claim"
+    ]
+   ]
+  },
+  {
+   "q": "6Ai",
+   "max": 5,
+   "topic": "Will Neha succeed in an oppression petition under ss.397-398 Companies Act 1956?",
+   "points": [
+    [
+     "6Ai.1",
+     1,
+     "s.397 Companies Act 1956 (now s.241 of the 2013 Act): relief against oppression; s.398 for mismanagement / prejudicial conduct",
+     "Cite ss.397-398 (now s.241)"
+    ],
+    [
+     "6Ai.2",
+     1.5,
+     "Meaning of oppression (0.5 each): harsh, burdensome, wrongful; lack of probity and fair dealing; mala fide for a collateral purpose even if lawful (Shanti Prasad Jain, Needle Industries)",
+     "Explain what amounts to oppression"
+    ],
+    [
+     "6Ai.3",
+     1,
+     "Specific facts must be pleaded, not vague allegations (Bengal Luxmi Cotton Mills)",
+     "State that specific facts must be pleaded"
+    ],
+    [
+     "6Ai.4",
+     1.5,
+     "Applies and concludes: Neha may succeed if she proves a course of harsh, mala fide conduct with particulars; vague allegations fail",
+     "Apply to Neha and conclude"
+    ]
+   ]
+  },
+  {
+   "q": "6Aii",
+   "max": 5,
+   "topic": "Etiquette and procedural steps for a CS presenting a case before a Tribunal",
+   "points": [
+    [
+     "6Aii.1",
+     1,
+     "Preparation: paginated compilation, list of dates, citations to the Court Master, client's instructions on alternative relief",
+     "Explain preparation before the hearing"
+    ],
+    [
+     "6Aii.2",
+     1,
+     "Addressing the Bench respectfully; stating the order challenged and the relief at the outset",
+     "Explain how to open before the Bench"
+    ],
+    [
+     "6Aii.3",
+     1.5,
+     "Presentation: brief facts, issues framed, issue-wise arguments with provisions and precedents, page/para references",
+     "Explain structured presentation of arguments"
+    ],
+    [
+     "6Aii.4",
+     1,
+     "Conduct: calm, firm pace; no interrupting the opponent; decorum and dress; never mislead",
+     "Explain courtroom conduct"
+    ],
+    [
+     "6Aii.5",
+     0.5,
+     "Close: summarise, press alternative relief, thank the Bench",
+     "Add how to conclude"
+    ]
+   ]
+  },
+  {
+   "q": "6Aiii",
+   "max": 5,
+   "topic": "Endorsement and scrutiny of a petition, appeal or document under Rule 28 of the NCLT Rules 2016",
+   "points": [
+    [
+     "6Aiii.1",
+     1,
+     "Rule 28 NCLT Rules 2016: the filing counter affixes the date stamp, gives an acknowledgement/diary number, enters it in the register and sends it for scrutiny",
+     "Explain endorsement at the filing counter"
+    ],
+    [
+     "6Aiii.2",
+     1.5,
+     "If defective on scrutiny: notice to the party and returned for compliance; if not complied within 7 days of return, placed before the Registrar",
+     "Explain return of a defective document (7 days)"
+    ],
+    [
+     "6Aiii.3",
+     1,
+     "The Registrar may, for sufficient cause, return it for rectification or amendment and allow time",
+     "Add the Registrar's power to allow rectification"
+    ],
+    [
+     "6Aiii.4",
+     1,
+     "If the defect is not removed in time, the Registrar may, for reasons recorded in writing, decline to register it",
+     "Add refusal to register for uncured defects"
+    ],
+    [
+     "6Aiii.5",
+     0.5,
+     "Registered and numbered if in order; appeal against the Registrar's order to the Tribunal (Rule 63) within 15 days",
+     "Add registration and the appeal (Rule 63)"
+    ]
+   ],
+   "notes": "The model answer for this part answers a different question (right of appearance before the NCLT); these points come from Rule 28 itself. An answer only on right of appearance earns at most 1 for relevance."
+  }
+ ],
+ "style": {
+  "profile": "examiner style of samples 1, 3, 4",
+  "total": "typed red box 'Marks: X / 100' top right of page 1, plus typed 'X/100' and a one-line overall remark in free space near the top (never over the student's writing)",
+  "marks": "freehand red digit at the start of each answer in the left margin; halves written as '3' then a small '1', a vertical stroke and '2'; typed marks are also acceptable",
+  "ticks": "large sweeping freehand ticks, one per block of about 4-8 lines of creditworthy writing",
+  "comments": "typed red one-liners, or a short 'Analysis: In this case:' block, set on blank ruled lines under the answer"
+ }
+}
