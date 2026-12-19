@@ -26,7 +26,10 @@ class Supa:
         self.key = key or os.environ["SUPABASE_SERVICE_ROLE_KEY"]
 
     def _req(self, method, path, body=None, headers=None, raw=False, timeout=120):
-        h = {"apikey": self.key, "Authorization": f"Bearer {self.key}"}
+        h = {"apikey": self.key}
+        if not self.key.startswith("sb_"):      # legacy service_role JWT also goes in Authorization;
+            h["Authorization"] = f"Bearer {self.key}"   # new sb_secret_ keys go on apikey only
+        h["User-Agent"] = "cs-pariksha-ai-checker"
         h.update(headers or {})
         data = None
         if body is not None:

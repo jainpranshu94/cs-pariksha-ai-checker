@@ -35,8 +35,8 @@ To check an attempt again, delete its `ai_checks` row and clear its `ai_checked_
 1. Create a **private** GitHub repository and upload everything in this folder. Include the hidden `.github` folder: on a Mac, press Cmd+Shift+. in Finder to see it.
 2. In the repo, go to **Settings → Secrets and variables → Actions**.
    - **Secrets** tab:
-     - `ANTHROPIC_API_KEY`: from console.anthropic.com → API keys.
-     - `SUPABASE_SERVICE_ROLE_KEY`: from Supabase → Project Settings → API keys, the `service_role` / secret key. It bypasses all access rules, so keep it only here.
+     - `ANTHROPIC_API_KEY`: from platform.claude.com → Settings → API keys.
+     - `SUPABASE_SERVICE_ROLE_KEY`: from Supabase → Project Settings → API Keys → Secret keys → New secret key (an `sb_secret_…` key; the legacy `service_role` key also works until Supabase retires it). It bypasses all access rules, so keep it only here.
    - **Variables** tab:
      - `SUPABASE_URL` = `https://wdnzfykucprlawqtftil.supabase.co`
      - Optional `MODEL`: default `claude-sonnet-5-5`. Use `claude-opus-5-5` for about 2x the cost.
