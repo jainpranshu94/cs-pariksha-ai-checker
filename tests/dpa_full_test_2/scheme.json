@@ -2,7 +2,7 @@
  "test": "Drafting, Pleadings & Appearances - Full Test 2",
  "max": 100,
  "step": 0.5,
- "status": "draft 2026-12-19 (middle-ground calibration, as Full Test 1), awaiting approval",
+ "status": "draft 2026-12-19 (middle-ground calibration; 6A(iii) and BNSS points confirmed; 5(b) per model answer), awaiting approval",
  "examiner_tone": "fair and reasonably generous, in line with the calibration rules",
  "choices": [
   {
@@ -576,8 +576,8 @@
     [
      "5b.4",
      1,
-     "Denial of bail: model answer treats it as affecting liberty, so not interlocutory; the view that bail orders are interlocutory with a fresh bail application to the higher court as the remedy also earns full credit if reasoned",
-     "Apply the test to the bail order"
+     "Denial of bail (as in the model answer): it directly affects the accused's liberty, so it is not an interlocutory order and can be challenged in revision. Treating it as interlocutory earns nothing for this point.",
+     "Bail denial affects liberty: not interlocutory"
     ],
     [
      "5b.5",
