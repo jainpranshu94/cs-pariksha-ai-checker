@@ -1,0 +1,987 @@
+{
+ "test": "Compliance Management, Audit & Due Diligence - Full Test 1",
+ "max": 100,
+ "step": 0.5,
+ "status": "draft 2026-12-19 (middle-ground calibration), awaiting approval",
+ "choices": [
+  {
+   "name": "Q2 or Q2A",
+   "labels": [
+    "Q2",
+    "Q2A"
+   ],
+   "options": [
+    [
+     "2a",
+     "2b",
+     "2c",
+     "2d",
+     "2e"
+    ],
+    [
+     "2A1",
+     "2A2",
+     "2A3",
+     "2A4",
+     "2A5"
+    ]
+   ]
+  },
+  {
+   "name": "Q6 or Q6A",
+   "labels": [
+    "Q6",
+    "Q6A"
+   ],
+   "options": [
+    [
+     "6a",
+     "6b",
+     "6c",
+     "6d",
+     "6e"
+    ],
+    [
+     "6Aa",
+     "6Ab",
+     "6Ac"
+    ]
+   ]
+  }
+ ],
+ "rules": [
+  "100 marks. Part A: Q1 has five parts 1a-1e of 4 marks each, each with sub-questions (a) and (b) of 2 marks; then all parts of either Q2 (2a-2e) or Q2A (questions 1-5), 4 marks each. The paper heads Part A '20 marks', but Q1 and Q2 together carry 40. Part B (60): Q3 (questions 1-5, 3 marks each), Q4 (4a-4c, 5 each), Q5 (5a-5c, 5 each), and all parts of either Q6 (6a-6e, 3 each) or Q6A (a-c, 5 each).",
+  "Ids: Q1 parts are 1a-1e (mark (a) and (b) of a part together under that id). Q2A's questions 1-5 are 2A1-2A5. Q3's questions 1-5 are 3.1-3.5. Q6A's parts are 6Aa, 6Ab, 6Ac. Students may write 2A(1), Q3(i), 3.1, 6A(a) and so on; identify answers by content and order.",
+  "Mark every part the student wrote, including both Q2 and Q2A (or Q6 and Q6A) if both were attempted; the code counts the better alternative.",
+  "Marks in steps of 0.5. A point earns its marks for the substance in any wording.",
+  "Standard: calibrated between strict model-answer marking and this test's examiners. Mark fairly and give credit readily for relevant, correct content.",
+  "Brief points earn most of their marks: a correct point stated in one line without explanation earns three-quarters of its marks. A point given only as a heading earns half.",
+  "Sections and rules: where a point asks for a section, rule or regulation and the answer states the principle correctly without it (or with a wrong number), deduct only 0.5 from that point.",
+  "Application: an answer that states the law correctly but does not apply it to the facts loses at most 1 mark in all (0.5 on a 3-mark part) for the missing application and conclusion.",
+  "Floors scale with the part's marks: an attempted answer that is relevant and makes at least two correct points earns at least half the part (2.5 of 5, 2 of 4, 1.5 of 3). A case answer reasoned to the right conclusion earns at least 3 of 5, 2.5 of 4, 2 of 3.",
+  "Full marks are rare: only when every point is present, explained and applied. Adequate answers typically score 3 of 5, 2.5 of 4, 2 of 3; good answers 3.5-4 of 5, 3 of 4, 2.5 of 3.",
+  "A correct conclusion with no reasons earns at most 30% of the part (1.5 of 5, 1 of 4 or 3).",
+  "Current law and the model answer: where the law has moved on, the student's current position and the model answer's position earn the same. In particular: ss.92(5) and 117(2) now carry penalties (civil defaults adjudicated under s.454) - accept 'compoundable' (model) or 'penalty, adjudicated, not compounded'; LODR fines come from SEBI's standard operating procedure (the model says Schedule VII); secretarial audit applies to every listed company and to public companies with paid-up Rs 50 crore+, turnover Rs 250 crore+ or borrowings Rs 100 crore+.",
+  "Opinion questions (5a, 5c): the model answer's conclusions are the guideline (5a qualified because of the MGT-14 delay; 5c clean opinion with the delays reported as observations). A different conclusion with reasons earns the other points but not the conclusion point (half of it in 5c).",
+  "Lists ('any four', 'any two'): each correct item earns its share; genuine items not in the model answer earn the same.",
+  "Unattempted parts score 0 and get no marks drawn.",
+  "When a point is missing or weak, use its comment text as the one-line comment beside that answer.",
+  "Where a case answer (Q2, Q2A, Q3, Q4a-b, Q5, Q6) does not apply the law to the facts, write a worked analysis instead of the one-line comment: heading 'Analysis: In this case:' and at most three points of about 15 words each, applying the provisions to the facts of the question."
+ ],
+ "questions": [
+  {
+   "q": "1a",
+   "max": 4,
+   "topic": "SEBI LODR: periodic disclosures with timelines; consequences of breaching Reg 33 and Reg 30",
+   "points": [
+    [
+     "1a.1",
+     1,
+     "(a) Financial results under Reg 33: quarterly within 45 days of quarter end; annual audited results within 60 days of year end",
+     "Give the Reg 33 results timelines"
+    ],
+    [
+     "1a.2",
+     1,
+     "(a) Any two other periodic filings with timelines: shareholding pattern Reg 31 (21 days of quarter end), corporate governance report Reg 27(2) (21 days), investor grievances Reg 13(3) (21 days), outcome of board meeting Reg 30 (within 30 minutes), annual secretarial compliance report Reg 24A (60 days), statement of deviation Reg 32",
+     "Name other periodic filings with timelines"
+    ],
+    [
+     "1a.3",
+     1,
+     "(b) Fines levied by stock exchanges per day of default (SEBI's standard operating procedure; the model answer says Schedule VII) and penalties under the SEBI Act",
+     "Mention fines by exchanges / SEBI penalties"
+    ],
+    [
+     "1a.4",
+     1,
+     "(b) Continued default: suspension of trading, freezing of promoter and promoter group holdings, move to restricted trading; loss of investor confidence and reputation",
+     "Add suspension / freezing of promoter shares"
+    ]
+   ],
+   "notes": "Either source for the fines (SOP circular or 'Schedule VII' as in the model answer) earns the point."
+  },
+  {
+   "q": "1b",
+   "max": 4,
+   "topic": "ROC filings: MGT-7 and AOC-4 process and timelines; when MGT-8 is mandatory and what it covers",
+   "points": [
+    [
+     "1b.1",
+     1,
+     "(a) Timelines: MGT-7 within 60 days of the AGM (s.92(4)); AOC-4 within 30 days of the AGM (s.137)",
+     "Give the 60-day / 30-day AGM timelines"
+    ],
+    [
+     "1b.2",
+     1,
+     "(a) Process: prepared on the MCA portal with attachments (financial statements, board's report, auditor's report / shareholder details), digitally signed by a director (and CS), certified by a practising professional where required, filed with fee (additional fee for delay)",
+     "Describe the e-filing process"
+    ],
+    [
+     "1b.3",
+     1,
+     "(b) MGT-8 mandatory for a listed company, or a company with paid-up capital of Rs 10 crore or more or turnover of Rs 50 crore or more (s.92(2), Rule 11(2))",
+     "Give the MGT-8 thresholds"
+    ],
+    [
+     "1b.4",
+     1,
+     "(b) Coverage: PCS certifies that the annual return states the facts correctly and adequately and that the company has complied with the Act and rules during the year",
+     "State what MGT-8 certifies"
+    ]
+   ]
+  },
+  {
+   "q": "1c",
+   "max": 4,
+   "topic": "Compliance management tools: role in governance and risk management; compare two tools used in India",
+   "points": [
+    [
+     "1c.1",
+     1,
+     "(a) Meaning: software that maps applicable laws, tracks due dates, sends alerts, stores evidence and generates compliance reports",
+     "Explain what the tools are"
+    ],
+    [
+     "1c.2",
+     1,
+     "(a) Support to governance and risk: real-time dashboards for the Board / audit committee, ownership and audit trail, early detection of non-compliance, fewer penalties and manual errors",
+     "Link the tools to governance and risk"
+    ],
+    [
+     "1c.3",
+     1,
+     "(b) Two genuine tools used in India (e.g. Legatrix, Complinity, TeamLease RegTech, Komrisk, ComplyRelax, Ricago, MetricStream, SAP GRC), each with its features",
+     "Name two tools with their features"
+    ],
+    [
+     "1c.4",
+     1,
+     "(b) An actual comparison of the two on at least one feature (alerts, coverage of laws, audit tracking, dashboards, ERP integration)",
+     "Compare the two tools, not just list"
+    ]
+   ],
+   "notes": "Any real tools earn the marks; the model answer's Legatrix and Complinity are examples only."
+  },
+  {
+   "q": "1d",
+   "max": 4,
+   "topic": "Directors' Responsibility Statement (s.134(3)(c), 134(5)): contents, significance, accountability",
+   "points": [
+    [
+     "1d.1",
+     1.5,
+     "(a) Contents under s.134(5), at least four of six: accounting standards followed (material departures explained); policies applied consistently, judgments prudent, true and fair view; proper care for accounting records, safeguarding assets, preventing fraud; accounts on a going concern basis; internal financial controls adequate and effective (listed company); systems to comply with all laws",
+     "List the s.134(5) statements"
+    ],
+    [
+     "1d.2",
+     0.5,
+     "(a) Significance: part of the Board's report under s.134(3)(c); the Board takes responsibility for the financial statements",
+     "State where it appears and why it matters"
+    ],
+    [
+     "1d.3",
+     1,
+     "(b) Formal assurance by the Board to shareholders, investors and regulators, making directors answerable and promoting transparency",
+     "Explain how it creates accountability"
+    ],
+    [
+     "1d.4",
+     1,
+     "(b) Consequences of a false statement (penalty under s.134(8), liability under s.448/447) push directors to exercise due diligence; builds stakeholder trust",
+     "Add consequences of a false statement"
+    ]
+   ],
+   "notes": "The model answer omits the going concern statement; credit it where given."
+  },
+  {
+   "q": "1e",
+   "max": 4,
+   "topic": "Certificates/reports issued by a PCS under LODR and the Companies Act; qualifications to practise and certify",
+   "points": [
+    [
+     "1e.1",
+     2,
+     "(a) Any four: MGT-8 (s.92(2)); secretarial audit report MR-3 (s.204); annual secretarial compliance report (Reg 24A); certificate of non-disqualification of directors (Sch V para C(10)(i)); certificate on compliance with corporate governance (Sch V para E); reconciliation of share capital audit (Reg 76, SEBI DP Regulations); certification of e-forms",
+     "List the PCS certificates and reports"
+    ],
+    [
+     "1e.2",
+     1,
+     "(b) Member of ICSI (ACS/FCS) under the Company Secretaries Act, 1980, holding a Certificate of Practice (s.6)",
+     "State membership and Certificate of Practice"
+    ],
+    [
+     "1e.3",
+     1,
+     "(b) Other requirements: peer review certificate for listed-entity attestations, UDIN on certificates, registration on MCA/SEBI portals with DSC, not in employment",
+     "Add peer review, UDIN, portal registration"
+    ]
+   ]
+  },
+  {
+   "q": "2a",
+   "max": 4,
+   "topic": "Case: MD's fraud (s.447) and CFO's failure to file annual return - cognizable or non-cognizable",
+   "points": [
+    [
+     "2a.1",
+     1,
+     "MD siphoning Rs 5 crore is fraud under s.447 (imprisonment 6 months to 10 years, fine at least the amount involved, up to three times)",
+     "Identify fraud under s.447"
+    ],
+    [
+     "2a.2",
+     1,
+     "Offences under s.447 are cognizable (s.212(6)) with bail restrictions",
+     "Cite s.212(6) for cognizability"
+    ],
+    [
+     "2a.3",
+     1,
+     "CFO's non-filing (s.92(5)) is non-cognizable: s.439 makes all other offences non-cognizable; or it is now a civil default with penalty adjudicated under s.454",
+     "Explain why the filing default is non-cognizable"
+    ],
+    [
+     "2a.4",
+     1,
+     "Conclusion: MD - cognizable (fraud); CFO - non-cognizable (filing default)",
+     "Conclude for both MD and CFO"
+    ]
+   ],
+   "notes": "Either view of the CFO's default (non-cognizable offence, or civil penalty after the 2019 amendment) earns full marks."
+  },
+  {
+   "q": "2b",
+   "max": 4,
+   "topic": "Case: director prosecuted under s.447 (and insider trading) - Special Court and bench",
+   "points": [
+    [
+     "2b.1",
+     1,
+     "s.435: offences punishable with imprisonment of 2 years or more are triable only by a Special Court",
+     "Cite s.435 Special Courts"
+    ],
+    [
+     "2b.2",
+     1,
+     "Composition: single judge who is a Sessions Judge or Additional Sessions Judge; other offences by a Metropolitan Magistrate / Judicial Magistrate First Class",
+     "Explain the Special Court's composition"
+    ],
+    [
+     "2b.3",
+     1,
+     "Application: s.447 fraud (up to 10 years) is tried by the Special Court; insider trading under the SEBI Act may be noted as tried by the SEBI Act Special Court",
+     "Apply to the s.447 charge"
+    ],
+    [
+     "2b.4",
+     1,
+     "Conclusion: triable by a Special Court, single-judge bench of a Sessions Judge, not a magistrate",
+     "Conclude: Special Court, single Sessions Judge"
+    ]
+   ]
+  },
+  {
+   "q": "2c",
+   "max": 4,
+   "topic": "Case: ROC finds fraud, MCA orders SFIO investigation - simultaneous complaints, who prosecutes",
+   "points": [
+    [
+     "2c.1",
+     1.5,
+     "s.212(2): once SFIO is assigned, no other agency (including ROC) may proceed with investigation; pending cases transfer records to SFIO",
+     "Cite s.212(2): only SFIO investigates"
+    ],
+    [
+     "2c.2",
+     1.5,
+     "Prosecution: on SFIO's report the Central Government may direct SFIO to initiate prosecution; SFIO files the complaint before the Special Court (report treated as a police report, s.212(15))",
+     "Explain who prosecutes and how"
+    ],
+    [
+     "2c.3",
+     1,
+     "Conclusion: ROC and SFIO cannot proceed simultaneously; SFIO is the prosecuting authority",
+     "Conclude: no parallel ROC complaint"
+    ]
+   ]
+  },
+  {
+   "q": "2d",
+   "max": 4,
+   "topic": "Case: oppression by majority - remedy and authority",
+   "points": [
+    [
+     "2d.1",
+     1,
+     "Remedy: application to NCLT against oppression and mismanagement under s.241",
+     "Name the s.241 remedy"
+    ],
+    [
+     "2d.2",
+     1,
+     "Eligibility s.244: at least 100 members or one-tenth of members (whichever less), or members holding one-tenth of issued capital; NCLT may waive",
+     "Give the s.244 eligibility"
+    ],
+    [
+     "2d.3",
+     1,
+     "Reliefs under s.242: regulate conduct of affairs, restrain acts of the majority, set aside transactions, remove directors / change of management",
+     "List the reliefs NCLT can grant"
+    ],
+    [
+     "2d.4",
+     1,
+     "Conclusion: minority shareholders apply to NCLT under ss.241-244 (class action s.245 may be noted)",
+     "Conclude: NCLT grants relief"
+    ]
+   ]
+  },
+  {
+   "q": "2e",
+   "max": 4,
+   "topic": "Case: Sunrise Ltd's MGT-7/AOC-4 default - adjudication and appeal",
+   "points": [
+    [
+     "2e.1",
+     1,
+     "s.454: ROC officers appointed as adjudicating officers impose penalties for defaults such as s.92(5) and s.137(3)",
+     "Cite s.454 adjudication"
+    ],
+    [
+     "2e.2",
+     1,
+     "Process: show-cause notice, opportunity of being heard, written order imposing penalty and directing rectification",
+     "Describe the adjudication steps"
+    ],
+    [
+     "2e.3",
+     1,
+     "Appeal to the Regional Director within 60 days of the order (s.454(5)); RD may confirm, modify or set aside",
+     "Name the RD appeal and 60 days"
+    ],
+    [
+     "2e.4",
+     1,
+     "Conclusion applied to Sunrise Ltd: adjudicated by ROC under s.454; appeal to RD",
+     "Apply to Sunrise Ltd"
+    ]
+   ]
+  },
+  {
+   "q": "2A1",
+   "max": 4,
+   "topic": "Q2A case (ABC Ltd): which defaults are compoundable",
+   "points": [
+    [
+     "2A1.1",
+     1.5,
+     "Annual return default (s.92) and MD appointment return (s.117): compoundable as fine-based defaults under s.441 (model answer); or, after the 2019/2020 amendments, civil penalties adjudicated under s.454 - either view earns this point",
+     "Classify the two filing defaults"
+    ],
+    [
+     "2A1.2",
+     1.5,
+     "Unsecured loans from directors without the required declaration/disclosure may be deposits (Rule 2(1)(c)(viii)) - contravention of ss.73/76; compoundable depending on facts",
+     "Classify the director-loan default"
+    ],
+    [
+     "2A1.3",
+     1,
+     "Principle: s.441 - offences with fine only (or fine or imprisonment or both) can be compounded; imprisonment-only or imprisonment-and-fine offences cannot; no fraud here",
+     "State the s.441 test"
+    ]
+   ]
+  },
+  {
+   "q": "2A2",
+   "max": 4,
+   "topic": "Q2A: competent compounding authority for each offence",
+   "points": [
+    [
+     "2A2.1",
+     2,
+     "s.441(1): Regional Director (or authorised officer) where the maximum fine does not exceed Rs 25 lakh; NCLT where it does",
+     "State the Rs 25 lakh RD/NCLT split"
+    ],
+    [
+     "2A2.2",
+     2,
+     "Applied to each default: filing defaults - RD; director loans - RD unless the fine exceeds Rs 25 lakh (then NCLT), with reasons",
+     "Assign an authority to each default"
+    ]
+   ]
+  },
+  {
+   "q": "2A3",
+   "max": 4,
+   "topic": "Q2A: compounding process and documents",
+   "points": [
+    [
+     "2A3.1",
+     2,
+     "Process: board resolution; application (e-form GNL-1) through the ROC to RD/NCLT; ROC forwards with comments; hearing; compounding fee; order; intimation to ROC",
+     "Set out the compounding steps"
+    ],
+    [
+     "2A3.2",
+     2,
+     "Documents, any four: board resolution, details of default, affidavit verifying facts, copies of filings, proof of rectification, fee",
+     "List the supporting documents"
+    ]
+   ]
+  },
+  {
+   "q": "2A4",
+   "max": 4,
+   "topic": "Q2A: RD versus NCLT compounding, applied to ABC Ltd",
+   "points": [
+    [
+     "2A4.1",
+     2,
+     "Difference: RD for offences with maximum fine up to Rs 25 lakh; NCLT for higher fines / other compoundable offences",
+     "Differentiate RD and NCLT"
+    ],
+    [
+     "2A4.2",
+     2,
+     "Application: ABC Ltd's defaults are fine-based, so RD, unless any fine exceeds Rs 25 lakh",
+     "Apply the split to ABC Ltd"
+    ]
+   ]
+  },
+  {
+   "q": "2A5",
+   "max": 4,
+   "topic": "Q2A: consequences and benefits of compounding",
+   "points": [
+    [
+     "2A5.1",
+     2,
+     "Once compounded no further proceedings for that offence (s.441(5)); pending prosecution ends and the accused is discharged",
+     "State that proceedings end"
+    ],
+    [
+     "2A5.2",
+     2,
+     "Benefits: avoids prosecution and criminal record, saves time and cost, restores credibility; default must still be made good; same offence not compoundable again within 3 years",
+     "List the benefits for ABC Ltd"
+    ]
+   ]
+  },
+  {
+   "q": "3.1",
+   "max": 3,
+   "topic": "Stellar Fintech: is secretarial audit mandatory, who conducts it, scope",
+   "points": [
+    [
+     "3.1.1",
+     1,
+     "Yes: s.204 with Rule 9 - every listed company (also public companies with paid-up Rs 50 crore+, turnover Rs 250 crore+ or borrowings Rs 100 crore+); Reg 24A LODR",
+     "Cite s.204 / Rule 9 applicability"
+    ],
+    [
+     "3.1.2",
+     1,
+     "Conducted by a Practising Company Secretary (peer-reviewed PCS for a listed entity)",
+     "Say who conducts it"
+    ],
+    [
+     "3.1.3",
+     1,
+     "Scope: Companies Act and rules, SCRA, Depositories Act, FEMA, SEBI regulations, Secretarial Standards, other applicable laws; report in MR-3",
+     "Outline the scope"
+    ]
+   ],
+   "notes": "Listed status alone decides it. The model answer's 'paid-up over Rs 10 crore' is not the test (Rs 50 crore is), but give no deduction for it."
+  },
+  {
+   "q": "3.2",
+   "max": 3,
+   "topic": "M&A: type of audit under SEBI framework and objectives",
+   "points": [
+    [
+     "3.2.1",
+     1,
+     "Audit type: takeover audit / SEBI (SAST) Regulations 2011 compliance audit (model answer); due diligence audit also accepted",
+     "Name the audit for the M&A deal"
+    ],
+    [
+     "3.2.2",
+     2,
+     "Objectives, any two: SAST compliance (disclosures, open offer, pricing, timelines); valuation of target's assets and liabilities; protect shareholders and market integrity; identify risks",
+     "Give the audit's objectives"
+    ]
+   ]
+  },
+  {
+   "q": "3.3",
+   "max": 3,
+   "topic": "Insider trading allegations: audit, purpose, who conducts",
+   "points": [
+    [
+     "3.3.1",
+     1,
+     "Insider trading audit under the SEBI (PIT) Regulations 2015 (forensic audit also accepted)",
+     "Name the insider trading audit"
+    ],
+    [
+     "3.3.2",
+     1,
+     "Purpose: examine trading patterns against UPSI, handling of UPSI, trading window, structured digital database, code of conduct",
+     "Explain what the audit examines"
+    ],
+    [
+     "3.3.3",
+     1,
+     "Conducted by: SEBI's investigation / auditors appointed by SEBI, or independent / forensic auditors appointed by the company under SEBI oversight",
+     "Say who conducts it"
+    ]
+   ]
+  },
+  {
+   "q": "3.4",
+   "max": 3,
+   "topic": "Suspected vendor-payment fraud: audit and core objectives",
+   "points": [
+    [
+     "3.4.1",
+     1,
+     "Forensic audit",
+     "Name forensic audit"
+    ],
+    [
+     "3.4.2",
+     2,
+     "Objectives, any two: detect and quantify fraud, identify perpetrators, gather evidence usable in court, recommend legal/disciplinary action and controls (data analytics, forensic accounting)",
+     "Give the forensic audit's objectives"
+    ]
+   ]
+  },
+  {
+   "q": "3.5",
+   "max": 3,
+   "topic": "Attempted cyber-attack: specialised audit, components and outcomes",
+   "points": [
+    [
+     "3.5.1",
+     1,
+     "Cyber security / IT audit",
+     "Name the cyber security audit"
+    ],
+    [
+     "3.5.2",
+     1,
+     "Components: IT security controls, vulnerability assessment and penetration testing, access controls, data protection, incident response; IT Act 2000 / DPDP Act / CERT-In compliance",
+     "List the audit's components"
+    ],
+    [
+     "3.5.3",
+     1,
+     "Outcomes: identify weaknesses, risk mitigation measures, better incident response; done by certified IT security auditors",
+     "State the expected outcomes"
+    ]
+   ]
+  },
+  {
+   "q": "4a",
+   "max": 5,
+   "topic": "CSAS-1: PCS starting work on verbal assurance - compliance, mandatory elements, risks",
+   "points": [
+    [
+     "4a.1",
+     1.5,
+     "Not compliant: CSAS-1 requires appointment by the competent authority (Board, for secretarial audit) communicated in writing before work starts; verbal assurance from the CS is not enough",
+     "Say why verbal assurance breaches CSAS-1"
+    ],
+    [
+     "4a.2",
+     2,
+     "Mandatory elements, any four: written appointment; written acceptance; engagement letter with scope, period, responsibilities, reporting, fees, limitations; eligibility and independence check; communication with previous auditor",
+     "List CSAS-1 engagement elements"
+    ],
+    [
+     "4a.3",
+     1,
+     "Risks, any two: no protection in disputes on scope or fees, professional misconduct / disciplinary action, liability exposure, confidentiality and independence concerns",
+     "State the risks to the PCS"
+    ],
+    [
+     "4a.4",
+     0.5,
+     "Conclusion: stop until the Board approves and an engagement letter is accepted",
+     "Conclude: wait for formal engagement"
+    ]
+   ]
+  },
+  {
+   "q": "4b",
+   "max": 5,
+   "topic": "Secretarial audit: inconsistent, unsigned digitised registers - techniques, documentation, reporting",
+   "points": [
+    [
+     "4b.1",
+     2,
+     "Techniques, any four: inspection/verification of registers; cross-verification with minutes, allotment resolutions, PAS-3, SH-4, MGT-7, RTA/depository records; sampling / test checks; enquiry and written management representation; checklists; computer-assisted techniques",
+     "List the audit techniques"
+    ],
+    [
+     "4b.2",
+     1,
+     "Electronic registers must be authenticated and kept as required (s.120, Rules 27-28 Management & Administration Rules); digitised but unsigned registers are not compliant",
+     "Address the unsigned digital registers"
+    ],
+    [
+     "4b.3",
+     1,
+     "Documentation: working papers, copies of registers examined, representations, checklists retained (CSAS-2)",
+     "Describe the documentation"
+    ],
+    [
+     "4b.4",
+     1,
+     "Reporting: state the non-compliance as a qualification/observation in MR-3 with management's explanation; modified opinion if material; recommend correction",
+     "Explain how to report it in MR-3"
+    ]
+   ]
+  },
+  {
+   "q": "4c",
+   "max": 5,
+   "topic": "CSAS-2: materiality, professional skepticism, documentation with examples",
+   "points": [
+    [
+     "4c.1",
+     1.5,
+     "Materiality explained with an example (e.g. 1-day vs 3-month MGT-7 delay)",
+     "Explain materiality with an example"
+    ],
+    [
+     "4c.2",
+     1.5,
+     "Professional skepticism explained with an example (not relying blindly on management representations; verifying independently)",
+     "Explain skepticism with an example"
+    ],
+    [
+     "4c.3",
+     1.5,
+     "Documentation explained with an example (working papers, registers, representations, evidence retained to support MR-3 findings)",
+     "Explain documentation with an example"
+    ],
+    [
+     "4c.4",
+     0.5,
+     "Link to CSAS-2 (audit process and documentation) and how the three shape procedures from planning to reporting",
+     "Link the principles to CSAS-2"
+    ]
+   ]
+  },
+  {
+   "q": "5a",
+   "max": 5,
+   "topic": "CSAS-3: materiality of three observations and type of opinion",
+   "points": [
+    [
+     "5a.1",
+     1,
+     "Types of opinion under CSAS-3: unmodified; modified - qualified, adverse, disclaimer; decided by materiality",
+     "Name the CSAS-3 opinion types"
+    ],
+    [
+     "5a.2",
+     1,
+     "(a) MGT-14 filed 15 days late for RPT approval: material (significant filing) - as in the model answer",
+     "Classify the MGT-14 delay"
+    ],
+    [
+     "5a.3",
+     1,
+     "(b) One small loan not entered in the s.189 register: not material, a procedural lapse to note",
+     "Classify the s.189 omission"
+    ],
+    [
+     "5a.4",
+     1,
+     "(c) ID appointed without active DIN, rectified in 7 days: technical lapse, not material",
+     "Classify the DIN lapse"
+    ],
+    [
+     "5a.5",
+     1,
+     "Opinion: qualified, because of the MGT-14 delay, stated under observations/qualifications in MR-3",
+     "Conclude: qualified opinion"
+    ]
+   ],
+   "notes": "Follow the model answer's conclusions. A reasoned different classification earns the other points but not that item's point."
+  },
+  {
+   "q": "5b",
+   "max": 5,
+   "topic": "CSAS-4: reporting non-constitution of NRC (s.178) in MR-3 - structure and language",
+   "points": [
+    [
+     "5b.1",
+     1,
+     "Requirement: s.178(1) with Rule 6 of the Meetings of Board Rules requires the NRC; not constituting it is a non-compliance",
+     "Cite s.178 requirement"
+    ],
+    [
+     "5b.2",
+     1.5,
+     "Structure per CSAS-4: in the observations/qualifications part of MR-3 - facts, provision breached, period, management's explanation, impact",
+     "Give the reporting structure"
+    ],
+    [
+     "5b.3",
+     1.5,
+     "Language, like the model: 'The Company was required to constitute an NRC under Section 178... the same was not constituted during the period under review. Management has represented that the omission was due to oversight and is being rectified.'",
+     "Draft the qualification wording"
+    ],
+    [
+     "5b.4",
+     1,
+     "Opinion stays qualified unless the lapse is corrected within the audit period with no continuing effect",
+     "State the effect on the opinion"
+    ]
+   ]
+  },
+  {
+   "q": "5c",
+   "max": 5,
+   "topic": "CSAS-3/4: delays later corrected, no penalty - forming the opinion, clean opinion?, reporting principles",
+   "points": [
+    [
+     "5c.1",
+     1.5,
+     "Approach: materiality and professional judgment - delays corrected, not repetitive, no penalty or notice, mechanisms in place, so may not be material",
+     "Apply materiality to the delays"
+    ],
+    [
+     "5c.2",
+     1.5,
+     "Opinion: a clean (unmodified) opinion may be given, with the delays reported as other observations (model answer). A qualified opinion with reasons earns half of this point",
+     "Conclude: clean opinion with observations"
+    ],
+    [
+     "5c.3",
+     1,
+     "Documentation: mention the delays and their regularisation in the report; keep evidence of corrective action",
+     "Explain what to document"
+    ],
+    [
+     "5c.4",
+     1,
+     "Principles of reporting: objectivity, completeness, accuracy, transparency, fair presentation, materiality",
+     "Name the reporting principles"
+    ]
+   ]
+  },
+  {
+   "q": "6a",
+   "max": 3,
+   "topic": "NovaTech: three types of due diligence and how each helps the investor",
+   "points": [
+    [
+     "6a.1",
+     1,
+     "First type (e.g. legal) explained with its contribution to the investor's decision",
+     "Explain a first type with its use"
+    ],
+    [
+     "6a.2",
+     1,
+     "Second type (e.g. secretarial / financial) explained with its contribution",
+     "Explain a second type with its use"
+    ],
+    [
+     "6a.3",
+     1,
+     "Third type (e.g. commercial/operational, IP, tax, FEMA) explained with its contribution",
+     "Explain a third type with its use"
+    ]
+   ],
+   "notes": "A bare name of a type earns half its point."
+  },
+  {
+   "q": "6b",
+   "max": 3,
+   "topic": "Legal and secretarial due diligence: step-by-step process, documents, red flags",
+   "points": [
+    [
+     "6b.1",
+     1.5,
+     "Steps in order, at least five: engagement and scope; information request list; document review; interviews; red-flag identification; draft report; final report",
+     "Set out the steps in order"
+    ],
+    [
+     "6b.2",
+     1,
+     "Key documents: MOA/AOA, statutory registers, minutes, ROC filings, shareholding and allotment records, director disclosures, contracts, ESOP scheme, litigation, FEMA filings",
+     "List the key documents"
+    ],
+    [
+     "6b.3",
+     0.5,
+     "Red flags: classified high/medium/low, discussed with management, with corrective actions recommended",
+     "Say how red flags are handled"
+    ]
+   ]
+  },
+  {
+   "q": "6c",
+   "max": 3,
+   "topic": "Stakeholders benefiting and three advantages for investor and company",
+   "points": [
+    [
+     "6c.1",
+     1,
+     "Stakeholders: investor (GlobeEquity), NovaTech and its Board, existing shareholders/promoters, employees, regulators/creditors",
+     "Name the stakeholders"
+    ],
+    [
+     "6c.2",
+     2,
+     "Three advantages covering both sides: uncovers liabilities and supports valuation/negotiation; helps the company fix gaps and improve governance; builds trust and reduces post-deal disputes",
+     "Give three advantages for both sides"
+    ]
+   ]
+  },
+  {
+   "q": "6d",
+   "max": 3,
+   "topic": "Risks from the five red flags with recommendations",
+   "points": [
+    [
+     "6d.1",
+     0.6,
+     "Non-filing of resolutions: penalties - file pending MGT-14 with additional fee / condonation",
+     "Risk and fix for unfiled resolutions"
+    ],
+    [
+     "6d.2",
+     0.6,
+     "Director disqualified under s.164(2): office vacated (s.167(1)(a)), board decisions questionable - remove/replace, update ROC",
+     "Risk and fix for the disqualified director"
+    ],
+    [
+     "6d.3",
+     0.6,
+     "Share certificates not issued: breach of s.56(4) - issue certificates / dematerialise",
+     "Risk and fix for unissued certificates"
+    ],
+    [
+     "6d.4",
+     0.6,
+     "Ambiguous indemnity clauses: legal exposure - renegotiate with legal vetting",
+     "Risk and fix for indemnity clauses"
+    ],
+    [
+     "6d.5",
+     0.6,
+     "ESOP not approved: invalid scheme - Board approval and shareholders' special resolution (s.62(1)(b), Rule 12)",
+     "Risk and fix for the ESOP"
+    ]
+   ]
+  },
+  {
+   "q": "6e",
+   "max": 3,
+   "topic": "Possible outcomes of the due diligence report and effect on the deal",
+   "points": [
+    [
+     "6e.1",
+     2,
+     "Outcomes, any four: proceed / conditional approval (conditions precedent), renegotiated valuation or terms (indemnities, escrow), delay until issues fixed, termination",
+     "List the possible outcomes"
+    ],
+    [
+     "6e.2",
+     1,
+     "Effect on the deal linked to NovaTech's red flags (e.g. director replacement and ESOP approval as conditions precedent)",
+     "Link outcomes to the red flags"
+    ]
+   ]
+  },
+  {
+   "q": "6Aa",
+   "max": 5,
+   "topic": "Peer review: institutional framework, regulating authority, legal backing",
+   "points": [
+    [
+     "6Aa.1",
+     2,
+     "Authority: ICSI; the Peer Review Board constituted by the ICSI Council administers, supervises and guides peer review (Peer Review Guidelines 2022)",
+     "Name ICSI and the Peer Review Board"
+    ],
+    [
+     "6Aa.2",
+     1.5,
+     "Framework: practice units' attestation services reviewed by empanelled peer reviewers; peer review certificate issued",
+     "Describe how the framework works"
+    ],
+    [
+     "6Aa.3",
+     1.5,
+     "Legal backing: Company Secretaries Act, 1980 and guidelines issued by ICSI under it (SEBI's requirement of peer-reviewed PCS for listed entities may be noted)",
+     "State the legal backing"
+    ]
+   ]
+  },
+  {
+   "q": "6Ab",
+   "max": 5,
+   "topic": "Peer reviewer eligibility under ICSI Peer Review Guidelines 2022, with reasons",
+   "points": [
+    [
+     "6Ab.1",
+     4,
+     "Four requirements, e.g.: member (fellow) in good standing with no disciplinary action; minimum 10 years' post-membership experience; Certificate of Practice held (model: for 10 years); completion of peer reviewer training; no conviction / misconduct",
+     "List four eligibility requirements"
+    ],
+    [
+     "6Ab.2",
+     1,
+     "Why each matters: quality, independence, credibility of the review",
+     "Explain why each requirement matters"
+    ]
+   ],
+   "notes": "Variations in the experience figures (e.g. 10 years with 5 in practice) are accepted."
+  },
+  {
+   "q": "6Ac",
+   "max": 5,
+   "topic": "Empanelment, selection, tenure; duties and ethics of a peer reviewer",
+   "points": [
+    [
+     "6Ac.1",
+     1.5,
+     "Empanelment: application to the Peer Review Board in the prescribed form; credentials verified; training; empanelment",
+     "Describe the empanelment process"
+    ],
+    [
+     "6Ac.2",
+     1,
+     "Selection and tenure: assignment considering independence, location and expertise (practice unit may choose from a panel); empanelment valid for 3 years (model answer)",
+     "Give selection and tenure"
+    ],
+    [
+     "6Ac.3",
+     2.5,
+     "Duties and ethics, any four: independence and objectivity, confidentiality, diligence, timely fact-based report, no conflict of interest, no soliciting work from the practice unit",
+     "List the reviewer's duties"
+    ]
+   ]
+  }
+ ],
+ "style": {
+  "profile": "examiner style of samples 1, 3, 4",
+  "total": "typed red box 'Marks: X / 100' top right of page 1, plus typed 'X/100' and a one-line overall remark in free space near the top (never over the student's writing)",
+  "marks": "freehand red digit at the start of each answer in the left margin; halves written as '3' then a small '1', a vertical stroke and '2'; typed marks are also acceptable",
+  "ticks": "large sweeping freehand ticks, one per block of about 4-8 lines of creditworthy writing",
+  "comments": "typed red one-liners, or a short 'Analysis: In this case:' block, set on blank ruled lines under the answer"
+ },
+ "examiner_tone": "fair and reasonably generous, in line with the calibration rules"
+}

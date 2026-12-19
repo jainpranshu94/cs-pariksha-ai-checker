@@ -1,0 +1,108 @@
+COMPLIANCE MANAGEMENT, AUDIT & DUE DILIGENCE - FULL TEST 1
+Time: 3 hours. Maximum marks: 100. Total number of questions: 6. Answer ALL questions.
+Mark split used for checking: Q1 20 (1a-1e, 4 marks each, each with sub-questions (a) and (b) of 2 marks); Q2 or Q2A 20 (five questions of 4 marks); Q3 15 (five questions of 3 marks); Q4 15 (4a-4c, 5 each); Q5 15 (5a-5c, 5 each); Q6 15 (6a-6e, 3 each) or Q6A 15 (a-c, 5 each).
+
+PART A (printed as "20 marks"; Q1 and Q2 together carry 40)
+
+Question 1a: Filing of Compliances with Stock Exchanges under SEBI (LODR) Regulations, 2015
+a) Enumerate the key periodic disclosures a listed company must file with stock exchanges under SEBI LODR, along with their timelines.
+b) What are the consequences of non-compliance with Regulation 33 (Financial Results) and Regulation 30 (Material Disclosures)?
+
+Question 1b: Filings with Registrar of Companies (ROC) under the Companies Act, 2013
+a) Describe the process and timelines for filing e-forms MGT-7 (Annual Return) and AOC-4 (Financial Statements) with the ROC.
+b) Under what circumstances is the filing of MGT-8 (Certification by Company Secretary in Practice) mandatory, and what does it cover?
+
+Question 1c: Compliance Management Tools and Their Role in Corporate Governance
+a) What are compliance management tools, and how do they support corporate governance and risk management in large organizations?
+b) Compare two popular compliance management software tools used in India for ensuring regulatory compliance and internal audit tracking.
+
+Question 1d:
+a) Explain the contents and significance of the Directors' Responsibility Statement included in the Board's Report.
+b) How does the Directors' Responsibility Statement help in establishing accountability of the Board towards stakeholders?
+
+Question 1e:
+a) What are the key certifications or reports a Company Secretary in Practice is required to issue under SEBI LODR and the Companies Act?
+b) What qualifications and registrations are required for a Company Secretary to practice and certify compliance documents filed with regulators?
+
+Attempt all parts of either Q. No. 2 or Q. No. 2A
+
+Question 2a: ABC Ltd's Managing Director fraudulently siphoned off Rs 5 crore from company accounts. The CFO, however, failed to file the company's annual return for two consecutive years. Based on the above, classify the offences committed by the MD and CFO under the Companies Act, 2013 as cognizable or non-cognizable, and justify your reasoning.
+
+Question 2b: A director of a listed company is found guilty of insider trading and is also being prosecuted under Section 447 for committing fraud involving Rs 10 crore. Explain whether the offence is triable by a Special Court and specify the type of bench (single judge or magistrate) that would hear such a case.
+
+Question 2c: The Registrar of Companies, during a routine inspection, uncovers signs of fraudulent financial statements in XYZ Pvt Ltd. Simultaneously, the Ministry of Corporate Affairs orders SFIO to conduct an investigation. Can both ROC and SFIO file complaints simultaneously? Who is authorised to prosecute offences found during SFIO investigation?
+
+Question 2d: A group of minority shareholders in Delta Ltd. allege that the majority shareholders are using their position to siphon funds and oppress their interests. What legal remedy is available to the minority shareholders under the Companies Act, and which authority is empowered to grant relief in such cases?
+
+Question 2e: Sunrise Ltd. failed to file MGT-7 and AOC-4 within prescribed timelines. The Registrar issued a show-cause notice and later passed an order imposing penalties. Explain the adjudication process involved in this case and identify the appellate authority Sunrise Ltd. can approach if it wishes to contest the penalty.
+
+OR
+
+Question 2A. ABC Ltd., a public limited company based in Mumbai, was found to be in default under the Companies Act, 2013. During a routine compliance audit in January 2025, it was observed that:
+1. The company failed to file its annual return for FY 2022-23 within the prescribed time.
+2. It appointed a managing director without filing the prescribed return with the Registrar of Companies (RoC) under Section 117.
+3. The company accepted unsecured loans from its directors without proper disclosure.
+4. All these defaults were not fraudulent or willful in nature but were due to oversight and administrative delays.
+5. On legal advice, the Board of Directors resolved to apply for compounding of offences to avoid prosecution.
+Questions:
+1. Identify which of the above defaults qualify as compoundable offences under the Companies Act, 2013.
+2. Which authority is competent to compound each of the offences mentioned in the case? Justify your answer.
+3. What is the process that ABC Ltd. needs to follow to apply for compounding of the offences, and which documents must be submitted along with the application?
+4. Differentiate between offences that can be compounded by the Regional Director and those that must be compounded by the National Company Law Tribunal (NCLT). Apply this to ABC Ltd.'s case.
+5. If the compounding application is accepted, what are the consequences and benefits for ABC Ltd.? Will any prosecution or penalty proceedings continue? Explain.
+
+PART B (60 marks)
+
+Question 3. Stellar Fintech Ltd., a listed company operating in the fintech and digital payments space, has seen rapid growth in the last two years. In FY 2024-25, the company underwent the following events:
+1. It crossed a paid-up share capital of Rs 10 crore and turnover of Rs 250 crore.
+2. The company was involved in a merger and acquisition (M&A) deal to acquire a smaller competitor.
+3. SEBI received a complaint alleging insider trading by certain employees prior to the acquisition announcement.
+4. The company's internal control team detected financial anomalies and potential manipulation in vendor payments during an internal audit.
+5. In the same period, there was an attempted cyber-attack on the company's customer database, raising concerns about data security protocols.
+The Board of Directors called for multiple specialized audits to address compliance and governance issues, including audits mandated by the Companies Act, SEBI, and internal risk management.
+Questions:
+1. Based on the financial figures of Stellar Fintech Ltd., is the company mandated to conduct a Secretarial Audit under the Companies Act, 2013? Who can conduct this audit and what is its scope?
+2. What type of audit is typically conducted in the context of M&A transactions, especially under SEBI's regulatory framework? What are its objectives?
+3. SEBI has initiated a probe into insider trading allegations. What kind of audit is applicable here? Explain its purpose and who conducts such audits.
+4. The company suspects financial fraud in its vendor payments. What type of audit would be appropriate in this scenario, and what are the core objectives of this audit?
+5. Considering the attempted cyber-attack, which specialized audit is relevant? What are the key components and outcomes expected from this audit?
+
+Question 4.
+Question 4a: A company has approached a Practicing Company Secretary (PCS) to conduct its Secretarial Audit. The Board is yet to formally approve the appointment, but the PCS is verbally assured of the engagement by the Company Secretary of the company. The PCS starts preliminary review and correspondence. Critically analyze whether this approach is compliant with CSAS-1. What are the mandatory elements of an audit engagement under CSAS-1, and what risks does the PCS face by beginning work without a formal engagement?
+
+Question 4b: During a Secretarial Audit of a listed company, the PCS finds inconsistencies in the maintenance of Statutory Registers, especially in relation to allotment and transfer of securities. The company argues that the data is updated in internal systems and that the registers are digitized but not formally printed and signed. As a PCS, what specific audit techniques and documentation procedures should be followed to verify such records? How should the auditor report such findings in the audit report as per Secretarial Audit standards and good practices?
+
+Question 4c: Explain how the principles of Materiality, Professional Skepticism, and Documentation under CSAS-2 influence the audit procedures of a Practicing Company Secretary. Illustrate with examples from practical Secretarial Audit scenarios.
+
+Question 5.
+Question 5a: A PCS conducting Secretarial Audit of a listed company observes the following during the course of the audit:
+a) Delayed filing of MGT-14 for approval of related party transactions by 15 days
+b) Minor non-disclosure of one small loan transaction in the Register of Contracts u/s 189
+c) Appointment of an Independent Director without DIN activation, later rectified within 7 days
+Based on the principles of materiality and types of opinion under CSAS-3, what type of audit opinion should be issued? Justify the classification of each observation as material or not.
+
+Question 5b: You are drafting the Secretarial Audit Report in Form MR-3 for a public unlisted company. During the audit, you find that the company has not constituted a Nomination and Remuneration Committee, despite being required to do so under Section 178. Management explains it as an "oversight." How should this non-compliance be reported in the audit report as per CSAS-4? What is the correct structure and language to be used for such a qualification or observation?
+
+Question 5c: While auditing XYZ Pvt. Ltd., a PCS notices that many registers and filings are maintained properly but not updated within prescribed timelines. The company has taken post-facto corrective actions and has implemented internal compliance mechanisms. However, no statutory show-cause notice or penalty was issued by any authority. As per CSAS-3 and CSAS-4, how should the PCS approach forming the opinion and documenting the audit report? Should a clean opinion still be given? What principles of audit reporting should be followed in such a case?
+
+Attempt all parts of either Q. No. 6 or Q. No. 6A
+
+Question 6. NovaTech Innovations Pvt. Ltd., a technology start-up based in Bengaluru, is in the process of raising Series B funding from a foreign venture capital firm, GlobeEquity Partners. Before finalizing the investment, GlobeEquity insists on conducting a comprehensive due diligence exercise. They hire an external professional firm to carry out the due diligence on NovaTech. The objective is to assess legal compliance, financial health, intellectual property ownership, litigation risks, shareholding structure, and governance practices. In the process, the PCS appointed for legal and secretarial due diligence identifies the following:
+1. Non-filing of certain resolutions with the RoC.
+2. One of the directors is disqualified under Section 164(2).
+3. Share certificates have not been issued to a few shareholders, though allotments are recorded.
+4. The company has signed multiple vendor agreements with ambiguous indemnity clauses.
+5. The company's ESOP policy is not formally approved by the Board.
+Questions
+6a. Identify and explain at least three types of due diligence that are relevant in the context of NovaTech's proposed Series B funding. How does each type contribute to the investor's decision-making?
+6b. Outline the step-by-step process that a PCS would typically follow to conduct legal and secretarial due diligence in NovaTech's case. Mention what key documents would be reviewed and how red flags are handled.
+6c. Who are the key stakeholders that benefit from the due diligence process in this case? Explain three major advantages of conducting due diligence for both the investor and the company.
+6d. Based on the red flags identified in the case, what risks should the PCS highlight in the due diligence report? For each risk, suggest appropriate recommendations or actions the company should undertake.
+6e. Assuming due diligence is completed and the report is submitted to GlobeEquity, explain the possible outcomes that may result from the findings. How might these findings affect the investment deal?
+
+OR
+
+Question 6A
+a. Explain the institutional framework for Peer Review of Practising Company Secretaries in India. Which authority is responsible for regulating, supervising, and guiding the Peer Review process? Also, mention the legal or regulatory backing that enables such peer reviews.
+b. What are the eligibility criteria and qualifications for a Company Secretary to become a Peer Reviewer under the ICSI Peer Review Guidelines, 2022 (as amended)? List at least four essential requirements and explain why each is important.
+c. Describe the empanelment process of Peer Reviewers. How is the selection made, and what is the tenure or validity of such empanelment? Additionally, explain the core duties and ethical expectations from a Peer Reviewer during a peer review engagement.
