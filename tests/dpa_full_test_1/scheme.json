@@ -2,7 +2,7 @@
  "test": "Drafting, Pleadings & Appearances - Full Test 1",
  "max": 100,
  "step": 0.5,
- "status": "draft 2026-12-19 (middle-ground calibration), awaiting approval",
+ "status": "draft 2026-12-19 (middle-ground calibration), awaiting approval; wrong-conclusion cap 1.5 added 2026-12-19",
  "choices": [
   {
    "name": "Q4 or Q4A",
@@ -55,6 +55,7 @@
   "Floors: an attempted answer that is relevant and makes at least two correct points earns at least 2.5 of 5. A case answer reasoned to the right conclusion earns at least 3.",
   "Full marks are rare: 4.5 or 5 only when every point is present, explained and applied. Adequate answers typically score 3; good answers 3.5-4.",
   "A correct conclusion with no reasons earns at most 1.5.",
+  "Wrong conclusion: where an answer states the law correctly but reaches a different conclusion from the model answer, the wrong conclusion costs at most 1.5 marks of that part in all (even where a point says a contrary view earns nothing, the part loses no more than 1.5 for the conclusion). A reasoned answer of this kind earns at least 2 of 5. Only the model answer's conclusion earns full marks; comment on the wrong conclusion.",
   "Drafting answers (2b notice, 3a agreement, 4b resolution, 4Aii notice): marked element by element; sensible extra clauses earn nothing and lose nothing. The agreement (3a) without clause headings gets the comment 'Give each clause a heading' (no deduction).",
   "Answers citing the new criminal laws (BNSS 2023, BSA 2023) in place of the CrPC or the Evidence Act earn the same marks.",
   "Unattempted parts score 0 and get no marks drawn.",

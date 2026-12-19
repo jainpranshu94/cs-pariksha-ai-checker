@@ -2,7 +2,7 @@
  "test": "Compliance Management, Audit & Due Diligence - Full Test 1",
  "max": 100,
  "step": 0.5,
- "status": "approved 2026-12-19 (mark split confirmed; model answer prevails where views differ); calibration pending",
+ "status": "approved 2026-12-19 (mark split confirmed; model answer prevails where views differ); calibration pending; wrong-conclusion cap 1.5 added 2026-12-19",
  "choices": [
   {
    "name": "Q2 or Q2A",
@@ -61,6 +61,7 @@
   "Floors scale with the part's marks: an attempted answer that is relevant and makes at least two correct points earns at least half the part (2.5 of 5, 2 of 4, 1.5 of 3). A case answer reasoned to the right conclusion earns at least 3 of 5, 2.5 of 4, 2 of 3.",
   "Full marks are rare: only when every point is present, explained and applied. Adequate answers typically score 3 of 5, 2.5 of 4, 2 of 3; good answers 3.5-4 of 5, 3 of 4, 2.5 of 3.",
   "A correct conclusion with no reasons earns at most 30% of the part (1.5 of 5, 1 of 4 or 3).",
+  "Wrong conclusion: where an answer states the law correctly but reaches a different conclusion from the model answer, the wrong conclusion costs at most 1.5 marks of that part in all (even where a point says a contrary view earns nothing, the part loses no more than 1.5 for the conclusion). A reasoned answer of this kind earns at least 2 of 5, 1.5 of 4, 1 of 3. Only the model answer's conclusion earns full marks; comment on the wrong conclusion.",
   "Model answer prevails: for this paper the model answer is correct wherever views differ (e.g. the annual return and s.117 defaults are compoundable; takeover audit for the M&A deal; LODR fines under Schedule VII; the peer reviewer criteria; the opinions in 5a and 5c). An answer matching it earns full marks; a contrary view earns nothing for that point unless the point says it earns half. Correct extra detail that does not contradict the model answer is accepted.",
   "Opinion questions (5a, 5c): the model answer's conclusions are correct (5a qualified because of the MGT-14 delay; 5c clean opinion with the delays reported as observations). A different conclusion earns the other points but not the conclusion point.",
   "Lists ('any four', 'any two'): each correct item earns its share; genuine items not in the model answer earn the same.",

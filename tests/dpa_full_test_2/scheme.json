@@ -2,7 +2,7 @@
  "test": "Drafting, Pleadings & Appearances - Full Test 2",
  "max": 100,
  "step": 0.5,
- "status": "draft 2026-12-19 (middle-ground calibration; 6A(iii) and BNSS points confirmed; 5(b) per model answer), awaiting approval",
+ "status": "draft 2026-12-19 (middle-ground calibration; 6A(iii) and BNSS points confirmed; 5(b) per model answer), awaiting approval; wrong-conclusion cap 1.5 added 2026-12-19",
  "examiner_tone": "fair and reasonably generous, in line with the calibration rules",
  "choices": [
   {
@@ -37,6 +37,7 @@
   "Floors: an attempted answer that is relevant and makes at least two correct points earns at least 2.5 of 5. A case answer reasoned to the right conclusion earns at least 3.",
   "Full marks are rare: 4.5 or 5 only when every point is present, explained and applied. Adequate answers typically score 3; good answers 3.5-4.",
   "A correct conclusion with no reasons earns at most 1.5.",
+  "Wrong conclusion: where an answer states the law correctly but reaches a different conclusion from the model answer, the wrong conclusion costs at most 1.5 marks of that part in all (even where a point says a contrary view earns nothing, the part loses no more than 1.5 for the conclusion). A reasoned answer of this kind earns at least 2 of 5. Only the model answer's conclusion earns full marks; comment on the wrong conclusion.",
   "Drafting answers (3a special power of attorney, 6b special leave petition): marked element by element; sensible extra clauses earn nothing and lose nothing. The power of attorney (3a) without clause headings gets the comment 'Give each clause a heading' (no deduction).",
   "Criminal procedure: the question paper cites the CrPC. CrPC sections, or the BNSS 2023 equivalents (438 revision = CrPC 397; 439 further inquiry = 398; 442 High Court's powers = 401; 528 inherent powers = 482; 262 discharge = 239), earn the same marks. The model answer gives some BNSS numbers one off (439-441); a wrong BNSS number costs at most 0.5 under the sections rule. Likewise IPC/BNS and Companies Act 1956/2013 equivalents are accepted.",
   "Unattempted parts score 0 and get no marks drawn.",
