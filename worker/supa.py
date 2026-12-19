@@ -85,7 +85,8 @@ class Supa:
     def eligible_attempts(self, tests, only=None):
         """Completed, valid attempts that still need an AI check: those of enabled tests, or,
         when ONLY_ATTEMPTS lists attempt ids, just those (any configured test, even one switched
-        off or already checked by an examiner; used to compare AI and examiner marks)."""
+        off or already checked by an examiner; used to compare AI and examiner marks).
+        Newest submissions first, so students waiting now are checked before the old backlog."""
         if only is None:
             only = os.environ.get("ONLY_ATTEMPTS", "").replace(" ", "").split(",")
         only = [x for x in only if UUID.fullmatch(x or "")]
@@ -95,7 +96,7 @@ class Supa:
         rows = self.select("test_attempts",
                            "select=id,mock_test_id,answer_sheet_url,submitted_at,checked_answer_url,is_invalid,ai_checked_answer_url"
                            f"&mock_test_id=in.({ids})&status=eq.completed"
-                           "&answer_sheet_url=not.is.null&order=submitted_at.asc"
+                           "&answer_sheet_url=not.is.null&order=submitted_at.desc"
                            + (f"&id=in.({','.join(only)})" if only else ""))
         checks = {c["attempt_id"]: c for c in self.select(
             "ai_checks", f"select=attempt_id,status,tries,submitted_at&mock_test_id=in.({ids})")}
