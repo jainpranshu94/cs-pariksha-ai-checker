@@ -1,0 +1,30 @@
+DRAFTING, PLEADINGS & APPEARANCES - UNIT TEST 1
+Time: 1.5 hours. Maximum marks: 50. Answer ALL 10 questions; each carries 5 marks.
+
+1. Mr. Arjun enters into a contract with Ms. Rina to sell his agricultural land and a farmhouse for ₹50 lakhs. Later, it turns out that due to legal issues, Arjun is unable to transfer ownership of the farmhouse, which forms a substantial part of the contract value. However, he is willing to transfer the agricultural land. Ms. Rina still wants the agricultural land and is ready to pay the agreed price for the whole contract minus the value of the farmhouse. She also agrees to give up all claims for the farmhouse and any compensation. Based on this situation, explain whether Ms. Rina can demand specific performance of the part that Mr. Arjun can perform.
+
+2. Mr. Rajiv is the Company Secretary of ZenTech Private Limited. The Board of Directors has recently approved a new policy related to work-from-home flexibility. Rajiv has been instructed to ensure that all employees are informed about this policy in a manner that is cost-effective, quick, and can be accessed in the future if required. Based on the above situation, answer the following:
+(a) What mode of communication should Rajiv choose to disseminate the policy and why?
+(b) Explain any three advantages of using that mode in this context.
+
+3. Mr. Vikas Sharma, a resident of Pune and owner of a commercial shop at Shop No. 15, Ground Floor, Lotus Mall, Pune, grants the premises to Mr. Raj Mehta, a businessman, for office use on a Leave and Licence basis for 11 months at a monthly licence fee of ₹25,000. The licensee will bear electricity and maintenance charges. Vikas wants to prohibit any sub-letting and ensure the property is returned in good condition. Draft a Leave and Licence Agreement incorporating the key clauses based on the specimen model.
+
+4. Mr. Rakesh is buying a piece of land from Mr. Suresh. The sale deed includes a Habendum Clause that begins with "TO HAVE AND TO HOLD" and mentions Rakesh's ownership rights. It also includes an Exceptions and Reservations Clause stating that Suresh will continue to use a small path on the land to reach his nearby plot. Both parties have signed this clause. Based on this, explain the purpose of the Habendum Clause and the Exceptions and Reservations Clause in this transaction.
+
+5. Ms. Neha receives an offer from Mr. Varun to buy her laptop. On Monday at 9:00 AM, Neha sends a letter by post to accept the offer. However, at 10:00 AM the same day, she sends an email to Varun revoking her acceptance. The email reaches Varun before the acceptance letter is delivered. Based on the above situation, explain whether Neha's revocation of acceptance is valid.
+
+6. Alpha Textiles Pvt. Ltd., an Indian company, wants to import goods from Mr. Sameer in Germany. It asks Axis Bank to open a Letter of Credit (LC), which is sent to Mr. Sameer through Deutsche Bank. Since Mr. Sameer is unsure about Axis Bank, he asks Commerzbank to add confirmation to the LC. Based on this information, identify the role of each party involved in the LC transaction.
+(i) Alpha Textiles Pvt. Ltd.
+(ii) Axis Bank
+(iii) Mr. Sameer
+(iv) Deutsche Bank
+(v) Commerzbank
+
+7. Mr. Arif executes a document transferring a small piece of land worth ₹90 to his neighbour Mr. Kabir. He also gives a signed receipt confirming that he has received full payment. The land is not gifted, and the lease involved is for only 8 months. Later, Mr. Kabir asks if the documents need to be registered to be valid. Based on the above facts, explain whether registration of these documents is mandatory or optional under Section 18 of the Registration Act, 1908.
+
+8. Mr. Ramesh Sharma, aged 65 years, a resident of Mumbai, owns a self-acquired residential flat located at Flat No. 503, Maple Heights Apartments, Andheri West, Mumbai-400058. Out of natural love and affection, he wishes to gift this flat to his only son, Mr. Suresh Sharma, aged 35 years, who is also residing with him at the same address. The market value of the flat is ₹95 lakhs. Mr. Suresh has accepted the gift and is willing to bear all future taxes and charges related to the property. As a student of Company Secretaryship, you are required to:
+(a) Draft a Gift Deed for the above transaction in respect of immovable property, incorporating all essential clauses.
+
+9. Ms. Kavya is preparing a legal sale deed for a client. To ensure clarity and accuracy in her drafting, she refers to the Oxford Dictionary for general words and Wharton's Law Lexicon for legal terms. She also checks recent case law to understand the current legal meaning of certain phrases and ensures that her choice of words reflects exactly what the client intends to convey. Based on this situation, explain the key guidelines that Ms. Kavya followed while selecting words and phrases for drafting the legal document.
+
+10. An exporter's bill under LC is dishonoured by the importer. The negotiating bank demands repayment from the exporter. The exporter claims that the LC was "without recourse." Is the bank entitled to recover the amount from the exporter?

@@ -1,0 +1,431 @@
+{
+ "test": "Drafting, Pleadings & Appearances - Unit Test 1",
+ "max": 50,
+ "step": 0.5,
+ "status": "approved 2026-12-19",
+ "rules": [
+  "All 10 questions compulsory, 5 marks each.",
+  "Marks in steps of 0.5. A point earns its marks for the substance in any wording; a section number is needed only where the point says so.",
+  "Bare points earn half: a point stated in one bare line, with no explanation or link to the facts, earns half its marks.",
+  "A case answer set out as provision, facts and conclusion that reaches the right conclusion earns at least 2 of 5, even if the provision is missing or wrong.",
+  "Full marks are rare: award 4.5 or 5 only when every point is present, explained and applied, with sections cited. Typical good answers score 3.5-4.",
+  "A correct conclusion with no reasons earns at most 1.",
+  "Drafting answers (Q3, Q8): marked clause by clause; sensible extra clauses earn nothing and lose nothing. Drafts without clause headings get the comment 'Give each clause a heading' (no deduction).",
+  "Unattempted questions score 0 and get no marks drawn.",
+  "When a point is missing or weak, use its comment text as the one-line comment beside that answer.",
+  "Where a case answer does not apply the law to the facts, write a worked analysis instead of the one-line comment: heading 'Analysis: In this case:' and at most three points of about 15 words each, applying the provisions to the facts of the question."
+ ],
+ "questions": [
+  {
+   "q": "1",
+   "max": 5,
+   "topic": "Specific performance of part of a contract, s.12(3) Specific Relief Act 1963",
+   "points": [
+    [
+     "1.1",
+     1.5,
+     "Cites s.12(3) Specific Relief Act 1963 (principle without section: 0.5)",
+     "Cite s.12(3), Specific Relief Act, 1963"
+    ],
+    [
+     "1.2",
+     1,
+     "Party unable to perform a considerable part cannot get or be compelled to specific performance of the whole",
+     "State the rule when a considerable part can't be performed"
+    ],
+    [
+     "1.3",
+     1.5,
+     "Both conditions: pays whole price less unperformed part; relinquishes all claims to rest and to compensation (0.75 each)",
+     "Both conditions: reduced price + giving up all claims"
+    ],
+    [
+     "1.4",
+     1,
+     "Rina meets both conditions; she can enforce transfer of the agricultural land",
+     "Apply to Ms. Rina and conclude"
+    ]
+   ],
+   "notes": "Citing s.12(2) earns nothing for 1.1; 1.2-1.4 can still score."
+  },
+  {
+   "q": "2",
+   "max": 5,
+   "topic": "Circular to communicate a new policy; (a) 2 marks, (b) 3 marks",
+   "points": [
+    [
+     "2.1",
+     1,
+     "(a) Names a circular, paper or electronic (email circular / intranet notice counts)",
+     "Name the mode: a circular"
+    ],
+    [
+     "2.2",
+     1,
+     "(a) Links circular to low cost, speed and future reference",
+     "Link the mode to cost, speed and record"
+    ],
+    [
+     "2.3",
+     1,
+     "(b) Economical: reaches all employees at little cost",
+     "Explain why it is economical"
+    ],
+    [
+     "2.4",
+     1,
+     "(b) Expeditious: everyone receives it quickly and at once",
+     "Explain why it is quick"
+    ],
+    [
+     "2.5",
+     1,
+     "(b) Ease of reference: written record kept for the future",
+     "Explain the record / future reference"
+    ]
+   ],
+   "notes": "Another sound advantage can replace one of 2.3-2.5. An oral mode (meeting, phone) earns nothing for 2.1-2.2."
+  },
+  {
+   "q": "3",
+   "max": 5,
+   "topic": "Draft Leave and Licence Agreement, Shop No. 15, Lotus Mall, Pune",
+   "points": [
+    [
+     "3.1",
+     1,
+     "Title, place, date; Vikas Sharma as Licensor, Raj Mehta as Licensee ('hereinafter referred to as')",
+     "Describe the parties as Licensor and Licensee"
+    ],
+    [
+     "3.2",
+     0.5,
+     "Recitals: Licensor owns Shop No. 15, Ground Floor, Lotus Mall, Pune; request for office use",
+     "Add recitals: ownership and purpose"
+    ],
+    [
+     "3.3",
+     0.5,
+     "Grant for office use only; no tenancy or interest created",
+     "State that no tenancy is created"
+    ],
+    [
+     "3.4",
+     1,
+     "11-month term; fee Rs 25,000 per month with due date (0.5 each)",
+     "Add the 11-month term / Rs 25,000 fee"
+    ],
+    [
+     "3.5",
+     0.5,
+     "Licensee pays electricity and maintenance",
+     "Add who pays electricity and maintenance"
+    ],
+    [
+     "3.6",
+     0.5,
+     "No sub-letting, assignment or parting with possession",
+     "Add the bar on sub-letting"
+    ],
+    [
+     "3.7",
+     0.5,
+     "Return in good condition, fair wear and tear excepted",
+     "Add return in good condition"
+    ],
+    [
+     "3.8",
+     0.5,
+     "Termination by notice, jurisdiction, signatures of both, two witnesses (all four)",
+     "Add termination, jurisdiction, signatures, witnesses"
+    ]
+   ],
+   "notes": "Deduct 0.5 once for landlord/tenant or lease wording: a licence creates no interest."
+  },
+  {
+   "q": "4",
+   "max": 5,
+   "topic": "Habendum clause and Exceptions & Reservations clause in a sale deed",
+   "points": [
+    [
+     "4.1",
+     1.5,
+     "Habendum defines the estate the buyer takes, absolute or limited; begins 'To have and to hold'",
+     "Explain what estate the habendum defines"
+    ],
+    [
+     "4.2",
+     0.5,
+     "Habendum follows the premises and limits/explains the estate granted",
+     "Add where the habendum sits in the deed"
+    ],
+    [
+     "4.3",
+     1.5,
+     "Exceptions & reservations keep back a right for the seller, e.g. right of way",
+     "Explain what the clause keeps for the seller"
+    ],
+    [
+     "4.4",
+     0.5,
+     "Must be clear and lawful; 'subject to'; signed by both parties",
+     "Add when a reservation is valid"
+    ],
+    [
+     "4.5",
+     1,
+     "Rakesh gets full ownership; Suresh keeps use of the path; title is clear",
+     "Apply to Mr. Rakesh and Mr. Suresh"
+    ]
+   ],
+   "notes": "Either term earns 4.3; exception vs reservation distinction is a plus, not required. No TPA section required."
+  },
+  {
+   "q": "5",
+   "max": 5,
+   "topic": "Revocation of acceptance, ss.4-5 Indian Contract Act 1872",
+   "points": [
+    [
+     "5.1",
+     1,
+     "Cites s.5 Indian Contract Act 1872 (s.4 also accepted)",
+     "Cite s.5 (and s.4), Indian Contract Act"
+    ],
+    [
+     "5.2",
+     1,
+     "Acceptance revocable until its communication is complete against the acceptor, not afterwards",
+     "State until when an acceptance can be revoked"
+    ],
+    [
+     "5.3",
+     1.5,
+     "Complete against proposer when posted; against acceptor when it reaches proposer's knowledge (0.75 each)",
+     "Give both completion rules"
+    ],
+    [
+     "5.4",
+     1,
+     "Email reached Varun before the 9 AM letter, so revocation in time",
+     "Apply the timing to Neha's email and letter"
+    ],
+    [
+     "5.5",
+     0.5,
+     "Revocation valid; no contract formed",
+     "Conclude: revocation valid, no contract"
+    ]
+   ],
+   "notes": "Treating acceptance as final once posted earns nothing for 5.4-5.5 (posting binds Varun, not Neha)."
+  },
+  {
+   "q": "6",
+   "max": 5,
+   "topic": "Parties to a Letter of Credit; each party 0.5 role + 0.5 explanation",
+   "points": [
+    [
+     "6.1",
+     1,
+     "Alpha Textiles: applicant/opener, importer asking its bank to open the LC",
+     "Role: applicant / opener"
+    ],
+    [
+     "6.2",
+     1,
+     "Axis Bank: issuing/opening bank, undertakes to pay on compliant documents",
+     "Role: issuing bank"
+    ],
+    [
+     "6.3",
+     1,
+     "Mr. Sameer: beneficiary, exporter in whose favour the LC is opened",
+     "Role: beneficiary"
+    ],
+    [
+     "6.4",
+     1,
+     "Deutsche Bank: advising/notifying bank, passes LC to exporter",
+     "Role: advising bank"
+    ],
+    [
+     "6.5",
+     1,
+     "Commerzbank: confirming bank, adds its own promise to pay",
+     "Role: confirming bank"
+    ]
+   ],
+   "notes": "Bare list of five correct roles without explanation = 2.5. 'Confirming bank' earns full credit whoever requested confirmation."
+  },
+  {
+   "q": "7",
+   "max": 5,
+   "topic": "Optional registration, s.18 Registration Act 1908",
+   "points": [
+    [
+     "7.1",
+     1,
+     "Cites s.18 Registration Act 1908 as list of optionally registrable documents",
+     "Cite s.18, Registration Act, 1908"
+    ],
+    [
+     "7.2",
+     1,
+     "Instruments (not gifts/wills) on immovable property under Rs 100 optional (cl. a): the Rs 90 transfer",
+     "Link the Rs 90 transfer to s.18(a)"
+    ],
+    [
+     "7.3",
+     1,
+     "Receipt acknowledging payment for such right optional (cl. b)",
+     "Link the receipt to s.18(b)"
+    ],
+    [
+     "7.4",
+     1,
+     "Lease not exceeding one year optional (cl. c): the 8-month lease",
+     "Link the 8-month lease to s.18(c)"
+    ],
+    [
+     "7.5",
+     1,
+     "Registration optional, not mandatory; not a gift",
+     "Conclude: optional, not compulsory"
+    ]
+   ],
+   "notes": "Contrasting s.17 is a plus, no extra marks. Clause letters not required if the rule is right."
+  },
+  {
+   "q": "8",
+   "max": 5,
+   "topic": "Draft Gift Deed, Flat No. 503, Maple Heights, Andheri West, Mumbai",
+   "points": [
+    [
+     "8.1",
+     1,
+     "Title, place, date; Ramesh Sharma (65) as Donor, Suresh Sharma (35, son) as Donee, with address",
+     "Describe Donor and Donee fully"
+    ],
+    [
+     "8.2",
+     0.5,
+     "Recitals: self-acquired flat; natural love and affection",
+     "Add recitals: ownership, love and affection"
+    ],
+    [
+     "8.3",
+     1,
+     "Gift voluntary, without consideration, absolutely ('to have and to hold')",
+     "State a voluntary gift without consideration"
+    ],
+    [
+     "8.4",
+     0.5,
+     "Donee's acceptance recorded",
+     "Record the Donee's acceptance"
+    ],
+    [
+     "8.5",
+     0.5,
+     "Possession handed over; Donee bears future taxes and charges",
+     "Add possession and who pays taxes"
+    ],
+    [
+     "8.6",
+     0.5,
+     "Free from encumbrances; gift irrevocable",
+     "Add: free from encumbrances, irrevocable"
+    ],
+    [
+     "8.7",
+     0.5,
+     "Schedule: Flat No. 503, Maple Heights Apartments, Andheri West, Mumbai-400058; value Rs 95 lakh",
+     "Add a schedule describing the flat"
+    ],
+    [
+     "8.8",
+     0.5,
+     "In witness whereof; signatures of Donor and Donee; two attesting witnesses",
+     "Add signatures and two witnesses"
+    ]
+   ],
+   "notes": "Deduct 0.5 once for sale wording ('in consideration of'): a gift has no consideration."
+  },
+  {
+   "q": "9",
+   "max": 5,
+   "topic": "Guidelines for choosing words and phrases in drafting",
+   "points": [
+    [
+     "9.1",
+     1,
+     "Ordinary words: standard dictionary (Oxford, Webster's)",
+     "Add: standard dictionary for ordinary words"
+    ],
+    [
+     "9.2",
+     1,
+     "Legal terms: law dictionary (Wharton's Law Lexicon, Mitra's)",
+     "Add: law dictionary for legal terms"
+    ],
+    [
+     "9.3",
+     1,
+     "Current accepted meaning, checked with case law",
+     "Add: current meaning, checked with case law"
+    ],
+    [
+     "9.4",
+     1,
+     "Words express exactly what the client/parties intend",
+     "Add: words must show the client's intention"
+    ],
+    [
+     "9.5",
+     1,
+     "Each guideline tied to what Kavya did; conclusion",
+     "Apply each guideline to Ms. Kavya"
+    ]
+   ],
+   "notes": "Another sound guideline (technical words in proper sense; Maxwell's Interpretation of Statutes) can replace one of 9.1-9.4."
+  },
+  {
+   "q": "10",
+   "max": 5,
+   "topic": "LC bill negotiated without recourse",
+   "points": [
+    [
+     "10.1",
+     1.5,
+     "With recourse: negotiating bank can recover from exporter if importer does not pay",
+     "Explain the with-recourse rule"
+    ],
+    [
+     "10.2",
+     1.5,
+     "Without recourse: exporter's liability ends on negotiation; bank cannot recover",
+     "Explain the without-recourse rule"
+    ],
+    [
+     "10.3",
+     1,
+     "Applies rules to the dishonoured bill and the exporter's claim",
+     "Apply the rules to the dishonoured bill"
+    ],
+    [
+     "10.4",
+     1,
+     "Bank cannot recover if truly without recourse; could if with recourse",
+     "Conclude both ways: without vs with recourse"
+    ]
+   ],
+   "notes": "UCP 600 reference welcome, no extra marks."
+  }
+ ],
+ "style": {
+  "profile": "examiner style of samples 1, 3, 4",
+  "total": "typed red box 'Marks: X / 50' top right of page 1, plus typed 'X/50' and a one-line overall remark in free space near the top (never over the student's writing)",
+  "marks": "freehand red digit at the start of each answer in the left margin; halves written as '3' then a small '1', a vertical stroke and '2'; typed marks are also acceptable",
+  "ticks": "large sweeping freehand ticks, one per block of about 4-8 lines of creditworthy writing",
+  "comments": "typed red one-liners, or a short 'Analysis: In this case:' block, set on blank ruled lines under the answer"
+ }
+}
