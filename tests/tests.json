@@ -1,9 +1,4 @@
 {
- "a72b6f86-1eb9-4c8d-8355-5b2a5e94d561": {
-  "name": "DPA Unit Test 1 (CS Professional M1)",
-  "folder": "dpa_unit_test_1",
-  "enabled": true
- },
  "6f90f5ae-8b6b-4e94-a277-b4ccde1507d8": {
   "name": "DPA Full Test 1 (CS Professional Drafting)",
   "folder": "dpa_full_test_1",
@@ -33,5 +28,15 @@
   "name": "DPA Full Test 2 (CS Professional M1, 2nd series)",
   "folder": "dpa_full_test_2",
   "enabled": false
+ },
+ "f448b32d-ef94-4927-8209-81ac515738da": {
+  "name": "DPA Unit Test 1 (CS Professional Drafting)",
+  "folder": "dpa_unit_test_1",
+  "enabled": true
+ },
+ "a72b6f86-1eb9-4c8d-8355-5b2a5e94d561": {
+  "name": "DPA Unit Test 1 (CS Professional M1)",
+  "folder": "dpa_unit_test_1",
+  "enabled": true
  }
 }
