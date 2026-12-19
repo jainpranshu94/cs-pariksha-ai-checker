@@ -2,7 +2,7 @@
  "test": "Compliance Management, Audit & Due Diligence - Full Test 2",
  "max": 100,
  "step": 0.5,
- "status": "draft 2026-12-19 (CMADD FT1 rules: model answer prevails, wrong-conclusion cap 1.5); awaiting calibration",
+ "status": "approved 2026-12-19 (mark split incl. Q4/Q6 4-3.5 confirmed; model answer prevails; wrong-conclusion cap 1.5); calibration pending",
  "choices": [
   {
    "name": "Q2 or Q2A",
