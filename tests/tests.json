@@ -57,16 +57,16 @@
  "4f436f5f-ed5b-4fcf-8e73-2dc8b991ce76": {
   "name": "CMADD Full Test 2 (CS Professional CMADD)",
   "folder": "cmadd_full_test_2",
-  "enabled": false
+  "enabled": true
  },
  "8f92aaa2-9e3e-4c32-ad90-0a52a48bb81e": {
   "name": "CMADD Full Test 2 (CS Professional M1)",
   "folder": "cmadd_full_test_2",
-  "enabled": false
+  "enabled": true
  },
  "304f1c19-e048-4d7a-aff9-f0f30962f876": {
   "name": "CMADD Full Test 2 (CS Professional M1, 2nd series)",
   "folder": "cmadd_full_test_2",
-  "enabled": false
+  "enabled": true
  }
 }

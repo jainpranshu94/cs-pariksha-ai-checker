@@ -8,7 +8,7 @@ This job checks students' handwritten answer sheets with Claude and puts a red-p
 | DPA Full Test 1 (3 series) | `6f90f5ae-…`, `f22055d2-…`, `eec33cb8-…` | on |
 | DPA Full Test 2 (3 series) | `d0b33ce5-…`, `4dc7340b-…`, `18e6c141-…` | on |
 | CMADD Full Test 1 (3 series) | `7c317d72-…`, `fa5bc47a-…`, `3c4d89dd-…` | on |
-| CMADD Full Test 2 (3 series) | `4f436f5f-…`, `8f92aaa2-…`, `304f1c19-…` | off, awaiting calibration |
+| CMADD Full Test 2 (3 series) | `4f436f5f-…`, `8f92aaa2-…`, `304f1c19-…` | on |
 
 The same paper often appears under several test series (each with its own mock test id); all ids of one paper point to the same `tests/<folder>`.
 
