@@ -51,9 +51,10 @@ def prepare_sheet(url, tmp):
 
 def cost_usd(model, u):
     pin, pout = PRICES.get(model, PRICES["claude-sonnet-5-5"])
-    tin = (u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0) +
-           u.get("cache_read_input_tokens", 0))
-    return round((tin * pin + u.get("output_tokens", 0) * pout) / 2e6, 4)   # batch = half price; upper bound
+    # cache writes cost 1.25x input, cache reads 0.1x; batch = half price
+    tin = (u.get("input_tokens", 0) + 1.25 * u.get("cache_creation_input_tokens", 0) +
+           0.1 * u.get("cache_read_input_tokens", 0))
+    return round((tin * pin + u.get("output_tokens", 0) * pout) / 2e6, 4)
 
 
 # ------------------------------------------------------------------ submit
