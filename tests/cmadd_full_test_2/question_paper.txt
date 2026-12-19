@@ -1,0 +1,86 @@
+COMPLIANCE MANAGEMENT, AUDIT & DUE DILIGENCE - FULL TEST 2
+Time: 3 hours. Maximum marks: 100. Answer ALL questions.
+Mark split used for checking: Q1 20 (1A-1E, 4 marks each, each with two tasks of 2 marks); Q2 or Q2A 20 (five questions of 4 marks); Q3 15 (a-c, 5 each); Q4 15 (a 4, b 3.5, c 4, d 3.5); Q5 15 (a-c, 5 each); Q6 15 (a 4, b 3.5, c 3.5, d 4) or Q6A 15 (Q1-Q3, 5 each).
+
+PART A (printed as "20 marks"; Q1 and Q2 together carry 40)
+1. Asteria Technologies Ltd., a mid-sized listed company on the NSE and BSE, is entering its 7th year of operations. The company is known for its robust tech solutions and has been expanding rapidly. However, during the recent AGM, stakeholders raised concerns regarding delays in filings, poor compliance management practices, and lack of clarity on the roles and responsibilities of the Board and compliance officers. The Board of Directors, led by Chairperson Ms. Meera Nair, has decided to undertake a thorough internal review of Asteria’s corporate governance and compliance procedures. The Company Secretary (CS), Mr. Rohan Mehta, has been tasked with preparing a report covering key aspects of compliance under SEBI (LODR) Regulations, Companies Act, and the implementation of compliance tools. Asteria is also undergoing its annual audit, and the statutory auditors and secretarial auditors are closely examining the company’s ROC filings, Board reports, and internal compliance protocols.
+Issues to Address:
+1A. Stock Exchange Compliances under SEBI (LODR) Regulations, 2015 Mr. Mehta is reviewing Asteria’s compliance history under SEBI LODR Regulations. He needs to list down the key periodic disclosures to be filed with the stock exchanges and ensure timelines are being followed. He also highlights that the company delayed its Q3 financial results last year and failed to disclose a board-level resignation promptly.
+Tasks:
+* Enumerate the key periodic disclosures under SEBI LODR and their timelines.
+* Explain the consequences of non-compliance with Regulation 33 (Financial Results) and Regulation 30 (Material Events).
+1B. Filings with Registrar of Companies (ROC) During a recent MCA system check, it was found that AOC-4 and MGT-7 filings were made post the prescribed timeline for FY 2023-24. There’s also confusion over whether MGT-8 is applicable to Asteria, since its paid-up capital crossed Rs 10 crore.
+Tasks:
+* Outline the process and timelines for AOC-4 and MGT-7 filings.
+* Explain the conditions under which MGT-8 is mandatory and what it certifies.
+1C. Compliance Management Tools in Corporate Governance To prevent future delays and lapses, the Board is considering deploying a compliance management software. They want to understand how these tools work and compare two software solutions used in India.
+Tasks:
+* Describe what compliance management tools are and how they support governance.
+* Compare two popular compliance tools used in India.
+1D. Directors’ Responsibility Statement (DRS) While drafting the Board’s Report, the Directors seek clarity on the Directors’ Responsibility Statement and how it builds accountability.
+Tasks:
+* Explain the contents and significance of the DRS.
+* Discuss how the DRS helps build accountability to stakeholders.
+1E. Role of Company Secretary in Practice Asteria has engaged a Company Secretary in Practice (PCS) for secretarial audit and certification. The Board wants to understand the certifications the PCS provides under SEBI and the Companies Act, and what qualifications are needed for a CS to certify documents.
+Tasks:
+* List the key certifications a PCS issues under SEBI LODR and Companies Act.
+* Describe the qualifications and registrations needed to act as a PCS.
+Attempt all parts of either Q. No. 2 or Q. No. 2A
+Question-2 Mr. Arjun Mehta, a Company Secretary in Practice, was served with a complaint alleging professional misconduct for issuing a Secretarial Audit Report without verifying statutory registers. The complaint was forwarded to the Director (Discipline), and prima facie evidence was found. Fearing a formal disciplinary proceeding, Mr. Mehta decided to file a Settlement Application under the provisions of the Company Secretaries (Settlement of Disciplinary Matters) Guidelines, 2023. He submitted the application 70 days after receiving the notice of prima facie opinion. Later, Mr. Mehta attempted to withdraw his application, claiming new legal advice discouraged settlement. Meanwhile, the High Powered Advisory Committee (HPAC) reviewed the matter and advised that the case is not fit for settlement, as it involved gross negligence and loss of stakeholder trust. The Disciplinary Committee subsequently rejected the application, and the matter was restored to the regular inquiry process.
+Questions:
+Q2a. Was Mr. Mehta’s settlement application filed within the permissible time limit under the ICSI Settlement Guidelines, 2023?
+Q2b. Can Mr. Mehta withdraw his application for settlement once submitted? What is the legal position under the guidelines?
+Q2c. What role does the High Powered Advisory Committee (HPAC) play in the settlement process, and how does its advice affect the decision?
+Q2d. What are the possible grounds for rejection of a settlement application by the Disciplinary Committee?
+Q2e. What happens when a settlement application is rejected? What is the next course of action under the disciplinary mechanism?
+OR
+Question-2A. Sparkon Industries Ltd., a private company, was being investigated by the Registrar of Companies (RoC) for alleged non-compliance and irregularities. During inspection, the RoC found that:
+1. Mr. Anil Kapoor (Managing Director) and Ms. Kavita Joshi (Company Secretary) had falsified company records and submitted false statements in the annual return.
+2. Upon being asked for explanations, both failed to respond to notices and did not furnish documents.
+3. It was discovered that the same offence had been committed earlier, but no corrective action was taken, and the company continued to benefit from the false disclosures.
+4. Mr. Kapoor was found to have unauthorizedly taken away an official laptop belonging to the company after resignation.
+5. The company later claimed it was a clerical error and promised to fix the issue but did not cooperate during the proceedings. The RoC recommended prosecution under Sections 447 , 448 , 450, 451 and 452 of the Companies Act, 2013.
+Questions:
+Q1. What constitutes fraud under Section 447, and how does it apply to the actions of the directors in this case?
+Q2. How is Section 448 relevant in the context of falsified annual returns submitted by the company?
+Q3. Since Mr. Kapoor and Ms. Joshi did not reply to RoC notices, can they be penalized under Section 450? Explain the provision.
+Q4. How does Section 451 apply if the company had committed the same default earlier?
+Q5. What remedy does the law provide under Section 452 for the unauthorized possession of company property like the laptop taken by Mr. Kapoor?
+PART B (60 marks)
+Question-3. ABC Foundation, a registered non-profit organization, has been running a community development program in rural areas of Maharashtra. The program focuses on education, sanitation, and women empowerment. The Foundation received a CSR grant from a listed company and is required to ensure transparency, accountability, and proper utilization of the funds. To evaluate the effectiveness of the program, the company has recommended conducting a social audit as per the latest ICSI Social Audit Standards. The management of ABC Foundation has engaged a practicing Company Secretary as a social auditor to carry out the social audit and submit the report. The auditor is expected to verify the outcomes of the social program, ensure community involvement, assess sustainability, and report any discrepancies.
+Questions:
+a. Based on the above case, explain the concept of Social Audit and how it differs from traditional financial audit. Why is it important for an NGO like ABC Foundation?
+b. As a Social Auditor, what checklist items should you include in your Social Audit process while evaluating the education and women empowerment programs of ABC Foundation?
+c. Explain any two ICSI Social Audit Standards (SAS) that are applicable in the context of the above case. How do these standards guide the social auditor in performing an effective audit?
+Question-4. Zenith Manufacturing Ltd. is a mid-sized company engaged in the production of automobile components. The company has recently undergone internal restructuring and implemented a new ERP system to streamline operations across finance, procurement, and inventory management. The Board of Directors has appointed an internal audit team to assess the effectiveness of internal controls, compliance, and risk management practices under the new system. The audit team is led by Mr. Rohan, a certified internal auditor, who is expected to apply professional audit principles and techniques to conduct the audit efficiently. During the audit process, Mr. Rohan emphasizes the importance of maintaining a clear audit trail, uses audit sampling to review large volumes of inventory data, and ensures proper documentation in working papers. He also trains his team on the fundamental principles of auditing, including objectivity, professional skepticism, and confidentiality.
+Questions:
+a. Based on the above scenario, explain any four fundamental principles of auditing that Mr. Rohan and his team must adhere to during the audit of Zenith Manufacturing Ltd.
+b. What is an audit trail, and how does it contribute to the reliability and transparency of the audit findings in the context of Zenith’s new ERP system?
+c. Define audit sampling. Why is it used in audits like inventory verification, and what are the two main types of sampling methods that Mr. Rohan can apply?
+d. What are audit working papers? Mention any four key contents that should be included in the working papers maintained by Mr. Rohan’s audit team.
+Question-5. NovaTech Ltd. is a listed technology company operating in the fintech space. As part of its annual compliance requirements under Section 204 of the Companies Act, 2013, it is subject to Secretarial Audit, which must be conducted by a practicing Company Secretary (PCS). The Board of NovaTech has appointed Ms. Ananya, a seasoned PCS, to conduct the Secretarial Audit for FY 2024–25. As part of her responsibilities, Ms. Ananya must comply with the Secretarial Audit Standards (CSAS) issued by the Institute of Company Secretaries of India (ICSI), specifically:
+* CSAS-3 – Forming of Opinion
+* CSAS-4 – Secretarial Audit Report During the course of her audit, Ms. Ananya encountered certain challenges such as:
+* Delay in receiving signed minutes from the company’s board.
+* Non-disclosure of certain related party transactions.
+* Difficulty in accessing some compliance records from a subsidiary. She must now complete her audit, form an opinion, and issue the report in compliance with CSAS-3 and CSAS-4.
+Questions:
+a. What are the key considerations Ms. Ananya should keep in mind as per CSAS-3 while evaluating whether the company has complied with applicable laws and regulations? How should she handle cases where information is not made available to her?
+b. What are the essential components that must be included in the Secretarial Audit Report under CSAS-4, and how should adverse observations (e.g., related party non-disclosures) be reported?
+c. How does adherence to CSAS-3 and CSAS-4 ensure the reliability, transparency, and accountability of the Secretarial Audit process? Illustrate with reference to Ms. Ananya’s responsibilities in the NovaTech Ltd. audit.
+Attempt all parts of either Q. No. 6 or Q. No. 6A
+Question-6.
+Q6a. As per Section 138 of the Companies Act, 2013, which companies are required to appoint an internal auditor, and who can be appointed for this purpose?
+Q6b. Why is independence of the internal auditor important, and what measures should a company take to ensure the internal auditor remains independent during the audit?
+Q6c. What are the key techniques used in conducting an internal audit? Explain how at least two of them help in evaluating internal controls effectively.
+Q6d. Outline the general process of internal audit from planning to reporting. How does each stage contribute to achieving the objectives of internal audit?
+OR
+Question-6A. Orion Biotech Ltd., a mid-sized pharmaceutical company, is planning to acquire a smaller biotech start-up, GeneCure Labs, which has developed a promising new vaccine. Before finalizing the acquisition, Orion's Board mandates a comprehensive ethical due diligence process to identify any red flags related to compliance, business integrity, and stakeholder practices. During the ethical review, the due diligence team discovers:
+* GeneCure Labs has no formal code of ethics or whistleblower policy.
+* There are unverified reports of clinical trials being conducted without full informed consent from participants in a remote region.
+* One of the founders allegedly has a conflict of interest due to personal investments in a competitor company.
+* Despite these concerns, the company shows strong scientific results and high growth potential. The Chief Ethics Officer at Orion, Mr. Kapoor, must now advise the Board on how to proceed.
+Questions:
+Q1. What is ethical due diligence, and why is it important in M&A (merger and acquisition) decisions like the one involving Orion Biotech and GeneCure Labs?
+Q2. Identify and explain two major ethical concerns raised during the due diligence of GeneCure Labs. How could these concerns impact Orion Biotech post-acquisition?
+Q3. As the Chief Ethics Officer, what steps or recommendations should Mr. Kapoor make to the Board to address the ethical issues found, while still considering the business potential of the acquisition?

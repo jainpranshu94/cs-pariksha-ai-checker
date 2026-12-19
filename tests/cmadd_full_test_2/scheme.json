@@ -1,0 +1,840 @@
+{
+ "test": "Compliance Management, Audit & Due Diligence - Full Test 2",
+ "max": 100,
+ "step": 0.5,
+ "status": "draft 2026-12-19 (CMADD FT1 rules: model answer prevails, wrong-conclusion cap 1.5); awaiting calibration",
+ "choices": [
+  {
+   "name": "Q2 or Q2A",
+   "labels": [
+    "Q2",
+    "Q2A"
+   ],
+   "options": [
+    [
+     "2a",
+     "2b",
+     "2c",
+     "2d",
+     "2e"
+    ],
+    [
+     "2A1",
+     "2A2",
+     "2A3",
+     "2A4",
+     "2A5"
+    ]
+   ]
+  },
+  {
+   "name": "Q6 or Q6A",
+   "labels": [
+    "Q6",
+    "Q6A"
+   ],
+   "options": [
+    [
+     "6a",
+     "6b",
+     "6c",
+     "6d"
+    ],
+    [
+     "6A1",
+     "6A2",
+     "6A3"
+    ]
+   ]
+  }
+ ],
+ "rules": [
+  "100 marks. Part A: Q1 has five parts 1A-1E of 4 marks each, each with two tasks of 2 marks; then all parts of either Q2 (2a-2e) or Q2A (questions 1-5), 4 marks each. The paper heads Part A '20 marks', but Q1 and Q2 together carry 40. Part B (60): Q3 (a-c, 5 each), Q4 (a 4, b 3.5, c 4, d 3.5), Q5 (a-c, 5 each), and all parts of either Q6 (a 4, b 3.5, c 3.5, d 4) or Q6A (questions 1-3, 5 each).",
+  "Ids: Q1 parts are 1A-1E (mark both tasks of a part together under that id). Q2A's questions 1-5 are 2A1-2A5. Q6A's questions 1-3 are 6A1-6A3. Students may write 2A(1), Q2A Q3, 6A(i), 6A Q1 and so on; identify answers by content and order.",
+  "Mark every part the student wrote, including both Q2 and Q2A (or Q6 and Q6A) if both were attempted; the code counts the better alternative.",
+  "Marks in steps of 0.5. A point earns its marks for the substance in any wording.",
+  "Standard: calibrated between strict model-answer marking and this test's examiners. Mark fairly and give credit readily for relevant, correct content.",
+  "Brief points earn most of their marks: a correct point stated in one line without explanation earns three-quarters of its marks. A point given only as a heading earns half.",
+  "Sections, rules and clauses: where a point asks for one and the answer states the principle correctly without it (or with a wrong number), deduct only 0.5 from that point.",
+  "Application: an answer that states the law correctly but does not apply it to the facts loses at most 1 mark in all for the missing application and conclusion.",
+  "Floors scale with the part's marks: an attempted answer that is relevant and makes at least two correct points earns at least half the part, rounded down to 0.5 (2.5 of 5, 2 of 4, 1.5 of 3.5). A case answer reasoned to the right conclusion earns at least 3 of 5, 2.5 of 4, 2 of 3.5.",
+  "Full marks are rare: only when every point is present, explained and applied. Adequate answers typically score 3 of 5, 2.5 of 4, 2 of 3.5; good answers 3.5-4 of 5, 3 of 4, 2.5-3 of 3.5.",
+  "A correct conclusion with no reasons earns at most 30% of the part (1.5 of 5, 1 of 4 or 3.5).",
+  "Wrong conclusion: where an answer states the law correctly but reaches a different conclusion from the model answer, the wrong conclusion costs at most 1.5 marks of that part in all (even where a point says a contrary view earns nothing, the part loses no more than 1.5 for the conclusion). A reasoned answer of this kind earns at least 2 of 5, 1.5 of 4 or 3.5. Only the model answer's conclusion earns full marks; comment on the wrong conclusion.",
+  "Model answer prevails: for this paper the model answer is correct wherever views differ (e.g. the 60-day limit and no withdrawal under the Settlement Guidelines 2023; the LODR timelines it gives, including Reg 7(3) and Reg 40(9); the Social Audit Standard names it uses). An answer matching it earns full marks; a contrary view earns nothing for that point unless the point says otherwise. Correct extra detail that does not contradict the model answer is accepted. Penalty amounts in 2A3 and 2A5: the model answer's figures and the Act's current figures both earn the point.",
+  "Lists ('any four', 'at least five'): each correct item earns its share; genuine items not in the model answer earn the same.",
+  "Unattempted parts score 0 and get no marks drawn.",
+  "When a point is missing or weak, use its comment text as the one-line comment beside that answer.",
+  "Where a case answer (Q1, Q2, Q2A, Q3, Q5, Q6A) does not apply the law to the facts, write a worked analysis instead of the one-line comment: heading 'Analysis: In this case:' and at most three points of about 15 words each, applying the provisions to the facts of the question."
+ ],
+ "questions": [
+  {
+   "q": "1A",
+   "max": 4,
+   "topic": "Asteria: SEBI LODR periodic disclosures with timelines; consequences of breaching Reg 33 and Reg 30",
+   "points": [
+    [
+     "1A.1",
+     1,
+     "Reg 33 financial results: quarterly within 45 days of quarter end (Q4 / annual within 60 days)",
+     "Give the Reg 33 timelines"
+    ],
+    [
+     "1A.2",
+     1,
+     "Other periodic disclosures with timelines, any three: Reg 30 material events within 24 hours; Reg 34 annual report (not less than 21 days before AGM); Reg 13(3) investor complaints, Reg 27(2) CG report, Reg 31 shareholding pattern (21 days of quarter end); Reg 7(3) compliance certificate and Reg 40(9) certificate (1 month of half-year end, as in the model answer); Reg 24A ASCR",
+     "List other disclosures with timelines"
+    ],
+    [
+     "1A.3",
+     1,
+     "Reg 33 breach (Asteria's late Q3 results): fine Rs 5,000 per day per stock exchange, freezing of promoter shares, suspension of trading",
+     "Give the Reg 33 consequences"
+    ],
+    [
+     "1A.4",
+     1,
+     "Reg 30 breach (undisclosed board-level resignation): SEBI action, show-cause notice, fines; loss of investor trust",
+     "Give the Reg 30 consequences"
+    ]
+   ]
+  },
+  {
+   "q": "1B",
+   "max": 4,
+   "topic": "Asteria: AOC-4 and MGT-7 process and timelines; MGT-8 applicability and what it certifies",
+   "points": [
+    [
+     "1B.1",
+     1,
+     "Timelines: AOC-4 within 30 days of the AGM; MGT-7 within 60 days of the AGM",
+     "Give the 30-day / 60-day AGM timelines"
+    ],
+    [
+     "1B.2",
+     1,
+     "Process: Board-approved financial statements and annual return, auditor's report finalised, forms signed with DSC, filed on the MCA portal with fees (additional fees for Asteria's late filing)",
+     "Outline the filing steps"
+    ],
+    [
+     "1B.3",
+     1,
+     "MGT-8 mandatory for a listed company, or paid-up capital of Rs 10 crore or more, or turnover of Rs 50 crore or more - so it applies to Asteria",
+     "Give MGT-8 conditions and apply to Asteria"
+    ],
+    [
+     "1B.4",
+     1,
+     "MGT-8 certifies: compliance with applicable laws, maintenance of registers and records, board procedures, filing of returns (the annual return states the facts correctly)",
+     "State what MGT-8 certifies"
+    ]
+   ]
+  },
+  {
+   "q": "1C",
+   "max": 4,
+   "topic": "Compliance management tools: what they are, support to governance; compare two tools used in India",
+   "points": [
+    [
+     "1C.1",
+     1,
+     "Meaning: digital platforms that track, manage and report compliance requirements; reminders, task assignment, due-date monitoring, audit trails",
+     "Explain what the tools are"
+    ],
+    [
+     "1C.2",
+     1,
+     "Support to governance and risk: fewer manual errors, real-time dashboards, stronger internal controls and audit readiness, accountability across departments",
+     "Link the tools to governance"
+    ],
+    [
+     "1C.3",
+     1,
+     "Two genuine tools used in India (model: Legatrix and Complinity), each with its features",
+     "Name two tools with their features"
+    ],
+    [
+     "1C.4",
+     1,
+     "Comparison on features such as focus, users, modules, USP or pricing",
+     "Compare the two tools, not just list"
+    ]
+   ],
+   "notes": "Any real tools earn the marks; the model answer's Legatrix and Complinity are examples."
+  },
+  {
+   "q": "1D",
+   "max": 4,
+   "topic": "Directors' Responsibility Statement (s.134(5)): contents, significance, accountability",
+   "points": [
+    [
+     "1D.1",
+     1.5,
+     "Contents under s.134(5), at least four: compliance with accounting standards; appropriate accounting policies; safeguarding assets (proper accounting records); adequate internal financial controls; systems to ensure legal compliance (going concern also accepted)",
+     "List the s.134(5) statements"
+    ],
+    [
+     "1D.2",
+     0.5,
+     "Significance: transparency in financial reporting; reinforces directors' ethical responsibility",
+     "State the significance"
+    ],
+    [
+     "1D.3",
+     1,
+     "Accountability: holds directors answerable for misstatements",
+     "Explain how directors are made answerable"
+    ],
+    [
+     "1D.4",
+     1,
+     "Enhances investor confidence; forms part of public disclosure in the Board's Report",
+     "Add investor confidence and disclosure"
+    ]
+   ]
+  },
+  {
+   "q": "1E",
+   "max": 4,
+   "topic": "PCS: certifications under SEBI LODR and the Companies Act; qualifications to act as PCS",
+   "points": [
+    [
+     "1E.1",
+     2,
+     "Certifications, any four: Reg 40(9) certificate on share transfer; secretarial audit report MR-3 (Reg 24A / s.204); MGT-8 annual return certification; compliance certificates under various provisions (non-disqualification of directors, CG compliance, ASCR also accepted)",
+     "List the PCS certifications"
+    ],
+    [
+     "1E.2",
+     1,
+     "Member of ICSI (ACS or FCS) holding a valid Certificate of Practice issued by ICSI",
+     "State membership and Certificate of Practice"
+    ],
+    [
+     "1E.3",
+     1,
+     "Peer review where required, and compliance with the code of conduct (UDIN, MCA/SEBI registration also accepted)",
+     "Add peer review and code of conduct"
+    ]
+   ]
+  },
+  {
+   "q": "2a",
+   "max": 4,
+   "topic": "Settlement application filed 70 days after prima facie opinion - within time?",
+   "points": [
+    [
+     "2a.1",
+     2,
+     "Rule: under Clause 6 of the Settlement Guidelines 2023 the application must be filed within 60 days of receipt of the prima facie opinion",
+     "State the 60-day limit"
+    ],
+    [
+     "2a.2",
+     2,
+     "Application: filed after 70 days, so beyond the permissible time limit (unless delay condoned with reasons) - conclusion: No",
+     "Conclude: filed late"
+    ]
+   ]
+  },
+  {
+   "q": "2b",
+   "max": 4,
+   "topic": "Can the settlement application be withdrawn?",
+   "points": [
+    [
+     "2b.1",
+     2,
+     "Rule: under Clause 12 of the Guidelines a settlement application cannot be withdrawn once submitted",
+     "State that it cannot be withdrawn"
+    ],
+    [
+     "2b.2",
+     2,
+     "The process continues until accepted or rejected by the Disciplinary Committee on HPAC's advice; Mr. Mehta's withdrawal is not valid",
+     "Apply to Mr. Mehta's attempt"
+    ]
+   ]
+  },
+  {
+   "q": "2c",
+   "max": 4,
+   "topic": "Role of the High Powered Advisory Committee (HPAC)",
+   "points": [
+    [
+     "2c.1",
+     1.5,
+     "HPAC: a three-member body that examines each settlement application and advises the Disciplinary Committee whether the case is fit for settlement",
+     "Explain what HPAC does"
+    ],
+    [
+     "2c.2",
+     1.5,
+     "Factors: nature and gravity of misconduct, member's past record, interest of the profession and the public",
+     "List the factors HPAC weighs"
+    ],
+    [
+     "2c.3",
+     1,
+     "Effect: its advice against settlement (gross negligence) heavily influenced the Committee's rejection",
+     "Explain the effect on the decision"
+    ]
+   ]
+  },
+  {
+   "q": "2d",
+   "max": 4,
+   "topic": "Grounds for rejection of a settlement application",
+   "points": [
+    [
+     "2d.1",
+     3,
+     "Grounds, any four: time-barred application; serious or repeated misconduct; lack of genuine intent; HPAC advising against settlement; incomplete or misleading disclosures",
+     "List the grounds for rejection"
+    ],
+    [
+     "2d.2",
+     1,
+     "Applied: Mr. Mehta's application could be rejected for both delay and seriousness of misconduct",
+     "Apply the grounds to Mr. Mehta"
+    ]
+   ]
+  },
+  {
+   "q": "2e",
+   "max": 4,
+   "topic": "Effect of rejection; next course of action",
+   "points": [
+    [
+     "2e.1",
+     2,
+     "The matter reverts to the regular disciplinary process; inquiry resumes under the CS (Procedure of Investigations of Professional and Other Misconduct and Conduct of Cases) Rules, 2007",
+     "State that the inquiry resumes"
+    ],
+    [
+     "2e.2",
+     2,
+     "Formal inquiry by the Board of Discipline / Disciplinary Committee; if guilty, penalties such as reprimand, fine, suspension or removal from the Register",
+     "Give the next steps and penalties"
+    ]
+   ]
+  },
+  {
+   "q": "2A1",
+   "max": 4,
+   "topic": "Sparkon: fraud under s.447 and its application to the MD and CS",
+   "points": [
+    [
+     "2A1.1",
+     1.5,
+     "Fraud under s.447: any act, omission, concealment or abuse of position with intent to deceive, gain undue advantage or injure interests",
+     "Define fraud under s.447"
+    ],
+    [
+     "2A1.2",
+     1.5,
+     "Application: Mr. Kapoor and Ms. Joshi knowingly submitted false records, giving wrongful gain to the company - fraud",
+     "Apply s.447 to the facts"
+    ],
+    [
+     "2A1.3",
+     1,
+     "Punishment: imprisonment 6 months to 10 years and fine at least the amount involved, up to three times",
+     "Give the s.447 punishment"
+    ]
+   ]
+  },
+  {
+   "q": "2A2",
+   "max": 4,
+   "topic": "s.448: false statements in the annual return",
+   "points": [
+    [
+     "2A2.1",
+     2,
+     "s.448: a person who makes a false statement in any return, report, certificate or document required under the Act, knowing it to be false, or omits a material fact",
+     "State the s.448 offence"
+    ],
+    [
+     "2A2.2",
+     2,
+     "Application: the false annual return makes both officers liable; punishable as under s.447",
+     "Apply s.448 to the annual return"
+    ]
+   ]
+  },
+  {
+   "q": "2A3",
+   "max": 4,
+   "topic": "s.450: failure to respond to RoC notices",
+   "points": [
+    [
+     "2A3.1",
+     1.5,
+     "s.450 applies to a contravention for which no specific penalty is provided",
+     "State when s.450 applies"
+    ],
+    [
+     "2A3.2",
+     1,
+     "Application: failure to reply to notices and non-cooperation fall under it, so both can be penalised",
+     "Apply s.450 to the non-reply"
+    ],
+    [
+     "2A3.3",
+     1.5,
+     "Amount: Rs 10,000 and Rs 1,000 per day of continuing default (model answer); the Act's caps of Rs 2 lakh (company) and Rs 50,000 (officer) are also accepted",
+     "Give the s.450 amounts"
+    ]
+   ]
+  },
+  {
+   "q": "2A4",
+   "max": 4,
+   "topic": "s.451: repeated default",
+   "points": [
+    [
+     "2A4.1",
+     2,
+     "s.451: where the same default is repeated within 3 years, the punishment is twice the fine, besides any imprisonment provided",
+     "State the s.451 rule"
+    ],
+    [
+     "2A4.2",
+     2,
+     "Application: Sparkon repeated the earlier offence, so the punishment and fine can be doubled",
+     "Apply s.451 to Sparkon"
+    ]
+   ]
+  },
+  {
+   "q": "2A5",
+   "max": 4,
+   "topic": "s.452: wrongful possession of company property (the laptop)",
+   "points": [
+    [
+     "2A5.1",
+     1.5,
+     "s.452: an officer or employee who wrongfully obtains or withholds company property, or applies it to unauthorised purposes",
+     "State the s.452 offence"
+    ],
+    [
+     "2A5.2",
+     1,
+     "Application: Mr. Kapoor keeping the official laptop after resignation is covered",
+     "Apply s.452 to the laptop"
+    ],
+    [
+     "2A5.3",
+     1.5,
+     "Remedy: fine, court may order delivery or refund, and imprisonment up to 2 years if not returned (model: fine up to Rs 1 lakh and Rs 500 a day; the Act's Rs 1-5 lakh also accepted)",
+     "Give the s.452 remedy and penalty"
+    ]
+   ]
+  },
+  {
+   "q": "3a",
+   "max": 5,
+   "topic": "Social audit: concept, difference from financial audit, importance for ABC Foundation",
+   "points": [
+    [
+     "3a.1",
+     1.5,
+     "Concept: systematic evaluation of social performance and impact on society, environment and community, reviewing objectives, outcomes and stakeholder involvement",
+     "Explain the concept of social audit"
+    ],
+    [
+     "3a.2",
+     1.5,
+     "Difference: financial audit checks accuracy and compliance of financial reporting; social audit checks whether social objectives were met and beneficiaries got the intended benefits",
+     "Contrast with financial audit"
+    ],
+    [
+     "3a.3",
+     2,
+     "Importance for ABC Foundation: transparency and accountability for CSR funds, trust of donors and beneficiaries, measuring effectiveness, stakeholder participation",
+     "Explain why it matters to ABC Foundation"
+    ]
+   ]
+  },
+  {
+   "q": "3b",
+   "max": 5,
+   "topic": "Checklist for auditing ABC Foundation's education and women empowerment programmes",
+   "points": [
+    [
+     "3b.1",
+     1,
+     "General: programme objectives, stakeholders, budget allocation and utilisation",
+     "Add general checklist items"
+    ],
+    [
+     "3b.2",
+     1.5,
+     "Education: enrolment and beneficiaries, teachers and learning materials, infrastructure, attendance records, parent and student feedback",
+     "List education checklist items"
+    ],
+    [
+     "3b.3",
+     1.5,
+     "Women empowerment: women trained or employed, vocational skills, income or employment gains, community acceptance, beneficiary feedback",
+     "List women empowerment items"
+    ],
+    [
+     "3b.4",
+     1,
+     "Sustainability and records: continuation plans, local partnerships, exit strategy; project reports, attendance and training logs, meeting records",
+     "Add sustainability and documentation items"
+    ]
+   ]
+  },
+  {
+   "q": "3c",
+   "max": 5,
+   "topic": "Two ICSI Social Audit Standards applicable and how they guide the auditor",
+   "points": [
+    [
+     "3c.1",
+     1.5,
+     "First standard explained (model: SAS-1 on Education - outcomes such as literacy, retention, infrastructure, feedback; alignment with RTE Act)",
+     "Explain the first standard"
+    ],
+    [
+     "3c.2",
+     1.5,
+     "Second standard explained (model: SAS-3 on Empowerment of Women - access to resources, decision-making, reduced discrimination, before-after comparison)",
+     "Explain the second standard"
+    ],
+    [
+     "3c.3",
+     2,
+     "How they guide: uniform structured approach, key indicators and verification methods, stakeholder engagement, evidence-based reporting",
+     "Explain how standards guide the audit"
+    ]
+   ],
+   "notes": "The model answer's standard names and numbers are accepted; other genuine ICSI Social Audit Standards that fit the case earn the same."
+  },
+  {
+   "q": "4a",
+   "max": 4,
+   "topic": "Zenith: four fundamental principles of auditing",
+   "points": [
+    [
+     "4a.1",
+     3,
+     "Four principles, each explained (integrity, objectivity, professional competence and due care, confidentiality; professional behaviour and skepticism also accepted)",
+     "Explain four auditing principles"
+    ],
+    [
+     "4a.2",
+     1,
+     "Applied to Mr. Rohan's audit: they keep it reliable, unbiased and professional",
+     "Apply the principles to Zenith"
+    ]
+   ]
+  },
+  {
+   "q": "4b",
+   "max": 3.5,
+   "topic": "Audit trail and its value in Zenith's new ERP system",
+   "points": [
+    [
+     "4b.1",
+     1.5,
+     "Definition: step-by-step record tracing data through every stage of processing back to its source",
+     "Define audit trail"
+    ],
+    [
+     "4b.2",
+     2,
+     "In the ERP: trace reports to source documents and back, detect errors, fraud or omissions, transparency and accountability, validate system controls",
+     "Apply the audit trail to the ERP"
+    ]
+   ]
+  },
+  {
+   "q": "4c",
+   "max": 4,
+   "topic": "Audit sampling: definition, why used in inventory verification, two types",
+   "points": [
+    [
+     "4c.1",
+     1,
+     "Definition: selecting and evaluating a subset of a population to draw conclusions about the whole",
+     "Define audit sampling"
+    ],
+    [
+     "4c.2",
+     1,
+     "Why used: saves time and cost while giving reliable evidence; focus on high-risk or high-value items",
+     "Explain why sampling is used"
+    ],
+    [
+     "4c.3",
+     2,
+     "Two types: statistical (probability-based, e.g. random, stratified) and non-statistical (judgment-based, e.g. judgmental, haphazard)",
+     "Name and explain the two types"
+    ]
+   ]
+  },
+  {
+   "q": "4d",
+   "max": 3.5,
+   "topic": "Audit working papers and four key contents",
+   "points": [
+    [
+     "4d.1",
+     1.5,
+     "Definition: documentation prepared or obtained by auditors during the audit to support findings and conclusions",
+     "Define working papers"
+    ],
+    [
+     "4d.2",
+     2,
+     "Four contents: audit objectives and scope; procedures performed; evidence collected; findings and conclusions (audit plan, programme also accepted)",
+     "List four contents"
+    ]
+   ]
+  },
+  {
+   "q": "5a",
+   "max": 5,
+   "topic": "CSAS-3: key considerations in forming the opinion; handling information not made available",
+   "points": [
+    [
+     "5a.1",
+     1.5,
+     "Evaluation of compliance with applicable laws (Companies Act, SEBI, FEMA, Secretarial Standards) and materiality of non-compliances",
+     "Cover compliance evaluation and materiality"
+    ],
+    [
+     "5a.2",
+     1.5,
+     "Consistency of records through cross-verification, and professional skepticism - not relying only on management representations",
+     "Add cross-verification and skepticism"
+    ],
+    [
+     "5a.3",
+     2,
+     "Information not available (signed minutes, subsidiary records): record the scope limitation in working papers and disclose it in the report as a qualification or disclaimer (CSAS-4)",
+     "Explain how to handle missing information"
+    ]
+   ]
+  },
+  {
+   "q": "5b",
+   "max": 5,
+   "topic": "CSAS-4: components of the Secretarial Audit Report; reporting adverse observations",
+   "points": [
+    [
+     "5b.1",
+     3,
+     "Components, at least five: title and addressee; scope of audit; auditor's responsibility; opinion; observations / qualifications / adverse remarks; disclaimers; signature, UDIN and date",
+     "List the report's components"
+    ],
+    [
+     "5b.2",
+     2,
+     "Adverse observations such as the RPT non-disclosure: state the specific non-compliance, its impact and consequence, and corrective action where appropriate",
+     "Explain how to report the RPT issue"
+    ]
+   ]
+  },
+  {
+   "q": "5c",
+   "max": 5,
+   "topic": "How CSAS-3 and CSAS-4 ensure reliability, transparency and accountability (Ms. Ananya)",
+   "points": [
+    [
+     "5c.1",
+     1,
+     "Reliability: structured procedures and careful opinion formation make the findings trustworthy",
+     "Explain reliability"
+    ],
+    [
+     "5c.2",
+     1,
+     "Transparency: scope limitations and qualifications are clearly reported",
+     "Explain transparency"
+    ],
+    [
+     "5c.3",
+     1,
+     "Accountability: the auditor is responsible for fair, complete and unbiased reporting",
+     "Explain accountability"
+    ],
+    [
+     "5c.4",
+     2,
+     "Illustration: CSAS-3 guides Ms. Ananya to an objective opinion despite delays and missing records; CSAS-4 ensures the RPT issue is reported clearly; protects her credibility and governance",
+     "Illustrate with Ms. Ananya's audit"
+    ]
+   ]
+  },
+  {
+   "q": "6a",
+   "max": 4,
+   "topic": "s.138: companies required to appoint an internal auditor; who can be appointed",
+   "points": [
+    [
+     "6a.1",
+     2.5,
+     "Companies (s.138 with Rule 13 of the Companies (Accounts) Rules): every listed company; unlisted public company with turnover of Rs 200 crore or more or loans/borrowings of Rs 100 crore or more; private company with turnover of Rs 200 crore or more or borrowings of Rs 100 crore or more (paid-up Rs 50 crore and deposits Rs 25 crore also accepted)",
+     "List the companies covered"
+    ],
+    [
+     "6a.2",
+     1.5,
+     "Who: a Chartered Accountant (in practice or not), a Cost Accountant, or any other professional decided by the Board",
+     "State who can be appointed"
+    ]
+   ]
+  },
+  {
+   "q": "6b",
+   "max": 3.5,
+   "topic": "Independence of the internal auditor and measures to ensure it",
+   "points": [
+    [
+     "6b.1",
+     1.5,
+     "Importance: objectivity and impartiality, credibility of findings, no conflict of interest",
+     "Explain why independence matters"
+    ],
+    [
+     "6b.2",
+     2,
+     "Measures: reporting directly to the Audit Committee / Board, no operational role, no personal or financial interest, scope defined in the engagement letter",
+     "List measures to keep independence"
+    ]
+   ]
+  },
+  {
+   "q": "6c",
+   "max": 3.5,
+   "topic": "Internal audit techniques; two explained for evaluating internal controls",
+   "points": [
+    [
+     "6c.1",
+     1.5,
+     "Techniques: inquiry and confirmation, observation, analytical review, verification and inspection, walkthroughs",
+     "List the techniques"
+    ],
+    [
+     "6c.2",
+     2,
+     "Two explained with how they evaluate controls (e.g. observation shows gaps between policy and practice; analytical review spots unusual trends or fraud)",
+     "Explain two techniques in depth"
+    ]
+   ]
+  },
+  {
+   "q": "6d",
+   "max": 4,
+   "topic": "Internal audit process from planning to reporting",
+   "points": [
+    [
+     "6d.1",
+     2.5,
+     "Stages: planning; fieldwork / execution; evaluation; reporting; follow-up",
+     "Set out the stages in order"
+    ],
+    [
+     "6d.2",
+     1.5,
+     "How each stage serves the audit's objectives (risk-based scope, evidence, gap analysis, recommendations, corrective action)",
+     "Explain each stage's contribution"
+    ]
+   ]
+  },
+  {
+   "q": "6A1",
+   "max": 5,
+   "topic": "Ethical due diligence: meaning and importance in M&A (Orion / GeneCure)",
+   "points": [
+    [
+     "6A1.1",
+     2,
+     "Meaning: assessing ethical practices, culture, compliance systems and stakeholder treatment, beyond financial and legal review",
+     "Define ethical due diligence"
+    ],
+    [
+     "6A1.2",
+     2,
+     "Importance in M&A: value alignment, avoiding reputational damage, regulatory penalties and stakeholder backlash, identifying gaps to remedy",
+     "Explain its importance in M&A"
+    ],
+    [
+     "6A1.3",
+     1,
+     "Applied to Orion: whether acquiring GeneCure carries long-term reputational or legal risk",
+     "Apply to Orion and GeneCure"
+    ]
+   ]
+  },
+  {
+   "q": "6A2",
+   "max": 5,
+   "topic": "Two major ethical concerns and their impact on Orion",
+   "points": [
+    [
+     "6A2.1",
+     2,
+     "Concern 1: clinical trials without informed consent - violates bioethics and human rights",
+     "Explain the informed consent concern"
+    ],
+    [
+     "6A2.2",
+     2,
+     "Concern 2: founder's conflict of interest - information leakage, misaligned interests, fiduciary issues (lack of code of ethics / whistleblower policy also accepted)",
+     "Explain the conflict of interest"
+    ],
+    [
+     "6A2.3",
+     1,
+     "Impact on Orion: lawsuits, regulatory sanctions, loss of public and stakeholder trust, legal complications, employee morale",
+     "State the impact on Orion"
+    ]
+   ]
+  },
+  {
+   "q": "6A3",
+   "max": 5,
+   "topic": "Mr. Kapoor's recommendations to the Board",
+   "points": [
+    [
+     "6A3.1",
+     1.5,
+     "Remediation before acquisition: code of ethics, whistleblower mechanism, clinical compliance policy; independent investigation of the trials",
+     "Recommend remediation first"
+    ],
+    [
+     "6A3.2",
+     1,
+     "Post-acquisition integration: ethics training, ongoing ethics audit",
+     "Add post-acquisition steps"
+    ],
+    [
+     "6A3.3",
+     1,
+     "Conflict of interest: full disclosure by the founder, recusal from strategic decisions, revised leadership",
+     "Address the founder's conflict"
+    ],
+    [
+     "6A3.4",
+     1.5,
+     "Conditional acquisition: conditions precedent on ethical compliance, balancing the business potential",
+     "Recommend a conditional deal"
+    ]
+   ]
+  }
+ ],
+ "style": {
+  "profile": "examiner style of samples 1, 3, 4",
+  "total": "typed red box 'Marks: X / 100' top right of page 1, plus typed 'X/100' and a one-line overall remark in free space near the top (never over the student's writing)",
+  "marks": "freehand red digit at the start of each answer in the left margin; halves written as '3' then a small '1', a vertical stroke and '2'; typed marks are also acceptable",
+  "ticks": "large sweeping freehand ticks, one per block of about 4-8 lines of creditworthy writing",
+  "comments": "typed red one-liners, or a short 'Analysis: In this case:' block, set on blank ruled lines under the answer"
+ },
+ "examiner_tone": "fair and reasonably generous, in line with the calibration rules"
+}
