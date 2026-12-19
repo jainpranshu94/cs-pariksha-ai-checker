@@ -2,7 +2,7 @@
  "test": "Compliance Management, Audit & Due Diligence - Full Test 1",
  "max": 100,
  "step": 0.5,
- "status": "draft 2026-12-19 (middle-ground calibration), awaiting approval",
+ "status": "approved 2026-12-19 (mark split confirmed; model answer prevails where views differ); calibration pending",
  "choices": [
   {
    "name": "Q2 or Q2A",
@@ -61,8 +61,8 @@
   "Floors scale with the part's marks: an attempted answer that is relevant and makes at least two correct points earns at least half the part (2.5 of 5, 2 of 4, 1.5 of 3). A case answer reasoned to the right conclusion earns at least 3 of 5, 2.5 of 4, 2 of 3.",
   "Full marks are rare: only when every point is present, explained and applied. Adequate answers typically score 3 of 5, 2.5 of 4, 2 of 3; good answers 3.5-4 of 5, 3 of 4, 2.5 of 3.",
   "A correct conclusion with no reasons earns at most 30% of the part (1.5 of 5, 1 of 4 or 3).",
-  "Current law and the model answer: where the law has moved on, the student's current position and the model answer's position earn the same. In particular: ss.92(5) and 117(2) now carry penalties (civil defaults adjudicated under s.454) - accept 'compoundable' (model) or 'penalty, adjudicated, not compounded'; LODR fines come from SEBI's standard operating procedure (the model says Schedule VII); secretarial audit applies to every listed company and to public companies with paid-up Rs 50 crore+, turnover Rs 250 crore+ or borrowings Rs 100 crore+.",
-  "Opinion questions (5a, 5c): the model answer's conclusions are the guideline (5a qualified because of the MGT-14 delay; 5c clean opinion with the delays reported as observations). A different conclusion with reasons earns the other points but not the conclusion point (half of it in 5c).",
+  "Model answer prevails: for this paper the model answer is correct wherever views differ (e.g. the annual return and s.117 defaults are compoundable; takeover audit for the M&A deal; LODR fines under Schedule VII; the peer reviewer criteria; the opinions in 5a and 5c). An answer matching it earns full marks; a contrary view earns nothing for that point unless the point says it earns half. Correct extra detail that does not contradict the model answer is accepted.",
+  "Opinion questions (5a, 5c): the model answer's conclusions are correct (5a qualified because of the MGT-14 delay; 5c clean opinion with the delays reported as observations). A different conclusion earns the other points but not the conclusion point.",
   "Lists ('any four', 'any two'): each correct item earns its share; genuine items not in the model answer earn the same.",
   "Unattempted parts score 0 and get no marks drawn.",
   "When a point is missing or weak, use its comment text as the one-line comment beside that answer.",
@@ -89,7 +89,7 @@
     [
      "1a.3",
      1,
-     "(b) Fines levied by stock exchanges per day of default (SEBI's standard operating procedure; the model answer says Schedule VII) and penalties under the SEBI Act",
+     "(b) Monetary penalties for non-compliance (model answer: under Schedule VII of SEBI LODR); fines per day of default",
      "Mention fines by exchanges / SEBI penalties"
     ],
     [
@@ -99,7 +99,7 @@
      "Add suspension / freezing of promoter shares"
     ]
    ],
-   "notes": "Either source for the fines (SOP circular or 'Schedule VII' as in the model answer) earns the point."
+   "notes": "'Schedule VII' as in the model answer is the source to accept."
   },
   {
    "q": "1b",
@@ -241,8 +241,8 @@
     [
      "2a.3",
      1,
-     "CFO's non-filing (s.92(5)) is non-cognizable: s.439 makes all other offences non-cognizable; or it is now a civil default with penalty adjudicated under s.454",
-     "Explain why the filing default is non-cognizable"
+     "CFO's failure to file the annual return (s.92(4)/(5), s.137(3)) is a filing default and a non-cognizable offence, as in the model answer",
+     "Class the filing default as non-cognizable"
     ],
     [
      "2a.4",
@@ -251,7 +251,7 @@
      "Conclude for both MD and CFO"
     ]
    ],
-   "notes": "Either view of the CFO's default (non-cognizable offence, or civil penalty after the 2019 amendment) earns full marks."
+   "notes": "The CFO's default must be classed as non-cognizable, as in the model answer; adding that it now attracts a penalty is fine."
   },
   {
    "q": "2b",
@@ -298,8 +298,8 @@
     [
      "2c.2",
      1.5,
-     "Prosecution: on SFIO's report the Central Government may direct SFIO to initiate prosecution; SFIO files the complaint before the Special Court (report treated as a police report, s.212(15))",
-     "Explain who prosecutes and how"
+     "Only SFIO can file a complaint before the Special Court for offences it investigates (adding that the Central Government directs it, s.212(14), is fine)",
+     "Say only SFIO files the complaint"
     ],
     [
      "2c.3",
@@ -323,7 +323,7 @@
     [
      "2d.2",
      1,
-     "Eligibility s.244: at least 100 members or one-tenth of members (whichever less), or members holding one-tenth of issued capital; NCLT may waive",
+     "Eligibility: at least 100 members or one-tenth of issued share capital (model answer); the fuller s.244 test is also accepted",
      "Give the s.244 eligibility"
     ],
     [
@@ -379,8 +379,8 @@
     [
      "2A1.1",
      1.5,
-     "Annual return default (s.92) and MD appointment return (s.117): compoundable as fine-based defaults under s.441 (model answer); or, after the 2019/2020 amendments, civil penalties adjudicated under s.454 - either view earns this point",
-     "Classify the two filing defaults"
+     "Failure to file the annual return (s.92(4) read with s.92(5)) and the return of the MD's appointment (s.117, read with s.117(2)) are compoundable offences (model answer)",
+     "Both filing defaults are compoundable"
     ],
     [
      "2A1.2",
@@ -391,10 +391,11 @@
     [
      "2A1.3",
      1,
-     "Principle: s.441 - offences with fine only (or fine or imprisonment or both) can be compounded; imprisonment-only or imprisonment-and-fine offences cannot; no fraud here",
-     "State the s.441 test"
+     "Reason: none of the defaults involves fraud, public interest or imprisonment over 3 years, so they fall within s.441 (model answer)",
+     "Give the s.441 reason: no fraud"
     ]
-   ]
+   ],
+   "notes": "Follow the model answer: the filing defaults are compoundable. Calling them penalties that cannot be compounded earns nothing for 2A1.1."
   },
   {
    "q": "2A2",
@@ -404,13 +405,13 @@
     [
      "2A2.1",
      2,
-     "s.441(1): Regional Director (or authorised officer) where the maximum fine does not exceed Rs 25 lakh; NCLT where it does",
+     "s.441: Regional Director for offences punishable with fine only, up to Rs 25 lakh; NCLT for offences involving imprisonment, or imprisonment and fine, or fine above Rs 25 lakh",
      "State the Rs 25 lakh RD/NCLT split"
     ],
     [
      "2A2.2",
      2,
-     "Applied to each default: filing defaults - RD; director loans - RD unless the fine exceeds Rs 25 lakh (then NCLT), with reasons",
+     "Applied: annual return - fine-based, RD; MD appointment return - fine-based, RD; unsecured loans - likely RD unless the fine exceeds Rs 25 lakh",
      "Assign an authority to each default"
     ]
    ]
@@ -442,7 +443,7 @@
     [
      "2A4.1",
      2,
-     "Difference: RD for offences with maximum fine up to Rs 25 lakh; NCLT for higher fines / other compoundable offences",
+     "Difference: RD compounds offences punishable with fine only where the fine does not exceed Rs 25 lakh; NCLT is required where the offence is punishable with imprisonment or fine or both, or the fine exceeds Rs 25 lakh",
      "Differentiate RD and NCLT"
     ],
     [
@@ -480,7 +481,7 @@
     [
      "3.1.1",
      1,
-     "Yes: s.204 with Rule 9 - every listed company (also public companies with paid-up Rs 50 crore+, turnover Rs 250 crore+ or borrowings Rs 100 crore+); Reg 24A LODR",
+     "Yes: s.204 - Stellar is a listed company and its paid-up capital exceeds Rs 10 crore (model answer); citing the Rule 9 thresholds also earns it",
      "Cite s.204 / Rule 9 applicability"
     ],
     [
@@ -496,7 +497,7 @@
      "Outline the scope"
     ]
    ],
-   "notes": "Listed status alone decides it. The model answer's 'paid-up over Rs 10 crore' is not the test (Rs 50 crore is), but give no deduction for it."
+   "notes": "Listed status is the key reason, as in the model answer."
   },
   {
    "q": "3.2",
@@ -506,8 +507,8 @@
     [
      "3.2.1",
      1,
-     "Audit type: takeover audit / SEBI (SAST) Regulations 2011 compliance audit (model answer); due diligence audit also accepted",
-     "Name the audit for the M&A deal"
+     "Audit type: Takeover audit (SEBI-regulated audit) under the SAST Regulations 2011, as in the model answer; 'due diligence audit' alone earns half",
+     "Name the takeover audit"
     ],
     [
      "3.2.2",
@@ -525,7 +526,7 @@
     [
      "3.3.1",
      1,
-     "Insider trading audit under the SEBI (PIT) Regulations 2015 (forensic audit also accepted)",
+     "Insider trading audit under the SEBI (PIT) Regulations 2015, as in the model answer; 'forensic audit' alone earns half",
      "Name the insider trading audit"
     ],
     [
@@ -631,7 +632,7 @@
     [
      "4b.2",
      1,
-     "Electronic registers must be authenticated and kept as required (s.120, Rules 27-28 Management & Administration Rules); digitised but unsigned registers are not compliant",
+     "Registers must be authenticated as required (model answer: Rule 5 of the Companies (Management and Administration) Rules, 2014; s.120 and Rules 27-28 also accepted); digitised but unsigned registers are not compliant",
      "Address the unsigned digital registers"
     ],
     [
@@ -762,7 +763,7 @@
     [
      "5c.2",
      1.5,
-     "Opinion: a clean (unmodified) opinion may be given, with the delays reported as other observations (model answer). A qualified opinion with reasons earns half of this point",
+     "Opinion: a clean (unmodified) opinion may be given, with the delays reported as other observations (model answer). A qualified opinion earns nothing for this point",
      "Conclude: clean opinion with observations"
     ],
     [
@@ -938,8 +939,8 @@
     [
      "6Ab.1",
      4,
-     "Four requirements, e.g.: member (fellow) in good standing with no disciplinary action; minimum 10 years' post-membership experience; Certificate of Practice held (model: for 10 years); completion of peer reviewer training; no conviction / misconduct",
-     "List four eligibility requirements"
+     "Four requirements as in the model answer: fellow member of ICSI in good standing with no pending disciplinary action; at least 10 years' post-membership experience; Certificate of Practice held continuously for at least 10 years; completion of ICSI's peer reviewer training",
+     "List the four model requirements"
     ],
     [
      "6Ab.2",
@@ -948,7 +949,7 @@
      "Explain why each requirement matters"
     ]
    ],
-   "notes": "Variations in the experience figures (e.g. 10 years with 5 in practice) are accepted."
+   "notes": "A different experience figure from the model answer earns half that item; other genuine requirements (e.g. no conviction) also earn."
   },
   {
    "q": "6Ac",
@@ -964,7 +965,7 @@
     [
      "6Ac.2",
      1,
-     "Selection and tenure: assignment considering independence, location and expertise (practice unit may choose from a panel); empanelment valid for 3 years (model answer)",
+     "Selection and tenure: the Peer Review Board assigns reviewers considering location, independence and expertise; empanelment valid for 3 years (model answer)",
      "Give selection and tenure"
     ],
     [
