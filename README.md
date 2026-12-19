@@ -5,8 +5,8 @@ This job checks students' handwritten answer sheets with Claude and puts a red-p
 | Test | id | Status |
 |---|---|---|
 | DPA Unit Test 1 (2 series) | `a72b6f86-…`, `f448b32d-…` | on |
-| DPA Full Test 1 (3 series) | `6f90f5ae-…`, `f22055d2-…`, `eec33cb8-…` | off until its scheme is approved (middle-ground calibration) |
-| DPA Full Test 2 (3 series) | `d0b33ce5-…`, `4dc7340b-…`, `18e6c141-…` | off until its scheme is approved |
+| DPA Full Test 1 (3 series) | `6f90f5ae-…`, `f22055d2-…`, `eec33cb8-…` | on |
+| DPA Full Test 2 (3 series) | `d0b33ce5-…`, `4dc7340b-…`, `18e6c141-…` | on |
 | CMADD Full Test 1 (3 series) | `7c317d72-…`, `fa5bc47a-…`, `3c4d89dd-…` | on |
 | CMADD Full Test 2 (3 series) | `4f436f5f-…`, `8f92aaa2-…`, `304f1c19-…` | off, awaiting calibration |
 

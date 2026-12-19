@@ -374,6 +374,7 @@ def render(workdir, marks_path, out_pdf):
     by_page = {p["p"]: p["a"] for p in rec["pages"]}
     out = fitz.open()
     log = []
+    total_rects = []        # where the AI total sits on page 1 (fractions of the page), for the review tool
     for pm in meta["pages"]:
         n = pm["n"]
         img = cv2.imread(os.path.join(workdir, f"page_{n}.png"))
@@ -422,8 +423,8 @@ def render(workdir, marks_path, out_pdf):
                 log.append("page 1: no free space for the overall remark")
             else:
                 y = sp[1]
-                for im in ims:
-                    stickers.append((im, (sp[0], y)))
+                for j, im in enumerate(ims):
+                    stickers.append((im, (sp[0], y), "total_line") if j == 0 else (im, (sp[0], y)))
                     y += im.height + 4
                 occupy(sp[0] - 4, sp[1] - 2, bw_ + 8, bh_ + 4)
 
@@ -487,19 +488,29 @@ def render(workdir, marks_path, out_pdf):
                 frame = Image.new("RGBA", (bw_, bh_), (255, 255, 255, 255))
                 ImageDraw.Draw(frame).rectangle([0, 0, bw_ - 1, bh_ - 1], outline=RED + (255,), width=3)
                 frame.alpha_composite(box, ((bw_ - box.width) // 2, (bh_ - box.height) // 2))
-                im, (x, y) = frame, (x, y)
+                im, (x, y), tag = frame, (x, y), "total_box"
             else:
-                im, (x, y) = s
+                im, (x, y) = s[0], s[1]
+                tag = s[2] if len(s) > 2 else None
             im = im.rotate(-pm["angle"], resample=Image.BICUBIC, expand=True)
             ox = inv[0, 0] * x + inv[0, 1] * y + inv[0, 2]
             oy = inv[1, 0] * x + inv[1, 1] * y + inv[1, 2]
             page.alpha_composite(im, (int(max(0, ox)), int(max(0, oy))))
+            if n == 1 and tag:
+                W, H = page.size
+                x0, y0 = max(0, ox), max(0, oy)
+                total_rects.append({"kind": tag, "rect": [round(x0 / W, 4), round(y0 / H, 4),
+                                    round(min(W, x0 + im.width) / W, 4), round(min(H, y0 + im.height) / H, 4)]})
         buf = cv2.imencode(".jpg", cv2.cvtColor(np.array(page.convert("RGB")), cv2.COLOR_RGB2BGR),
                            [cv2.IMWRITE_JPEG_QUALITY, 85])[1].tobytes()
         pw, ph = pm["size_pt"]
         pg = out.new_page(width=pw, height=ph)
         pg.insert_image(pg.rect, stream=buf)
         Image.fromarray(np.array(page.convert("RGB"))).save(os.path.join(workdir, f"checked_{n}.jpg"), quality=80)
+    if "total" in rec:
+        out.set_metadata({"subject": "CS Pariksha AI check", "creator": "cs-pariksha-ai-checker",
+                          "keywords": json.dumps({"ai_total": rec["total"], "max": rec.get("max"),
+                                                  "rects": total_rects}, separators=(",", ":"))})
     out.save(out_pdf, deflate=True)
     return log
 
