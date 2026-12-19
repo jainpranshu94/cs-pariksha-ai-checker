@@ -12,9 +12,21 @@ BUCKET = "checked-answers"          # existing public bucket that holds checked 
 FOLDER = "ai-checked"               # AI-checked copies go in their own folder inside it
 UUID = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}")
 MAX_TRIES = int(os.environ.get("MAX_TRIES", "2"))
+# When Claude finds an upload is not an answer sheet for the test (blank, another paper, damaged),
+# mark the attempt invalid as an admin would, unless an examiner has already checked it.
+AUTO_INVALID = (os.environ.get("AUTO_INVALID") or "true").lower() != "false"
 # Attempts submitted on or after this moment are AI-checked even if an examiner checks them first.
 # Older attempts are AI-checked only if no examiner has checked them.
 SINCE = os.environ.get("SINCE") or "2026-12-19T00:00:00+00:00"
+
+
+def when(ts):
+    """Timestamps from PostgREST, compared as moments (formats differ in fractions of a second)."""
+    import datetime as dt
+    if not ts:
+        return dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+    t = dt.datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
 
 
 def load_tests():
@@ -81,22 +93,25 @@ class Supa:
         if not ids:
             return []
         rows = self.select("test_attempts",
-                           "select=id,mock_test_id,answer_sheet_url,submitted_at,checked_answer_url,is_invalid"
-                           f"&mock_test_id=in.({ids})&status=eq.completed&ai_checked_answer_url=is.null"
+                           "select=id,mock_test_id,answer_sheet_url,submitted_at,checked_answer_url,is_invalid,ai_checked_answer_url"
+                           f"&mock_test_id=in.({ids})&status=eq.completed"
                            "&answer_sheet_url=not.is.null&order=submitted_at.asc"
                            + (f"&id=in.({','.join(only)})" if only else ""))
         checks = {c["attempt_id"]: c for c in self.select(
-            "ai_checks", f"select=attempt_id,status,tries&mock_test_id=in.({ids})")}
+            "ai_checks", f"select=attempt_id,status,tries,submitted_at&mock_test_id=in.({ids})")}
         out = []
         for r in rows:
             if r.get("is_invalid"):
                 continue
-            if not only and r.get("checked_answer_url") and (r.get("submitted_at") or "") < SINCE:
-                continue                       # older attempt an examiner has already checked
             c = checks.get(r["id"])
-            if c and not (c["status"] == "error" and c["tries"] < MAX_TRIES):
+            reupload = bool(c and c.get("submitted_at") and when(r.get("submitted_at")) > when(c["submitted_at"]))
+            if r.get("ai_checked_answer_url") and not reupload:
+                continue                       # already AI-checked
+            if not only and r.get("checked_answer_url") and when(r.get("submitted_at")) < when(SINCE):
+                continue                       # older attempt an examiner has already checked
+            if c and not reupload and not (c["status"] == "error" and c["tries"] < MAX_TRIES):
                 continue                       # already submitted, done, flagged, or out of tries
-            r["tries"] = c["tries"] if c else 0
+            r["tries"] = 0 if (not c or reupload) else c["tries"]
             out.append(r)
         return out
 

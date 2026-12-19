@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(HERE), "checker"))
 
 import checker  # noqa: E402
 import grading  # noqa: E402
-from supa import FOLDER, Supa, download, load_tests  # noqa: E402
+from supa import AUTO_INVALID, FOLDER, Supa, download, load_tests  # noqa: E402
 
 MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "25"))
 PRICES = {"claude-sonnet-5-5": (2.0, 10.0), "claude-haiku-5-5": (0.10, 0.50), "claude-opus-5-5": (4.0, 20.0)}
@@ -101,7 +101,7 @@ def submit(db, client, tests, dry_run=False):
 def finish(db, tests, check, message):
     """Render, upload and record one finished check."""
     aid = check["attempt_id"]
-    attempt = db.select("test_attempts", f"select=answer_sheet_url&id=eq.{aid}")[0]
+    attempt = db.select("test_attempts", f"select=answer_sheet_url,checked_answer_url,is_invalid&id=eq.{aid}")[0]
     scheme, _ = grading.load_test(tests[check["mock_test_id"]]["folder"])
     u = message.usage
     usage = dict(check.get("usage") or {})
@@ -127,8 +127,12 @@ def finish(db, tests, check, message):
         try:
             clean, warns = grading.validate(rec, scheme, meta)
         except grading.NotAnswerSheet as e:
-            db.update("ai_checks", {"attempt_id": aid}, {**base, "status": "not_answer_sheet", "error": str(e)})
-            return f"{aid}: not an answer sheet for this test ({e})"
+            mark = AUTO_INVALID and not attempt.get("checked_answer_url") and not attempt.get("is_invalid")
+            db.update("ai_checks", {"attempt_id": aid}, {**base, "status": "not_answer_sheet", "error": str(e),
+                                                        "marks": {"marked_invalid": mark}})
+            if mark:
+                db.update("test_attempts", {"id": aid}, {"is_invalid": True, "invalid_marked_at": now()})
+            return f"{aid}: not an answer sheet for this test ({e})" + (" -> marked invalid" if mark else "")
         marks_path = os.path.join(tmp, "marks.json")
         with open(marks_path, "w") as f:
             json.dump(clean, f)

@@ -29,12 +29,12 @@ This job checks students' handwritten answer sheets with Claude and puts a red-p
 There is one row per attempt. Only the service key can read it. Its status is one of:
 - `submitted`
 - `done`, with total, per-question marks and reasons, and warnings
-- `not_answer_sheet`: the upload isn't an answer to this paper; no PDF is made
+- `not_answer_sheet`: the upload isn't an answer to this paper (blank, another paper, damaged); no PDF is made, and the attempt is **marked invalid** (`is_invalid`, `invalid_marked_at`) as an admin would, unless an examiner has already checked it. The student then sees "Invalid Answer Sheet"; undo with **Mark Valid** in the admin panel. Set the repository variable `AUTO_INVALID` to `false` to stop this.
 - `error`: retried once automatically, then left for you
 
 The `usage` column holds token counts and an upper-bound cost (`cost_usd_max`).
 
-To check an attempt again, delete its `ai_checks` row and clear its `ai_checked_answer_url`.
+To check an attempt again, delete its `ai_checks` row and clear its `ai_checked_answer_url`. A new upload by the student (a later `submitted_at`) is picked up again automatically.
 
 ## Setup (once)
 1. Create a **private** GitHub repository and upload everything in this folder. Include the hidden `.github` folder: on a Mac, press Cmd+Shift+. in Finder to see it.

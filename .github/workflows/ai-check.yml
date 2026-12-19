@@ -31,6 +31,7 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       MODEL: ${{ vars.MODEL }}
       EFFORT: ${{ vars.EFFORT }}
+      AUTO_INVALID: ${{ vars.AUTO_INVALID }}
       ONLY_ATTEMPTS: ${{ inputs.attempt_ids }}
     steps:
       - uses: actions/checkout@v5
