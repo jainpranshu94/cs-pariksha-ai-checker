@@ -68,5 +68,10 @@
   "name": "CMADD Full Test 2 (CS Professional M1, 2nd series)",
   "folder": "cmadd_full_test_2",
   "enabled": true
+ },
+ "e757156e-3153-4eea-8c27-ee6bebc2b415": {
+  "name": "CMADD Exam Oriented Full Test (CMADD Full Test series; same paper as CMADD Full Test 1)",
+  "folder": "cmadd_full_test_1",
+  "enabled": true
  }
 }
