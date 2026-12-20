@@ -73,5 +73,10 @@
   "name": "CMADD Exam Oriented Full Test (CMADD Full Test series; same paper as CMADD Full Test 1)",
   "folder": "cmadd_full_test_1",
   "enabled": true
+ },
+ "7c65cb19-033a-4f34-ae8c-edafd6e48068": {
+  "name": "DPA Exam Oriented Full Test (DPA Full Test series; same paper as DPA Full Test 1)",
+  "folder": "dpa_full_test_1",
+  "enabled": true
  }
 }
